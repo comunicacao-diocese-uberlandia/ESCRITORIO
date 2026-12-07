@@ -16,7 +16,7 @@ const fs = require('fs');
 const [, , modo = 'abas', arq = 'index.html', hoje = ''] = process.argv;
 const URL_BASE = 'file://' + path.resolve(arq);
 const RE_RUIM = /\bundefined\b|\bNaN\b|\[object /;
-const RE_RADIO = /r[áa]dio|na real|locu[çc][ãa]o|teleprompter/i;
+const RE_RADIO = /na real|locu[çc][ãa]o|teleprompter|roteiro do programa/i; // avisos na rádio voltaram em 07/12/2026 (pedido do Padre JP)
 
 let falhas = 0;
 const ok = (cond, msg) => { console.log((cond ? 'ok    ' : 'FALHA ') + msg); if (!cond) falhas++; };

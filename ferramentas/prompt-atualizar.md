@@ -9,6 +9,9 @@ Você é o agente do Escritório de Comunicação da Diocese de Uberlândia. O P
 - Se a coleta não for de hoje (campo `gerado`), ou não existir, faça a busca de notícias você mesmo com WebFetch nas fontes do item 3 do CLAUDE.md e diga isso no resumo final.
 - Se hoje a página já tiver versão com notícias de hoje (`dados/versao.json`), não gere outra: responda só que já estava atualizada.
 
+## Data do evento nos posts
+Todo post de `semana` que anuncia algo com data ganha `ev` (AAAA-MM-DD, o último dia do evento) e a mesma data em `eventoItem`. A aba Avisos na rádio e a validade dependem disso.
+
 ## Eventos de vários dias
 Novena, tríduo ou festa de vários dias vira um item só, com a programação geral, em destaque até o último dia. Em `eventoItem` use o último dia do evento (CLAUDE.md, item 7).
 

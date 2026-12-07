@@ -11,7 +11,7 @@ Uma página única (`index.html`, sem servidor, sem banco) usada pela equipe de 
 
 Quem opera: **Padre JP (João)**, dono e aprovador final, e **Gaby**. Os dois têm os mesmos acessos. Outras pessoas da equipe: Giovanna e Raíssa (revisão), José Augusto (rua), Ismael e Bruno (estratégia). Bispo: Dom Paulo Francisco Machado.
 
-A rádio Na Real foi **removida** do escopo por decisão do Padre JP. Não recriar roteiro, músicas, radar de músicas nem entrevistas.
+A rádio Na Real foi **removida** do escopo por decisão do Padre JP. Não recriar roteiro, músicas, radar de músicas nem entrevistas. Exceção (07/12/2026, pedido dele): **avisos na rádio** voltaram como destino de cada item e como resumão para leitura (seção 22).
 
 ## 2. Regras que não mudam (o jeito de trabalhar do agente anterior)
 1. Nada é dado como publicado. Tudo o que a página mostra é rascunho até o Padre JP aprovar.
@@ -220,3 +220,10 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - A página no artefato não alcança raw.githubusercontent nem a API do GitHub (bloqueio do artefato): a tela de coleta (`#coleta`) não carrega lá.
 - A tarefa das 9h47 lê as decisões do banco (`db_query`, coleção `estado`) e publica o `index.html` também no artefato (passos 1 e 10 de `prompt-atualizar.md`).
 - Testado com um banco simulado no Chromium (João marca, Gaby vê). **Não testado: o artefato real com duas contas.**
+
+## 22. Destinos e avisos na rádio (07/12/2026)
+- "O que fazer com isto" tem só: Site, Instagram: post, Instagram: vídeo, Rádio (pedido do Padre JP, 16h36). Valores antigos (`ig`, `fb`, `car`, `guardar`) ainda aparecem com o nome antigo.
+- Ao marcar Rádio, o item ganha `dec.radio = {freq, ini, fim}`. `freq`: `todo` (todo dia até o fim; padrão para novena, tríduo), `alt` (dia sim, dia não, e sempre no último dia; padrão para venda, bazar, galinhada, festa, campanha e eventos a 2 dias ou mais), `uma` (uma vez; padrão para notícia do que já aconteceu). `ini` = hoje, `fim` = data do evento (`ev`). As duas datas podem ser trocadas no cartão.
+- Aba **Avisos na rádio**: resumão do dia (Hoje ou Amanhã) com tudo o que tem aviso nesse dia. Seções: Notícias (já aconteceu), Hoje, Amanhã, Ainda nesta semana, No fim de semana, Mais adiante. Itens da mesma paróquia vêm juntos (o grupo fica na seção do item mais próximo), mas o que já passou nunca se mistura com o que vai acontecer. Botão "Copiar o resumão" gera o texto corrido.
+- Posts do Instagram precisam de `ev` (último dia do evento) para cair na seção certa. Em 07/12 foram postos à mão em 20 posts da `semana` e no `eventoItem`. A curadoria diária deve sempre pôr `ev`.
+- Na Início, um cartão decidido continua visível até trocar de filtro ou de aba, para dar tempo de escolher a frequência.
