@@ -3144,12 +3144,18 @@ window.iniciarApp = function () {
     else if (ev && diasEntre(hoje, ev) >= 2) freq = 'alt';
     return { freq, ini: hoje, fim: ev || hoje };
   }
+  const diaUtil = d => { const w = new Date(d + 'T12:00:00Z').getUTCDay(); return w !== 0 && w !== 6; };
+  const proxUtil = d => { let x = d; while (!diaUtil(x)) x = somaDias(x, 1); return x; };
+  const diaRadioSel = () => { const h = DADOS.hojeISO; return S.rdia === 'amanha' ? proxUtil(somaDias(h, 1)) : proxUtil(h); };
   function diasRadio(r) {
     if (!r || !r.ini) return [];
-    const fim = r.freq === 'uma' ? r.ini : (r.fim && r.fim >= r.ini ? r.fim : r.ini), L = [];
-    for (let i = 0, d = r.ini; d <= fim && i < 120; i++, d = somaDias(r.ini, i)) {
-      if (r.freq === 'todo' || r.freq === 'uma' || i % 2 === 0 || d === fim) L.push(d);
-    }
+    // Só dias úteis: o centro de comunicação não tem expediente no fim de semana.
+    const fim = r.fim && r.fim >= r.ini ? r.fim : r.ini, uteis = [];
+    for (let i = 0, d = r.ini; d <= fim && i < 120; i++, d = somaDias(r.ini, i)) if (diaUtil(d)) uteis.push(d);
+    if (!uteis.length) { const u = proxUtil(r.ini); return [u]; }
+    if (r.freq === 'uma') return [uteis[0]];
+    if (r.freq === 'todo') return uteis;
+    const L = uteis.filter((d, i) => i % 2 === 0); if (L[L.length - 1] !== uteis[uteis.length - 1]) L.push(uteis[uteis.length - 1]);
     return L;
   }
   function radioHtml(id) {
@@ -3159,7 +3165,7 @@ window.iniciarApp = function () {
     return `<div class="esc-radio"><span class="vi-rotulo">${ic('megaphone')}Aviso na rádio</span>
       <div class="vi-chips" role="group" aria-label="Frequência do aviso">${RFREQ.map(chip).join('')}</div>
       <div class="esc-radio-datas"><label>De <input type="date" class="esc-in" data-rdata="ini" data-id="${id}" value="${esc(r.ini || '')}"></label>${r.freq === 'uma' ? '' : `<label>até <input type="date" class="esc-in" data-rdata="fim" data-id="${id}" value="${esc(r.fim || '')}"></label>`}</div>
-      <p class="vi-meta">${dias.length ? dias.length + (dias.length === 1 ? ' aviso: ' : ' avisos: ') + dias.map(fmtCurto).join(', ') : 'Escolha as datas.'}</p></div>`;
+      <p class="vi-meta">${dias.length ? dias.length + (dias.length === 1 ? ' aviso: ' : ' avisos: ') + dias.map(fmtCurto).join(', ') + '. Só dias úteis.' : 'Escolha as datas.'}</p></div>`;
   }
   const TIT = id => (R[id] && R[id].titulo) || (P[id] && P[id].titulo) || (IGA[id] && IGA[id].titulo) || id;
   const aberto = id => { const d = S.dec[id]; return !d || !d.s || d.s === 'ajuste'; };
@@ -3299,21 +3305,21 @@ window.iniciarApp = function () {
   }
   const quandoRadio = (it, dia) => { if (!it.ev) return ''; const n = diasEntre(dia, it.ev); return n === 0 ? 'hoje' : n === 1 ? 'amanhã' : n < 0 ? 'em ' + fmtCurto(it.ev) : 'dia ' + fmtCurto(it.ev); };
   function textoRadio() {
-    const dia = S.rdia === 'amanha' ? somaDias(DADOS.hojeISO, 1) : DADOS.hojeISO, { porSec } = radioLista(dia), L = ['Avisos para a rádio · ' + fmtCurto(dia), ''];
+    const dia = diaRadioSel(), { porSec } = radioLista(dia), L = ['Avisos para a rádio · ' + fmtCurto(dia), ''];
     RSEC.forEach(([k, nome]) => { const gs = porSec[k]; if (!gs.length) return; L.push(nome.toUpperCase());
       gs.forEach(g => { if (g.nome) L.push(g.nome + ':'); g.its.forEach(it => L.push((g.nome ? '  - ' : '- ') + it.titulo + (quandoRadio(it, dia) ? ' (' + quandoRadio(it, dia) + ')' : '') + '. ' + plain(it.resumo || ''))); }); L.push(''); });
     return L.join('\n').trim();
   }
   function vistaRadio() {
-    const hoje = DADOS.hojeISO, dia = S.rdia === 'amanha' ? somaDias(hoje, 1) : hoje, { porSec, fora, total } = radioLista(dia);
+    const hoje = DADOS.hojeISO, d1 = proxUtil(hoje), d2 = proxUtil(somaDias(hoje, 1)), dia = diaRadioSel(), { porSec, fora, total } = radioLista(dia);
     const chip = (k, t) => `<button type="button" data-acao="rdia" data-v="${k}" aria-pressed="${(S.rdia || 'hoje') === k}">${t}</button>`;
     const item = (it, g) => `<li><b>${esc(it.titulo)}</b>${quandoRadio(it, dia) ? ` <span class="vi-meta">· ${esc(quandoRadio(it, dia))}</span>` : ''}<p>${marca(esc(it.resumo || ''))}</p></li>`;
     const secs = RSEC.map(([k, nome]) => { const gs = porSec[k]; if (!gs.length) return '';
       return `<section class="esc-grupo"><h3 class="vi-h3 esc-grupo-t">${nome}</h3>${gs.map(g => g.nome ? `<div class="esc-rgrupo"><h4>${ic('church')}${esc(g.nome)}</h4><ul class="esc-rlista">${g.its.map(it => item(it, g)).join('')}</ul></div>` : `<ul class="esc-rlista">${g.its.map(it => item(it, g)).join('')}</ul>`).join('')}</section>`; }).join('');
     const prox = fora.map(it => { const p = diasRadio((S.dec[it.id] || {}).radio).find(d => d > dia); return `<li><b>${esc(it.titulo)}</b> <span class="vi-meta">· ${p ? 'próximo aviso ' + fmtCurto(p) : 'sem aviso pela frente'}</span></li>`; }).join('');
     return `<div class="esc-home"><h2 class="vi-h2">Avisos na rádio</h2>
-      <p class="vi-lede">O resumão junta tudo o que foi marcado com Rádio e tem aviso no dia. Notícias da mesma paróquia vêm juntas. Nada foi lido no ar ainda.</p>
-      <div class="esc-filtros"><div class="vi-chips" role="group" aria-label="Dia">${chip('hoje', 'Hoje, ' + fmtCurto(hoje))}${chip('amanha', 'Amanhã, ' + fmtCurto(somaDias(hoje, 1)))}</div></div>
+      <p class="vi-lede">O resumão junta tudo o que foi marcado com Rádio e tem aviso no dia. Os avisos saem só de segunda a sexta; evento de fim de semana é avisado até a sexta. Notícias da mesma paróquia vêm juntas. Nada foi lido no ar ainda.</p>
+      <div class="esc-filtros"><div class="vi-chips" role="group" aria-label="Dia">${chip('hoje', (d1 === hoje ? 'Hoje, ' : 'Próximo dia útil, ') + fmtCurto(d1))}${chip('amanha', (d2 === somaDias(hoje, 1) ? 'Amanhã, ' : 'Dia útil seguinte, ') + fmtCurto(d2))}</div></div>
       ${total ? secs + `<p class="esc-acoes esc-acoes--linha"><button type="button" class="vi-btn vi-btn--bloco" data-acao="copiar-radio">${ic('copy')}Copiar o resumão</button></p><p class="vi-meta esc-live" id="aviso-copia" role="status" aria-live="polite"></p>` : `<div class="vi-vazio">${ic('megaphone')}<b>Nenhum aviso para este dia</b><p>Na Início, marque Rádio em "O que fazer com isto" e escolha a frequência.</p></div>`}
       ${prox ? `<details class="esc-arq"><summary>Marcados para a rádio sem aviso neste dia <small>${fora.length}</small></summary><ul>${prox}</ul></details>` : ''}
     </div>`;
