@@ -1567,6 +1567,18 @@ button.esc-foto:hover { border-color: rgba(var(--vi-primaria-700-rgb), .28); box
 .esc-check{display:flex;gap:10px;align-items:center;margin:12px 0;font-size:var(--vi-tam-sm)}
 .esc-check input{width:20px;height:20px;accent-color:var(--vi-primaria-750)}
 
+
+.esc-agenda{margin:18px 0 28px}
+.esc-ag{list-style:none;margin:10px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.esc-ag-b{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:6px;width:100%;height:100%;min-height:96px;padding:12px;border:1px solid var(--vi-borda,#d9d4c8);border-radius:10px;background:var(--vi-fundo-card,#fff);cursor:pointer;font-size:var(--vi-tam-sm)}
+.esc-ag-b:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.esc-ag-dia--hoje .esc-ag-b{border-width:2px}
+.esc-ag-d b{font-size:1.25em}
+.esc-ag-lit{display:flex;align-items:center;gap:6px;opacity:.8}
+.esc-ag-b ul{margin:0;padding-left:16px}
+.esc-ag-vazio,.esc-ag-mais{opacity:.6}
+.esc-destinos{margin-top:12px}
+.esc-item-ig{display:grid;gap:10px}
 </style>
 </head>
 <body>
@@ -1634,14 +1646,14 @@ window.iniciarApp = function () {
     pd: Object.assign({ tipo: 'decreto', assunto: '', material: '', risco: '', campos: {} }, store.get('esc-pedido-v1', {}))
   };
   const hash = (location.hash || '').replace('#', '');
-  if (['home', 'equipe', 'pedidos', 'crise', 'aprov', 'pautas', 'papa', 'fontes', 'par', 'insta', 'festas', 'clero', 'dioc', 'calendario', 'csd', 'conexao', 'coleta'].includes(hash)) S.aba = hash;
+  if (['home', 'pedidos', 'fontes', 'par', 'festas', 'calendario', 'conexao', 'coleta'].includes(hash)) S.aba = hash; else if (hash && ABA_ANTIGA[hash]) S.aba = ABA_ANTIGA[hash];
 
   const STATUS = { aprovado: 'Aprovado', ajuste: 'Ajustar', descartado: 'Descartar' };
   const REL = { rel: 'Relevante', loc: 'Só local', no: 'Não vale' };
   const URG = { alta: 'Urgência alta', media: 'Urgência média', baixa: 'Urgência baixa' };
   const REC = { sim: 'Recomendada', ressalva: 'Com ressalva', opcional: 'Opcional', nao: 'Descartada' };
   const decidido = id => !!(S.dec[id] && S.dec[id].s);
-  const pendentes = () => ATIVAS().filter(id => !decidido(id)).length;
+  const pendentes = () => feedItens().filter(it => !it.soLoc && aberto(it.id)).length;
   const GH = { st: 'off', msg: 'Não configurado', ts: 0, sha: '', base: null, sujo: false, enviando: false, falhas: 0, cfg: store.get('esc-sync-v1', { repo: 'comunicacao-diocese-uberlandia/ESCRITORIO', token: '', ramo: 'dados' }) };
   const GRUPOS_SIN = [['dec', 'esc-dec-v1', {}], ['ig', 'esc-ig-v1', {}], ['rel', 'esc-rel-v1', {}], ['cal', 'esc-cal-v1', {}], ['aut', 'esc-aut-v1', {}]];
   function gravaGrupos() {
@@ -1679,7 +1691,10 @@ window.iniciarApp = function () {
       const d = S.dec[id];
       L.push(`- ${d && d.s ? STATUS[d.s] : 'Sem decisão'}${d && d.s ? porQuem('dec:' + id).replace(' · ', ' (por ') + ')' : ''}: ${R[id].titulo}`);
       if (d && d.s === 'ajuste' && d.n) L.push(`  Ajuste pedido: ${d.n}`);
+      if (d && d.fm && d.fm.length) L.push(`  Fazer: ${nomesFm(d.fm)}`);
     });
+    const fora = Object.keys(S.dec).filter(id => S.dec[id] && S.dec[id].s && ORDEM.indexOf(id) < 0);
+    if (fora.length) { L.push('', 'Pautas e publicações'); fora.forEach(id => { const d = S.dec[id]; L.push(`- ${STATUS[d.s]}: ${TIT(id)}${d.fm && d.fm.length ? ' (fazer: ' + nomesFm(d.fm) + ')' : ''}${d.s === 'ajuste' && d.n ? '. Ajuste: ' + d.n : ''}`); }); }
     const ab = Object.keys(S.ab).sort((a, b) => S.ab[b] - S.ab[a]);
     L.push('', 'Pautas que abri');
     if (ab.length) ab.forEach(id => L.push(`- ${P[id].titulo} (${quando(S.ab[id])})`)); else L.push('- Nenhuma aberta');
@@ -1779,7 +1794,7 @@ window.iniciarApp = function () {
         <button type="button" class="vi-btn-ic vi-btn-ic--sm vi-btn-ic--cinza" data-acao="copiar-campo" data-i="${i}" aria-label="Copiar ${esc(c[0])}">${ic('copy')}</button></div>`;
     }).join('');
     const pend = r.pendencias.map(t => `<div class="vi-ficha-it">${ic('warning-circle')}<div><p>${esc(t)}</p></div></div>`).join('');
-    return `<nav class="vi-trilha esc-trilha" aria-label="Trilha"><button type="button" class="esc-voltar" data-acao="voltar">${ic('arrow-left')}Voltar para a fila</button></nav>
+    return `<nav class="vi-trilha esc-trilha" aria-label="Trilha"><button type="button" class="esc-voltar" data-acao="voltar">${ic('arrow-left')}Voltar para o início</button></nav>
     <div class="vi-grade-lateral esc-grade">
       <div>
         <p class="vi-rotulo vi-rotulo--ouro">${esc(r.tipo)} · ${esc(r.agente)}</p>
@@ -1794,7 +1809,7 @@ window.iniciarApp = function () {
       <aside><div class="esc-aside">
         <section class="vi-ficha"><h3>Sua decisão</h3>
           <p class="vi-meta esc-sp">${seloStatus(r.id)}</p>
-          ${segDecisao(r.id)}${notaAjuste(r.id)}
+          ${segDecisao(r.id)}${notaAjuste(r.id)}${destinosHtml(r.id)}
           <div class="vi-ficha-it">${ic('users-three')}<div><b>Revisão</b><p>${esc(r.revisa)}</p></div></div>
           <div class="vi-ficha-it">${ic('seal-check')}<div><b>Aprovação final</b><p>${esc(r.aprova)}</p></div></div>
           <div class="vi-ficha-it">${ic('newspaper')}<div><b>Pauta de origem</b><p>${esc(o.fonte)}${o.data ? ', ' + esc(o.data) : ''}</p><a class="vi-link" href="${esc(o.url)}" target="_blank" rel="noopener">Abrir fonte ${ic('arrow-up-right', 'vi-go')}</a></div></div>
@@ -2477,15 +2492,6 @@ window.iniciarApp = function () {
       addS(somaDias(g.iso, -9), { t: `Divulgar a novena de ${g.nome} (festa em ${fmtCurto(g.iso)})`, ed: 'Paróquias' });
       addS(somaDias(g.iso, -3), { t: `Divulgar o tríduo de ${g.nome} (festa em ${fmtCurto(g.iso)})`, ed: 'Paróquias' });
     });
-    const dd = {}, addD = (iso, t) => (dd[iso] = dd[iso] || []).push(t);
-    [2026, 2027].forEach(y => {
-      DADOS.clero.forEach(x => { if (x.an) addD(ymd(y, x.an[1], x.an[0]), `Aniversário de ${x.n}`); if (x.op) addD(ymd(y, x.op[1], x.op[0]), `${x.n}: ${y - x.op[2]} anos de ordenação presbiteral`); });
-      DADOS.dioc.forEach(x => { if (x.crd) addD(ymd(y, x.crd[1], x.crd[0]), `${x.n}: ${y - x.crd[2]} anos de paróquia`); });
-    });
-    Object.keys(dd).forEach(iso => {
-      const a = dd[iso]; add({ k: 'd:' + iso, iso, t: a.length === 1 ? a[0] : `Datas da Diocese (${a.length})`, curto: a.length === 1 ? a[0] : `${a.length} datas da Diocese`, n: a.join('. ') + '.', ed: 'Diocese', tp: 'dioc', p: 6 });
-      addS(iso, { t: `Mensagem de parabéns: ${a.join('; ')}`, ed: 'Diocese' });
-    });
     DADOS.rascunhos.forEach(r => {
       const m = String(r.publicar || '').match(/^(\d{1,2})\/(\d{2})/); if (m) { const y = Number(m[2]) >= 9 ? 2026 : 2027; add({ k: 'r:' + r.id, iso: ymd(y, m[2], m[1]), t: r.titulo, curto: r.titulo, n: 'Publicar ' + r.publicar + '.', ed: edRasc(r), tp: 'rasc', p: 2, r: r.id }); }
     });
@@ -2604,11 +2610,10 @@ window.iniciarApp = function () {
 
   const DIAS_L = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
   const MENU = [
-    ['hoje', 'Hoje', 'house', [['home', 'Home'], ['calendario', 'Calendário'], ['aprov', 'Para aprovar'], ['pautas', 'Pautas do dia'], ['coleta', 'Novidades'], ['pedidos', 'Novo pedido']]],
-    ['radar', 'Radar', 'globe-hemisphere-west', [['papa', 'Papa'], ['insta', 'Instagram'], ['csd', 'Centro e Museu'], ['festas', 'Festas'], ['fontes', 'Fontes'], ['par', 'Perfis']]],
-    ['diocese', 'Diocese', 'church', [['clero', 'Clero'], ['dioc', 'Paróquias']]],
-    ['equipe', 'Equipe e crise', 'users-three', [['equipe', 'Equipe'], ['crise', 'Crise'], ['conexao', 'Conexão']]]
+    ['home', 'Início', 'house'], ['calendario', 'Calendário', 'calendar-check'], ['festas', 'Festas', 'church'],
+    ['pedidos', 'Novo pedido', 'note-pencil'], ['fontes', 'Fontes', 'globe-hemisphere-west'], ['par', 'Perfis', 'instagram-logo'], ['conexao', 'Conexão', 'link']
   ];
+  const ABA_ANTIGA = { aprov: 'home', pautas: 'home', papa: 'home', insta: 'home', csd: 'home', clero: 'home', dioc: 'home', equipe: 'home', crise: 'home' };
   const CL = {}; (DADOS.clero || []).forEach(x => CL[x.s] = x);
   const PD = {}; (DADOS.dioc || []).forEach(x => PD[x.s] = x);
   const pad2 = n => String(n).padStart(2, '0');
@@ -2620,11 +2625,9 @@ window.iniciarApp = function () {
       <div class="esc-quem-bt">${QUEM.map(n => `<button type="button" class="vi-btn vi-btn--bloco" data-acao="quem" data-v="${esc(n)}">${ic('user')}${esc(n)}</button>`).join('')}</div></section>`;
   }
   function menuHtml() {
-    const g = MENU.find(m => m[3].some(t => t[0] === S.aba)) || MENU[0];
-    const grupos = MENU.map(m => `<button type="button" role="tab" data-aba="${m[3][0][0]}" aria-selected="${m[0] === g[0]}">${ic(m[2])}${m[1]}</button>`).join('');
-    const sub = g[3].map(t => `<button type="button" role="tab" data-aba="${t[0]}" aria-selected="${t[0] === S.aba}">${t[1]}${t[0] === 'aprov' ? ' <small id="n-aprov">0</small>' : t[0] === 'insta' ? ' <small id="n-insta">0</small>' : t[0] === 'csd' ? ' <small id="n-csd">0</small>' : ''}</button>`).join('');
+    const abas = MENU.map(m => `<button type="button" role="tab" data-aba="${m[0]}" aria-selected="${m[0] === S.aba}">${ic(m[2])}${m[1]}${m[0] === 'home' ? ' <small id="n-aprov">0</small>' : ''}</button>`).join('');
     const quem = `<p class="esc-quem">${ic('user')}<span>Acessando como <b>${esc(S.quem)}</b></span><button type="button" class="vi-btn vi-btn--fantasma vi-btn--sm" data-acao="trocar-quem">Trocar</button><button type="button" class="esc-sync esc-sync--${!ghRepo() || !GH.cfg.token ? 'off' : GH.st}" id="sync-ind" data-aba="conexao">${esc(ghTexto())}</button></p>`;
-    return `${quem}<div class="esc-menu"><div class="vi-abas" role="tablist" aria-label="Áreas do escritório">${grupos}</div><div class="esc-sub" role="tablist" aria-label="${esc(g[1])}">${sub}</div></div>`;
+    return `${quem}<div class="esc-menu"><div class="vi-abas" role="tablist" aria-label="Áreas do escritório">${abas}</div></div>`;
   }
   function datasProx(limite) {
     const hoje = DADOS.hojeISO, y = Number(hoje.slice(0, 4)), L = [];
@@ -3090,20 +3093,162 @@ window.iniciarApp = function () {
   window.addEventListener('online', () => ghPuxa(true));
   setInterval(() => { if (document.visibilityState === 'visible') ghPuxa(false); }, GH_SEG * 1000);
 
+
+  /* ===== Início: agenda dos próximos dias e lista única por importância ===== */
+  const VALID_REC = 7, VALID_OUT = 4;
+  const FORMATOS = [['site', 'Matéria no site', 'newspaper'], ['ig', 'Instagram', 'instagram-logo'], ['fb', 'Facebook', 'globe-hemisphere-west'], ['car', 'Carrossel', 'images'], ['guardar', 'Só guardar', 'tray']];
+  const nomesFm = fm => fm.map(x => (FORMATOS.find(f => f[0] === x) || [0, x])[1]).join(', ');
+  const TIT = id => (R[id] && R[id].titulo) || (P[id] && P[id].titulo) || (IGA[id] && IGA[id].titulo) || id;
+  const aberto = id => { const d = S.dec[id]; return !d || !d.s || d.s === 'ajuste'; };
+  const isoDM = t => { const m = String(t || '').match(/(\d{1,2})\/(\d{2})(?:\/(\d{4}))?/); return m ? `${m[3] || DADOS.hojeISO.slice(0, 4)}-${m[2]}-${String(m[1]).padStart(2, '0')}` : ''; };
+  Object.assign(S, { fs: 'decidir', ft: 'todos', arq: false });
+  const RECW = { sim: 3, ressalva: 2, opcional: 1, nao: 0 }, URGW = { alta: 2, media: 1, baixa: 0 };
+
+  function feedItens() {
+    const hoje = DADOS.hojeISO, L = [], venc = [];
+    const esperada = {}; calItens().L.forEach(x => { if (x.r && x.tp === 'papa') esperada[x.r] = x.iso; });
+    const classe = (it) => {
+      const ev = it.ev, ref = it.ref;
+      if (ev ? diasEntre(ev, hoje) >= 3 : (ref && diasEntre(ref, hoje) > (it.recw >= 3 ? VALID_REC : VALID_OUT))) return 'vencida';
+      const d = ev ? diasEntre(hoje, ev) : (ref ? -diasEntre(ref, hoje) : null);
+      if (d === null) return 'semdata';
+      if (d >= -1 && d <= 1) return 'hoje';
+      if (d >= 2 && d <= 14) return 'prox';
+      if (d > 14) return 'depois';
+      return 'semdata';
+    };
+    const poe = it => { it.sec = classe(it); const dd = it.ev || it.ref;
+      it.score = it.recw * 10 + it.urgw * 5 + (it.sec === 'hoje' ? 8 : 0) + Math.max(0, 5 - (dd ? Math.abs(diasEntre(dd, hoje)) : 5));
+      (it.sec === 'vencida' ? venc : L).push(it); };
+    const usadas = new Set();
+    ORDEM.forEach(rid => {
+      const r = R[rid]; if (!r) return;
+      const pa = r.pauta && P[r.pauta] ? P[r.pauta] : DADOS.pautas.find(x => x.rascunho === rid);
+      if (pa) usadas.add(pa.id);
+      const org = r.origem || {};
+      poe({ id: rid, rid, pid: pa ? pa.id : '', k: 'rasc', tipo: grupoDe(r) === 'Radar do Papa' ? 'papa' : grupoDe(r) === 'Instagram das paróquias' ? 'par' : 'noticia',
+        titulo: r.titulo, resumo: pa ? pa.porque : r.resumo, ev: eventoDe(rid) || esperada[rid] || '', ref: pa ? isoDM(pa.data) : isoDM(org.data),
+        rec: pa ? pa.rec : 'ressalva', recw: pa ? RECW[pa.rec] : 2, urgw: pa ? URGW[pa.urgencia] : (String(r.prazo).startsWith('Hoje') ? 2 : 1), fonte: pa ? pa.fonte : org.fonte, url: pa ? pa.url : org.url, quando: r.prazo, r, pa });
+    });
+    DADOS.pautas.forEach(pa => {
+      if (usadas.has(pa.id) || pa.rec === 'nao') return;
+      poe({ id: pa.id, rid: '', pid: pa.id, k: 'pauta', tipo: 'noticia', titulo: pa.titulo, resumo: pa.porque, ev: eventoDe(pa.id), ref: isoDM(pa.data),
+        rec: pa.rec, recw: RECW[pa.rec], urgw: URGW[pa.urgencia], fonte: pa.fonte, url: pa.url, quando: pa.prazo, pa, fmSug: pa.formatos });
+    });
+    Object.keys(IGP).forEach(id => {
+      const x = IGP[id];
+      poe({ id, rid: '', pid: '', k: 'ig', tipo: 'par', titulo: x.titulo, resumo: x.resumo, ev: x.ev || '', ref: x.iso, rec: x.site.n === 'rel' ? 'sim' : 'opcional',
+        recw: x.site.n === 'rel' ? 2 : 0, urgw: 0, ig: x, soLoc: x.site.n !== 'rel' });
+    });
+    ((DADOS.csd || {}).posts || []).forEach(x => {
+      poe({ id: x.id, rid: '', pid: '', k: 'ig', tipo: 'csd', titulo: x.titulo, resumo: x.resumo, ev: x.ev || '', ref: x.iso, rec: 'sim', recw: 2, urgw: 1, ig: IGA[x.id] });
+    });
+    const ord = (a, b) => b.score - a.score || (b.ref || '').localeCompare(a.ref || '');
+    L.sort(ord); venc.sort(ord);
+    L.vencidas = venc;
+    return L;
+  }
+
+  function destinosHtml(id, sug) {
+    const d = S.dec[id] || {}, fm = d.fm || [];
+    const dica = !fm.length && sug && sug.length ? `<p class="vi-meta">O Radar sugere: ${esc(sug.join(', '))}.</p>` : '';
+    return `<div class="esc-destinos"><span class="vi-rotulo">O que fazer com isto</span><div class="vi-chips" role="group" aria-label="Destino">${FORMATOS.map(f => `<button type="button" data-acao="fm" data-id="${id}" data-v="${f[0]}" aria-pressed="${fm.indexOf(f[0]) >= 0}">${f[1]}</button>`).join('')}</div>${dica}</div>`;
+  }
+  function relHtml(id) {
+    const r = S.rel[id] || {};
+    const b = (v, i, t) => `<button type="button" data-acao="rel" data-id="${id}" data-v="${v}" aria-pressed="${r.s === v}">${ic(i)}${t}</button>`;
+    return `<div class="vi-seg" role="group" aria-label="Relevância para a Diocese">${b('rel', 'check', 'Relevante')}${b('loc', 'house', 'Só local')}${b('no', 'x-circle', 'Não vale')}</div>`;
+  }
+  const TIPO_SELO = { noticia: ['Notícia', 'newspaper'], papa: ['Radar do Papa', 'seal-check'], par: ['Paróquias', 'church'], csd: ['Centro e Museu', 'buildings'] };
+  function quandoTxt(it) {
+    const dd = it.ev || it.ref, hoje = DADOS.hojeISO; if (!dd) return '';
+    const n = diasEntre(hoje, dd);
+    const rot = it.ev ? (n === 0 ? 'Acontece hoje' : n === 1 ? 'Amanhã' : n === -1 ? 'Foi ontem' : n > 1 ? 'Em ' + n + ' dias (' + fmtCurto(dd) + ')' : 'Foi há ' + (-n) + ' dias') : (n === 0 ? 'Saiu hoje' : n === -1 ? 'Saiu ontem' : 'Saiu em ' + fmtCurto(dd));
+    return rot;
+  }
+  function cartaoItem(it) {
+    const d = S.dec[it.id] || {}, ts = TIPO_SELO[it.tipo];
+    if (it.k === 'ig') {
+      return `<li${apar(it.id)}><div class="esc-item-ig">
+        <div class="esc-selos">${selo(ts[0], 'vi-selo--ouro', ts[1])}${it.ig.par ? selo(it.ig.par.paroquia, 'vi-selo--cinza') : ''}${it.ev ? selo(quandoTxt(it), 'vi-selo--cinza', 'calendar-blank') : ''}${seloStatus(it.id)}</div>
+        ${igPost(it.ig)}
+        <div class="esc-acoes">${segDecisao(it.id)}</div>${notaAjuste(it.id)}${destinosHtml(it.id, ['Instagram'])}
+      </div></li>`;
+    }
+    const pend = it.r ? `<p class="esc-pend">${ic('warning-circle')}<span>${it.r.pendencias.length} pendências antes de publicar. ${esc(it.r.pendencias[0] || '')}</span></p>` : '';
+    return `<li${apar(it.id)}><article class="vi-card esc-item"><div class="vi-card-tx">
+      <div class="esc-selos">${seloIdade(it.id)}${selo(ts[0], 'vi-selo--ouro', ts[1])}${it.rec === 'sim' ? selo('Radar recomenda', '', 'check-circle') : it.rec === 'ressalva' ? selo('Com ressalva', 'vi-selo--cinza', 'warning-circle') : selo('Opcional', 'vi-selo--cinza')}${quandoTxt(it) ? selo(quandoTxt(it), it.sec === 'hoje' ? 'vi-selo--vermelho' : 'vi-selo--cinza', 'calendar-blank') : ''}${seloStatus(it.id)}</div>
+      <h3 class="vi-card-t">${esc(it.titulo)}</h3>
+      <p class="vi-card-s">${marca(esc(it.resumo || ''))}</p>
+      ${pend}
+      <div class="esc-acoes esc-acoes--linha">
+        ${it.rid ? `<button type="button" class="vi-btn vi-btn--sm" data-acao="ver-rascunho" data-id="${it.rid}">Ler rascunho ${ic('arrow-right', 'vi-go')}</button>` : ''}
+        ${it.url ? `<a class="vi-btn vi-btn--sec vi-btn--sm" href="${esc(it.url)}" target="_blank" rel="noopener"${it.pid ? ` data-acao="abrir" data-id="${it.pid}"` : ''}>${ic('arrow-up-right')}Abrir fonte</a>` : ''}
+      </div>
+      <div class="esc-acoes esc-acoes--linha">${relHtml(it.id)}</div>
+      <div class="esc-acoes">${segDecisao(it.id)}</div>${notaAjuste(it.id)}${destinosHtml(it.id, it.fmSug)}
+    </div></article></li>`;
+  }
+
+  function agendaHtml() {
+    const hoje = DADOS.hojeISO, { L } = calItens();
+    const dias = [];
+    for (let i = 0; i < 7; i++) {
+      const iso = somaDias(hoje, i), dt = new Date(iso + 'T12:00:00Z'), lit = (DADOS.lit || {})[iso];
+      const its = ordItens(L.filter(x => x.iso === iso && x.tp !== 'dioc' && x.tp !== 'sug' && estadoItem(x) !== 'no'));
+      const mostra = its.slice(0, 3).map(x => `<li>${esc(x.curto || x.t)}</li>`).join('');
+      dias.push(`<li class="esc-ag-dia${i === 0 ? ' esc-ag-dia--hoje' : ''}"><button type="button" class="esc-ag-b" data-acao="cal-ir" data-id="${iso}" aria-label="Abrir ${fmtCurto(iso)} no calendário">
+        <span class="esc-ag-d"><b>${dt.getUTCDate()}</b> ${DIAS[dt.getUTCDay()]}${i === 0 ? ' · hoje' : i === 1 ? ' · amanhã' : ''}</span>
+        ${lit ? `<span class="esc-ag-lit"><span class="esc-cor esc-cor--${esc(lit.c)}" aria-hidden="true"></span>${esc(lit.t.split(' — ')[0])}</span>` : ''}
+        ${mostra ? `<ul>${mostra}</ul>` : '<span class="esc-ag-vazio">Sem itens</span>'}${its.length > 3 ? `<span class="esc-ag-mais">+${its.length - 3}</span>` : ''}</button></li>`);
+    }
+    return `<section class="esc-agenda" aria-labelledby="ag-t"><h2 class="vi-h3" id="ag-t">Próximos 7 dias</h2><ul class="esc-ag">${dias.join('')}</ul>
+      <p class="esc-acoes esc-acoes--linha"><button type="button" class="vi-btn vi-btn--sec vi-btn--sm" data-aba="calendario">${ic('calendar-check')}Calendário completo</button></p></section>`;
+  }
+
+  const SECOES = [['hoje', 'Hoje e factuais', 'O que aconteceu ou acontece entre ontem e amanhã.'], ['prox', 'Próximos dias', 'Datas nas próximas duas semanas.'], ['depois', 'Mais adiante', 'Datas além de duas semanas.'], ['semdata', 'Ainda valem', 'Saíram há alguns dias ou não têm data marcada.']];
+  function vistaInicio() {
+    const todos = feedItens(), venc = todos.vencidas || [];
+    const porTipo = it => S.ft === 'todos' ? !it.soLoc : it.tipo === S.ft;
+    const base = todos.filter(porTipo);
+    const st = it => { const d = S.dec[it.id]; return !d || !d.s || d.s === 'ajuste' ? 'decidir' : d.s === 'aprovado' ? 'aprovado' : 'descartado'; };
+    const cont = k => base.filter(it => k === 'todos' || st(it) === k).length;
+    const lista = base.filter(it => S.fs === 'todos' || st(it) === S.fs);
+    const chipS = (k, t) => `<button type="button" data-acao="fs" data-v="${k}" aria-pressed="${S.fs === k}">${t} <small>${cont(k)}</small></button>`;
+    const chipT = (k, t) => `<button type="button" data-acao="ft" data-v="${k}" aria-pressed="${S.ft === k}">${t}</button>`;
+    const secs = SECOES.map(([k, nome, sub]) => {
+      const its = lista.filter(it => it.sec === k);
+      const cap = k === 'hoje' ? 8 : 5, ini = its.slice(0, cap), resto = its.slice(cap);
+      return its.length ? `<section class="esc-grupo"><h3 class="vi-h3 esc-grupo-t">${nome} <small>${its.length}</small></h3><p class="vi-meta">${sub}</p><ul class="esc-lista">${ini.map(cartaoItem).join('')}</ul>${resto.length ? `<details class="esc-arq"><summary>Ver mais ${resto.length}</summary><ul class="esc-lista">${resto.map(cartaoItem).join('')}</ul></details>` : ''}</section>` : '';
+    }).join('');
+    const pend = pendentes();
+    const dataExt = new Date(DADOS.hojeISO + 'T12:00:00Z');
+    const arq = venc.length ? `<details class="esc-arq"${S.arq ? ' open' : ''}><summary data-acao="arq">${ic('calendar-blank')}Vencidas, já fora da lista <small>${venc.length}</small></summary>
+      <p class="vi-meta">Passaram do prazo e não pedem mais decisão. As datas continuam no calendário.</p><ul>${venc.slice(0, 40).map(x => `<li><b>${esc(x.titulo)}</b></li>`).join('')}</ul></details>` : '';
+    return `<div class="esc-home">
+      <p class="vi-lede">Olá, ${esc(S.quem)}. Hoje é ${DIAS_L[dataExt.getUTCDay()]}, ${dataExt.getUTCDate()} de ${MESES_L[dataExt.getUTCMonth()]}. ${pend ? pend + (pend === 1 ? ' item espera' : ' itens esperam') + ' sua decisão.' : 'Nada espera sua decisão.'} Nada foi publicado.</p>
+      ${agendaHtml()}
+      <h2 class="vi-h2">Para decidir</h2>
+      <div class="esc-filtros"><div class="vi-chips" role="group" aria-label="Situação">${chipS('decidir', 'Para decidir')}${chipS('aprovado', 'Aprovados')}${chipS('descartado', 'Descartados')}${chipS('todos', 'Todos')}</div>
+        <div class="vi-chips" role="group" aria-label="Tipo">${chipT('todos', 'Tudo')}${chipT('noticia', 'Notícias')}${chipT('papa', 'Papa')}${chipT('par', 'Paróquias')}${chipT('csd', 'Centro e Museu')}</div></div>
+      ${secs || `<div class="vi-vazio">${ic('check-circle')}<b>Nada nesta lista</b><p>Troque o filtro para ver os demais.</p></div>`}
+      ${arq}
+      <p class="esc-acoes esc-acoes--linha"><button type="button" class="vi-btn vi-btn--bloco" data-acao="copiar-dec">${ic('copy')}Copiar decisões</button></p><p class="vi-meta esc-live" id="aviso-copia" role="status" aria-live="polite"></p>
+    </div>`;
+  }
+
   function render() {
     const y = window.scrollY;
     if (!S.quem) { $('#menu').innerHTML = ''; $('#vista').innerHTML = entradaHtml(); return; }
     $('#menu').innerHTML = menuHtml();
     const na = $('#n-aprov'); if (na) na.textContent = pendentes();
-    const nc = $('#n-csd'); if (nc) nc.textContent = csdAtivos().filter(p => !igMarcado(p.id)).length;
-    const ni = $('#n-insta'); if (ni) ni.textContent = Object.keys(IGP).filter(id => !igMarcado(id)).length;
-    $('#vista').innerHTML = S.aba === 'calendario' ? vistaCalendario() : S.aba === 'home' ? vistaHome() : S.aba === 'equipe' ? vistaEquipe() : S.aba === 'pedidos' ? vistaPedidos() : S.aba === 'crise' ? vistaCrise() : S.aba === 'par' ? vistaParoquias() : S.aba === 'insta' ? vistaInsta() : S.aba === 'aprov' ? (S.leitor ? vistaLeitor() : vistaFila()) : S.aba === 'pautas' ? vistaPautas() : S.aba === 'papa' ? vistaPapa() : S.aba === 'festas' ? vistaFestas() : S.aba === 'clero' ? vistaClero() : S.aba === 'dioc' ? vistaDioc() : S.aba === 'csd' ? vistaCsd() : S.aba === 'conexao' ? vistaConexao() : S.aba === 'coleta' ? vistaColeta() : vistaFontes();
+    $('#vista').innerHTML = S.aba === 'calendario' ? vistaCalendario() : S.aba === 'home' ? (S.leitor ? vistaLeitor() : vistaInicio()) : S.aba === 'equipe' ? vistaEquipe() : S.aba === 'pedidos' ? vistaPedidos() : S.aba === 'crise' ? vistaCrise() : S.aba === 'par' ? vistaParoquias() : S.aba === 'insta' ? vistaInsta() : S.aba === 'aprov' ? (S.leitor ? vistaLeitor() : vistaFila()) : S.aba === 'pautas' ? vistaPautas() : S.aba === 'papa' ? vistaPapa() : S.aba === 'festas' ? vistaFestas() : S.aba === 'clero' ? vistaClero() : S.aba === 'dioc' ? vistaDioc() : S.aba === 'csd' ? vistaCsd() : S.aba === 'conexao' ? vistaConexao() : S.aba === 'coleta' ? vistaColeta() : vistaFontes();
     window.scrollTo(0, y);
   }
 
   document.addEventListener('click', ev => {
     const aba = ev.target.closest('[data-aba]');
-    if (aba) { S.aba = aba.dataset.aba; if (S.aba !== 'aprov') S.leitor = null; history.replaceState(null, '', '#' + S.aba); render(); return; }
+    if (aba) { S.aba = ABA_ANTIGA[aba.dataset.aba] || aba.dataset.aba; S.leitor = null; history.replaceState(null, '', '#' + S.aba); render(); return; }
     const el = ev.target.closest('[data-acao]'); if (!el) return;
     const a = el.dataset.acao, id = el.dataset.id;
     if (a === 'col-ler') { colLer(); return; }
@@ -3131,8 +3276,8 @@ window.iniciarApp = function () {
     else if (a === 'parte') { S.parte = Number(el.dataset.i); }
     else if (a === 'dec') {
       const atual = S.dec[id] || {};
-      S.dec[id] = atual.s === el.dataset.v ? { s: '', n: atual.n } : { s: el.dataset.v, n: atual.n || '' };
-      reg('dec:' + id, (S.dec[id].s ? STATUS[S.dec[id].s] : 'Desfez a decisão') + ': ' + R[id].titulo);
+      S.dec[id] = atual.s === el.dataset.v ? { s: '', n: atual.n, fm: atual.fm || [] } : { s: el.dataset.v, n: atual.n || '', fm: atual.fm || [] };
+      reg('dec:' + id, (S.dec[id].s ? STATUS[S.dec[id].s] : 'Desfez a decisão') + ': ' + TIT(id));
       save(); render();
       if (S.dec[id].s === 'ajuste') { const c = $(`[data-nota="${id}"]`); if (c) c.focus(); }
       return;
@@ -3144,8 +3289,17 @@ window.iniciarApp = function () {
       const campos = (parte.campos || []).map(c => c[0] + ': ' + c[1]).join('\n\n');
       copiar((campos ? campos + '\n\n' : '') + plain(parte.html)); return;
     }
-    else if (a === 'ver-rascunho') { S.aba = 'aprov'; S.leitor = id; S.parte = 0; history.replaceState(null, '', '#aprov'); window.scrollTo(0, 0); }
+    else if (a === 'ver-rascunho') { S.aba = 'home'; S.leitor = id; S.parte = 0; history.replaceState(null, '', '#home'); window.scrollTo(0, 0); }
     else if (a === 'filtro') { S.filtro = el.dataset.v; }
+    else if (a === 'fs') { S.fs = el.dataset.v; }
+    else if (a === 'ft') { S.ft = el.dataset.v; }
+    else if (a === 'arq') { S.arq = !S.arq; }
+    else if (a === 'fm') {
+      const at = S.dec[id] || {}, fm = (at.fm || []).slice(), k = fm.indexOf(el.dataset.v);
+      if (k >= 0) fm.splice(k, 1); else fm.push(el.dataset.v);
+      S.dec[id] = { s: at.s === 'ajuste' ? 'ajuste' : (fm.length ? 'aprovado' : (at.s === 'aprovado' ? '' : at.s || '')), n: at.n || '', fm };
+      reg('dec:' + id, 'Destino: ' + (fm.map(x => (FORMATOS.find(f => f[0] === x) || [0, x])[1]).join(', ') || 'nenhum') + ' · ' + TIT(id)); save(); render(); return;
+    }
     else if (a === 'urg') { S.urg = el.dataset.v; }
     else if (a === 'limpar-ab') { S.ab = {}; save(); }
     else if (a === 'calf') { S.calf = el.dataset.v; }
@@ -3186,7 +3340,7 @@ window.iniciarApp = function () {
       else { S.evs.push({ id: 'e' + Date.now(), d: S.cdia || DADOS.hojeISO, t, ed: f.ed, n: String(f.n || '').trim(), a: !!f.a, por: S.quem, em: Date.now() }); reg('', 'Marcou evento: ' + t); S.evf = { t: '', ed: f.ed, n: '', a: true }; S.evmsg = 'Evento marcado.'; save(); }
     }
     else if (a === 'ev-del') { S.evs = S.evs.filter(e => e.id !== id); reg('', 'Removeu um evento do calendário'); save(); }
-    else if (a === 'rel') { const at = S.rel[id] || {}; S.rel[id] = { s: at.s === el.dataset.v ? '' : el.dataset.v, n: at.n || '' }; reg('rel:' + id, (S.rel[id].s ? REL[S.rel[id].s] : 'Desfez a marcação') + ': publicação do Instagram ' + (IGA[id] ? IGA[id].par.paroquia : id)); save(); }
+    else if (a === 'rel') { const at = S.rel[id] || {}; S.rel[id] = { s: at.s === el.dataset.v ? '' : el.dataset.v, n: at.n || '' }; reg('rel:' + id, (S.rel[id].s ? REL[S.rel[id].s] : 'Desfez a marcação') + ': ' + (IGA[id] ? 'publicação do Instagram ' + IGA[id].par.paroquia : TIT(id))); save(); }
     else if (a === 'ig-editar') { S.edit[id] = true; }
     else if (a === 'ig-salvar') { salvarIg(id); }
     else if (a === 'ig-todos') { DADOS.paroquias.filter(x => x.ig && x.nome_ok && !x.duvida && !estadoIg(x)).forEach(x => S.ig[x.slug] = { s: 'ok', url: urlIg(x.ig) }); reg('', 'Confirmou os perfis de Instagram sugeridos'); save(); }

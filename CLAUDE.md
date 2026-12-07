@@ -205,3 +205,10 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - Primeira leitura (07/12, ~9h): 37 perfis, 443 posts vistos, 153 na janela, 145 com legenda, 0 erros. Levou uns 10 minutos.
 - Tarefa agendada "Escritório: leitura do Instagram", todo dia às 9h15, no Mac (precisa do Mac ligado e do app aberto). Se não rodar, a versão das 9h47 sai sem Instagram novo e diz isso.
 - A pasta `Documentos/Escritorio` foi criada no Mac em 07/12 a pedido do Padre JP, mas a máquina de comandos do app não tem internet; a leitura é feita pelo navegador do app.
+
+## 20. Redesenho da Início e do menu (07/12/2026)
+- Pedido do Padre JP (07/12, 16h15): uma lista só, sem abas repetidas. Menu: Início, Calendário, Festas, Novo pedido, Fontes, Perfis, Conexão. Saíram do menu: Para aprovar, Pautas do dia, Radar do Papa, Instagram, Centro e Museu, Diocese (clero e paróquias), Equipe e Crise. Os dados do clero e das paróquias continuam em `DADOS` para consulta; o código das telas antigas ficou (inativo). `#coleta` abre a leitura da coleta (sem aba).
+- Início = agenda dos próximos 7 dias + lista única (`feedItens()`), ordenada por seção (Hoje e factuais, Próximos dias, Mais adiante, Ainda valem) e por importância. Cada cartão tem relevância, aprovar/ajuste/descartar e "O que fazer com isto" (destinos). Seções mostram 8/5 itens e "Ver mais".
+- Validade: item com data de evento some 3 dias depois dela; sem data, vale 7 dias (rec. "sim") ou 4 dias a partir da data da pauta. Vencidas ficam num bloco recolhido. Factual do dia pesa mais que fila antiga.
+- Posts de Instagram só locais (`loc`/`no`) não entram na contagem de "esperam decisão" e só aparecem com o filtro de tipo.
+- Pendente: pôr `ev` (último dia) nos posts de novena/tríduo; sincronia automática sem token (decisão do Padre JP pendente).

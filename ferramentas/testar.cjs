@@ -62,27 +62,27 @@ async function testeAbas() {
     const { pg, erros: errosTodos } = await abrir(ctx, quem);
     const erros = errosTodos;
     const { vistas, textos } = await todasAbas(pg);
-    ok(vistas.size >= 16, `${quem}: ${vistas.size} abas abertas (${[...vistas].join(', ')})`);
+    ok(vistas.size >= 7, `${quem}: ${vistas.size} abas abertas (${[...vistas].join(', ')})`);
     const ruins = textos.filter(([, t]) => RE_RUIM.test(t)).map(([s, t]) => s + ': "' + t.match(new RegExp('.{0,40}(' + RE_RUIM.source + ').{0,40}'))[0].replace(/\s+/g, ' ') + '"');
     ok(!ruins.length, `${quem}: sem undefined, NaN ou [object` + (ruins.length ? ' -> ' + ruins.join(' | ') : ''));
     const radio = textos.flatMap(([s, t]) => (t.match(new RegExp('.{0,30}(' + RE_RADIO.source + ').{0,30}', 'gi')) || []).filter(x => !/R[áa]dio Am[ée]rica/i.test(x)).map(x => s + ': ' + x.replace(/\s+/g, ' ')));
     ok(!radio.length, `${quem}: sem texto de rádio` + (radio.length ? ' -> ' + [...new Set(radio)].slice(0, 5).join(' | ') : ''));
     // Para aprovar: cada rascunho listado abre
     await pg.click('#menu [role=tab][data-aba="home"]').catch(() => {});
-    const aprov = await pg.$('#menu [data-aba="aprov"]');
-    if (aprov) await aprov.click();
+    await pg.click('[data-acao="fs"][data-v="todos"]').catch(() => {});
     await pg.waitForTimeout(100);
-    const ids = await pg.$$eval('[data-acao="ler"]', l => [...new Set(l.map(b => b.dataset.id))]);
+    const ids = await pg.$$eval('[data-acao="ver-rascunho"]', l => [...new Set(l.map(b => b.dataset.id))]);
     let abriu = 0;
     for (const id of ids) {
-      await pg.click(`[data-acao="ler"][data-id="${id}"]`);
+      await pg.$$eval('details.esc-arq', l => l.forEach(d => d.open = true));
+      await pg.click(`[data-acao="ver-rascunho"][data-id="${id}"]`);
       await pg.waitForTimeout(60);
       const t = await pg.evaluate(() => document.body.innerText);
       if (!RE_RUIM.test(t) && (await pg.$('[data-acao="voltar"]'))) abriu++;
       await pg.click('[data-acao="voltar"]').catch(() => {});
       await pg.waitForTimeout(40);
     }
-    ok(ids.length > 0 && abriu === ids.length, `${quem}: Para aprovar lista ${ids.length} rascunhos e ${abriu} abrem sem erro (${ids.join(' ')})`);
+    ok(ids.length > 0 && abriu === ids.length, `${quem}: a Início lista ${ids.length} rascunhos e ${abriu} abrem sem erro (${ids.join(' ')})`);
     const errs = erros.filter(e => !/status of 404/.test(e));
     ok(!errs.length, `${quem}: zero erro de console (404 da coleta ainda inexistente é esperado)` + (errs.length ? ' -> ' + errs.slice(0, 3).join(' | ') : ''));
     await ctx.close();
@@ -173,9 +173,8 @@ async function testeSync() {
   await J.pg.waitForTimeout(2500);
   ok(!!gh.ramos.dados, 'O ramo dados foi criado pela página');
   // João aprova o primeiro rascunho
-  await J.pg.click('#menu [data-aba="aprov"]').catch(async () => { await J.pg.click('#menu [role=tab][data-aba="home"]'); await J.pg.click('#menu [data-aba="aprov"]'); });
-  const id = await J.pg.$eval('[data-acao="ler"]', b => b.dataset.id);
-  await J.pg.click(`[data-acao="ler"][data-id="${id}"]`);
+  const id = await J.pg.$eval('[data-acao="ver-rascunho"]', b => b.dataset.id);
+  await J.pg.click(`[data-acao="ver-rascunho"][data-id="${id}"]`);
   await J.pg.click('[data-acao="dec"][data-v="aprovado"]');
   await J.pg.waitForTimeout(3000);
   const ej = gh.ramos.dados && gh.ramos.dados['estado-joao.json'] && JSON.parse(gh.ramos.dados['estado-joao.json']);
@@ -185,8 +184,9 @@ async function testeSync() {
   const decG = await G.pg.evaluate(k => JSON.parse(localStorage.getItem('esc-dec-v1') || '{}')[k], id);
   ok(decG && decG.s === 'aprovado', `Gaby recebeu a aprovação de ${id}`);
   // Gaby desfaz para "ajuste"; João deve receber em até ~2 s
-  await G.pg.click('#menu [data-aba="aprov"]').catch(async () => { await G.pg.click('#menu [role=tab][data-aba="home"]'); await G.pg.click('#menu [data-aba="aprov"]'); });
-  await G.pg.click(`[data-acao="ler"][data-id="${id}"]`);
+  await G.pg.click('#menu [data-aba="home"]');
+  await G.pg.click('[data-acao="fs"][data-v="todos"]').catch(() => {});
+  await G.pg.click(`[data-acao="ver-rascunho"][data-id="${id}"]`);
   await G.pg.click('[data-acao="dec"][data-v="descartado"]');
   await G.pg.waitForTimeout(6000);
   const decJ = await J.pg.evaluate(k => JSON.parse(localStorage.getItem('esc-dec-v1') || '{}')[k], id);
@@ -211,7 +211,8 @@ async function testeColeta() {
   await ctx.addInitScript(() => { if (!localStorage.getItem('esc-sync-v1')) localStorage.setItem('esc-sync-v1', JSON.stringify({ repo: 'teste/escritorio', token: 'tok_joao_abcdefghijklmnopqrstu', ramo: 'dados' })); });
   const { pg, erros } = await abrir(ctx, 'João', 'sincseg=2');
   await pg.waitForTimeout(1500);
-  await pg.click('#menu [data-aba="coleta"]');
+  await pg.evaluate(() => { location.hash = '#coleta'; location.reload(); });
+  await pg.waitForTimeout(1500);
   await pg.waitForFunction(() => document.body.innerText.includes('Notícia nova de teste'), null, { timeout: 15000 }).catch(() => {});
   if (process.env.FOTO) await pg.screenshot({ path: process.env.FOTO, fullPage: true });
   const txt = await pg.evaluate(() => document.body.innerText);
