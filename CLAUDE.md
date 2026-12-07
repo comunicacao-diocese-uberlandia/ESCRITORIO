@@ -232,3 +232,7 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 ## 23. Aprovar = relevante; motivo ao descartar; Instagram com post ou vídeo (07/12/2026, 16h47)
 - A marcação separada de relevância saiu dos cartões. Aprovar grava `rel = 'rel'` sozinho. Descartar abre "Por que não?" com Só local (`loc`), Não vale (`no`) ou um motivo escrito (`rel.n`).
 - "O que fazer com isto": Site, Instagram, Rádio. Clicar em Instagram abre a escolha Post (foto ou carrossel) ou Vídeo (Reels), um ou os dois (`igpost`, `igvideo`). Item descartado não mostra destinos.
+
+## 24. Bloco do programa (07/12/2026, 17h05)
+- Cada aviso de rádio tem `radio.bloco`: `destaque` (meio do programa; padrão para Papa e notícias do Vatican News, CNBB e Santa Sé) ou `recados` (recados paroquiais no último bloco; padrão para o resto: paróquias, comunicados, site da Diocese, Centro e Museu). `radio.audio = true` marca "tocar o áudio do Vatican News" (padrão quando a fonte é Vatican News; conferir se a matéria tem áudio).
+- O resumão sai em dois blocos: "Meio do programa: destaques" e "Último bloco: recados paroquiais", cada um com as seções de tempo e o agrupamento por paróquia. No texto copiado, item com áudio vem com [ÁUDIO] e o link da matéria.

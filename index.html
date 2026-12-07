@@ -1600,6 +1600,11 @@ button.esc-foto:hover { border-color: rgba(var(--vi-primaria-700-rgb), .28); box
 .esc-rgrupo h4{display:flex;align-items:center;gap:6px;margin:14px 0 4px;font-size:1rem}
 .esc-rlista{margin:0;padding-left:1.1em;display:grid;gap:8px}
 .esc-rlista p{margin:2px 0 0}
+.esc-rbloco{margin-top:18px;padding:16px;border-radius:16px;background:var(--vi-fundo-controle,rgba(0,0,0,.04))}
+.esc-rbloco>h2{display:flex;align-items:center;gap:8px;margin:0 0 4px}
+.esc-rlista .vi-btn{margin-top:6px}
+.esc-rbloco .esc-grupo-t{margin:16px 0 6px;font-size:1.05rem}
+.esc-rbloco .esc-grupo{margin:0}
 .esc-item-ig{display:grid;gap:10px}
 </style>
 </head>
@@ -3154,6 +3159,10 @@ window.iniciarApp = function () {
   const nomesFm = fm => fm.map(x => (FORMATOS.find(f => f[0] === x) || [0, FM_ANT[x] || x])[1]).join(', ');
   /* Avisos na rádio: frequência e período de cada aviso */
   const RFREQ = [['todo', 'Todo dia até o fim'], ['alt', 'Dia sim, dia não'], ['uma', 'Só uma vez']];
+  // Onde o aviso entra no programa: destaque no meio (Papa e notícias, com áudio do Vatican News quando houver)
+  // ou recados paroquiais no último bloco (paróquias, comunicados, Centro e Museu).
+  const blocoPadrao = it => it && (it.tipo === 'papa' || /vatican|cnbb|santa s[eé]|papa/i.test(it.fonte || '')) && it.tipo !== 'par' && it.tipo !== 'csd' ? 'destaque' : 'recados';
+  const blocoDe = it => { const r = (S.dec[it.id] || {}).radio || {}; return r.bloco || blocoPadrao(it); };
   function radioPadrao(it) {
     const hoje = DADOS.hojeISO, t = norm((it && (it.titulo + ' ' + (it.resumo || ''))) || '');
     const ev = it && it.ev && it.ev >= hoje ? it.ev : '';
@@ -3161,8 +3170,8 @@ window.iniciarApp = function () {
     if (ev && /novena|triduo|novenario|semana santa|setenario|oitava|missoes|jornada/.test(t)) freq = 'todo';
     else if (ev && /venda|bazar|galinhada|feijoada|almoco|jantar|caldo|pastel|rifa|bingo|leilao|quermesse|show|festa|cafe da manha|campanha|brecho/.test(t)) freq = 'alt';
     else if (ev && diasEntre(hoje, ev) >= 2) freq = 'alt';
-    const ini = inicioRadio();
-    return { freq, ini, fim: ev && ev > ini ? ev : ini };
+    const ini = inicioRadio(), bloco = blocoPadrao(it);
+    return { freq, ini, fim: ev && ev > ini ? ev : ini, bloco, audio: bloco === 'destaque' && /vatican/i.test((it && it.fonte) || '') };
   }
   const diaUtil = d => { const w = new Date(d + 'T12:00:00Z').getUTCDay(); return w !== 0 && w !== 6; };
   const proxUtil = d => { let x = d; while (!diaUtil(x)) x = somaDias(x, 1); return x; };
@@ -3188,6 +3197,10 @@ window.iniciarApp = function () {
     const chip = ([k, t]) => `<button type="button" data-acao="rfreq" data-id="${id}" data-v="${k}" aria-pressed="${r.freq === k}">${t}</button>`;
     return `<div class="esc-radio"><span class="vi-rotulo">${ic('megaphone')}Aviso na rádio</span>
       <div class="vi-chips" role="group" aria-label="Frequência do aviso">${RFREQ.map(chip).join('')}</div>
+      ${(() => { const it = feedItens().find(x => x.id === id), bl = r.bloco || blocoPadrao(it || {}), au = r.audio === undefined ? false : r.audio;
+        const b = (v, i, t) => `<button type="button" data-acao="rbloco" data-id="${id}" data-v="${v}" aria-pressed="${bl === v}">${ic(i)}${t}</button>`;
+        return `<span class="esc-igsub-t">Onde entra no programa</span><div class="vi-chips" role="group" aria-label="Bloco do programa">${b('destaque', 'star-four', 'Destaque no meio do programa')}${b('recados', 'church', 'Recados paroquiais, último bloco')}</div>`
+          + (bl === 'destaque' ? `<div class="vi-chips" role="group" aria-label="Áudio"><button type="button" data-acao="raudio" data-id="${id}" aria-pressed="${!!au}">${ic('megaphone')}Tocar áudio do Vatican News</button></div>${au ? '<p class="vi-meta">Confira se a matéria tem áudio antes do programa.</p>' : ''}` : ''); })()}
       <div class="esc-radio-datas"><label>De <input type="date" class="esc-in" data-rdata="ini" data-id="${id}" value="${esc(r.ini || '')}"></label>${r.freq === 'uma' ? '' : `<label>até <input type="date" class="esc-in" data-rdata="fim" data-id="${id}" value="${esc(r.fim || '')}"></label>`}</div>
       <p class="vi-meta">Aprovado até as 14h entra no programa do mesmo dia; depois disso, começa no próximo dia útil.</p>
       <p class="vi-meta">${dias.length ? dias.length + (dias.length === 1 ? ' aviso: ' : ' avisos: ') + dias.map(fmtCurto).join(', ') + '. Só dias úteis.' : 'Escolha as datas.'}</p></div>`;
@@ -3308,7 +3321,7 @@ window.iniciarApp = function () {
 
   const SECOES = [['hoje', 'Hoje e factuais', 'O que aconteceu ou acontece entre ontem e amanhã.'], ['prox', 'Próximos dias', 'Datas nas próximas duas semanas.'], ['depois', 'Mais adiante', 'Datas além de duas semanas.'], ['semdata', 'Ainda valem', 'Saíram há alguns dias ou não têm data marcada.']];
   const RSEC = [['passou', 'Notícias: o que já aconteceu'], ['hoje', 'Hoje'], ['amanha', 'Amanhã'], ['semana', 'Ainda nesta semana'], ['fds', 'No fim de semana'], ['depois', 'Mais adiante']];
-  function radioLista(dia) {
+  function radioLista(dia, bloco) {
     const todos = feedItens(), its = todos.concat(todos.vencidas || []);
     const marc = its.filter(it => { const d = S.dec[it.id]; return d && d.s !== 'descartado' && (d.fm || []).includes('radio'); });
     const sec = it => {
@@ -3318,8 +3331,9 @@ window.iniciarApp = function () {
       if (n <= ateDom) { const w = new Date(ev + 'T12:00:00Z').getUTCDay(); return w === 0 || w === 6 ? 'fds' : 'semana'; }
       return 'depois';
     };
-    const ler = marc.filter(it => diasRadio((S.dec[it.id] || {}).radio).includes(dia));
-    const fora = marc.filter(it => ler.indexOf(it) < 0);
+    const lerTodos = marc.filter(it => diasRadio((S.dec[it.id] || {}).radio).includes(dia));
+    const ler = bloco ? lerTodos.filter(it => blocoDe(it) === bloco) : lerTodos;
+    const fora = marc.filter(it => lerTodos.indexOf(it) < 0);
     const grp = it => it.ig && it.ig.par ? it.ig.par.paroquia : it.tipo === 'csd' ? 'Centro Sociocultural e Museu de Arte Sacra' : '';
     const ordem = k => RSEC.findIndex(x => x[0] === k);
     const grupos = {};
@@ -3335,18 +3349,25 @@ window.iniciarApp = function () {
     return { porSec, fora, total: ler.length, sec };
   }
   const quandoRadio = (it, dia) => { if (!it.ev) return ''; const n = diasEntre(dia, it.ev); return n === 0 ? 'hoje' : n === 1 ? 'amanhã' : n < 0 ? 'em ' + fmtCurto(it.ev) : 'dia ' + fmtCurto(it.ev); };
+  const BLOCOS = [['destaque', 'Meio do programa: destaques'], ['recados', 'Último bloco: recados paroquiais']];
   function textoRadio() {
-    const dia = diaRadioSel(), { porSec } = radioLista(dia), L = ['Avisos para a rádio · ' + fmtCurto(dia), ''];
-    RSEC.forEach(([k, nome]) => { const gs = porSec[k]; if (!gs.length) return; L.push(nome.toUpperCase());
-      gs.forEach(g => { if (g.nome) L.push(g.nome + ':'); g.its.forEach(it => L.push((g.nome ? '  - ' : '- ') + it.titulo + (quandoRadio(it, dia) ? ' (' + quandoRadio(it, dia) + ')' : '') + '. ' + plain(it.resumo || ''))); }); L.push(''); });
+    const dia = diaRadioSel(), L = ['Avisos para a rádio · ' + fmtCurto(dia), ''];
+    BLOCOS.forEach(([bk, btit]) => {
+      const { porSec, total } = radioLista(dia, bk); if (!total) return;
+      L.push('== ' + btit.toUpperCase() + ' ==', '');
+      RSEC.forEach(([k, nome]) => { const gs = porSec[k]; if (!gs.length) return; L.push(nome.toUpperCase());
+        gs.forEach(g => { if (g.nome) L.push(g.nome + ':'); g.its.forEach(it => { const au = ((S.dec[it.id] || {}).radio || {}).audio; L.push((g.nome ? '  - ' : '- ') + (au ? '[ÁUDIO] ' : '') + it.titulo + (quandoRadio(it, dia) ? ' (' + quandoRadio(it, dia) + ')' : '') + '. ' + plain(it.resumo || '') + (au && it.url ? ' Áudio: ' + it.url : '')); }); }); L.push(''); });
+    });
     return L.join('\n').trim();
   }
   function vistaRadio() {
-    const hoje = DADOS.hojeISO, d1 = proxUtil(hoje), d2 = proxUtil(somaDias(hoje, 1)), dia = diaRadioSel(), { porSec, fora, total } = radioLista(dia);
+    const hoje = DADOS.hojeISO, d1 = proxUtil(hoje), d2 = proxUtil(somaDias(hoje, 1)), dia = diaRadioSel(), { fora, total } = radioLista(dia);
     const chip = (k, t) => `<button type="button" data-acao="rdia" data-v="${k}" aria-pressed="${(S.rdia || 'hoje') === k}">${t}</button>`;
-    const item = (it, g) => `<li><b>${esc(it.titulo)}</b>${quandoRadio(it, dia) ? ` <span class="vi-meta">· ${esc(quandoRadio(it, dia))}</span>` : ''}<p>${marca(esc(it.resumo || ''))}</p></li>`;
-    const secs = RSEC.map(([k, nome]) => { const gs = porSec[k]; if (!gs.length) return '';
-      return `<section class="esc-grupo"><h3 class="vi-h3 esc-grupo-t">${nome}</h3>${gs.map(g => g.nome ? `<div class="esc-rgrupo"><h4>${ic('church')}${esc(g.nome)}</h4><ul class="esc-rlista">${g.its.map(it => item(it, g)).join('')}</ul></div>` : `<ul class="esc-rlista">${g.its.map(it => item(it, g)).join('')}</ul>`).join('')}</section>`; }).join('');
+    const item = (it, g) => { const au = ((S.dec[it.id] || {}).radio || {}).audio;
+      return `<li>${au ? selo('Com áudio do Vatican News', 'vi-selo--ouro', 'megaphone') + ' ' : ''}<b>${esc(it.titulo)}</b>${quandoRadio(it, dia) ? ` <span class="vi-meta">· ${esc(quandoRadio(it, dia))}</span>` : ''}<p>${marca(esc(it.resumo || ''))}</p>${au && /^https:/.test(it.url || '') ? `<a class="vi-btn vi-btn--sec vi-btn--sm" href="${esc(it.url)}" target="_blank" rel="noopener">${ic('arrow-up-right')}Abrir a matéria com o áudio</a>` : ''}</li>`; };
+    const secs = BLOCOS.map(([bk, btit]) => { const { porSec, total: tb } = radioLista(dia, bk); if (!tb) return '';
+      return `<div class="esc-rbloco"><h2 class="vi-h3">${ic(bk === 'destaque' ? 'star-four' : 'church')}${btit} <small>${tb}</small></h2>` + RSEC.map(([k, nome]) => { const gs = porSec[k]; if (!gs.length) return '';
+      return `<section class="esc-grupo"><h3 class="vi-h3 esc-grupo-t">${nome}</h3>${gs.map(g => g.nome ? `<div class="esc-rgrupo"><h4>${ic('church')}${esc(g.nome)}</h4><ul class="esc-rlista">${g.its.map(it => item(it, g)).join('')}</ul></div>` : `<ul class="esc-rlista">${g.its.map(it => item(it, g)).join('')}</ul>`).join('')}</section>`; }).join('') + '</div>'; }).join('');
     const prox = fora.map(it => { const p = diasRadio((S.dec[it.id] || {}).radio).find(d => d > dia); return `<li><b>${esc(it.titulo)}</b> <span class="vi-meta">· ${p ? 'próximo aviso ' + fmtCurto(p) : 'sem aviso pela frente'}</span></li>`; }).join('');
     return `<div class="esc-home"><h2 class="vi-h2">Avisos na rádio</h2>
       <p class="vi-lede">O resumão junta tudo o que foi marcado com Rádio e tem aviso no dia. Os avisos saem só de segunda a sexta; evento de fim de semana é avisado até a sexta. Notícias da mesma paróquia vêm juntas. Nada foi lido no ar ainda.</p>
@@ -3471,6 +3492,12 @@ window.iniciarApp = function () {
     else if (a === 'rfreq') {
       const at = S.dec[id] || {}; const r = Object.assign({}, at.radio || radioPadrao(feedItens().find(x => x.id === id)), { freq: el.dataset.v });
       S.dec[id] = Object.assign({}, at, { radio: r }); reg('dec:' + id, 'Rádio: ' + (RFREQ.find(f => f[0] === r.freq) || [0, ''])[1] + ' · ' + TIT(id)); save(); render(); return;
+    }
+    else if (a === 'rbloco' || a === 'raudio') {
+      const at = S.dec[id] || {}, r = Object.assign({}, at.radio || radioPadrao(feedItens().find(x => x.id === id)));
+      if (a === 'rbloco') { r.bloco = el.dataset.v; if (r.bloco === 'recados') r.audio = false; } else r.audio = !r.audio;
+      S.dec[id] = Object.assign({}, at, { radio: r });
+      reg('dec:' + id, 'Rádio: ' + (r.bloco === 'recados' ? 'recados paroquiais' : 'destaque' + (r.audio ? ' com áudio' : '')) + ' · ' + TIT(id)); save(); render(); return;
     }
     else if (a === 'rdia') { S.rdia = el.dataset.v; }
     else if (a === 'copiar-radio') { copiar(textoRadio(), 'Resumão copiado.'); return; }
