@@ -1,0 +1,185 @@
+# Escritório de Comunicação da Diocese de Uberlândia: briefing para continuar o projeto
+
+Este arquivo é o ponto de partida. Leia tudo antes de mexer. Salve como `CLAUDE.md` na raiz do repositório do site para o Claude Code ler a cada sessão.
+
+## 1. O que é
+Uma página única (`index.html`, sem servidor, sem banco) usada pela equipe de comunicação da Diocese de Uberlândia (MG). Ela mostra:
+- notícias e pautas do dia (Vatican News, CNBB, site da Diocese);
+- uma varredura semanal do Instagram de 37 paróquias, com classificação de cada post;
+- rascunhos prontos (matéria do site, legenda de Instagram e Facebook, carrossel) que esperam aprovação humana;
+- calendário litúrgico e de festas, clero e paróquias, Centro Sociocultural e Museu de Arte Sacra, Radar do Papa, pedidos e crise.
+
+Quem opera: **Padre JP (João)**, dono e aprovador final, e **Gaby**. Os dois têm os mesmos acessos. Outras pessoas da equipe: Giovanna e Raíssa (revisão), José Augusto (rua), Ismael e Bruno (estratégia). Bispo: Dom Paulo Francisco Machado.
+
+A rádio Na Real foi **removida** do escopo por decisão do Padre JP. Não recriar roteiro, músicas, radar de músicas nem entrevistas.
+
+## 2. Regras que não mudam (o jeito de trabalhar do agente anterior)
+1. Nada é dado como publicado. Tudo o que a página mostra é rascunho até o Padre JP aprovar.
+2. Não inventar dado. O que a fonte não traz vira `[A CONFIRMAR]` no texto. Vale para nome, data, horário, local, valor, telefone.
+3. Dizer com honestidade o que foi e o que não foi testado.
+4. Atos oficiais e notas de falecimento só saem com aprovação do Padre JP.
+5. Crianças e adolescentes: sem nome e sem foto sem autorização dos pais.
+6. LGPD: a página não guarda fotos de padres nem de paróquias. Aniversário, ordenação e naturalidade do clero seguem, porque o site da Diocese publica.
+7. Não copiar telefone de pessoa física de legenda de Instagram.
+8. Texto de terceiros (carta de padre, legenda de artista) não se reproduz inteiro. Citar trecho curto com crédito.
+9. Estilo de escrita: português do Brasil, frases curtas, sem frases de chatbot, sem cadeia de travessões. Para posts de Instagram usar o crédito `<p class="esc-cred">Com informações da [paróquia], no Instagram.</p>`.
+10. Regra local do Radar: o que vale de uma matéria de outra diocese ou regional é o conteúdo (tema, lema, norma, mensagem), nunca o relato do evento. Exceção: o Regional Leste 2 (Minas Gerais) é o nosso. Matéria de outros regionais que repete tema já coberto vira `nao`.
+11. As 4 perguntas de relevância de uma pauta: (1) afeta a vida litúrgica ou administrativa das paróquias; (2) é decisão ou mensagem importante do Papa ou dos bispos de Minas; (3) conecta-se aos quatro caminhos do Plano Pastoral 2026–2032; (4) valoriza uma iniciativa de paróquia ou pastoral nossa.
+12. Pauta de data envelhece: até 1 dia depois do acontecimento é normal; 2 dias fica discreta; 3 dias ou mais sai da lista, de "Para aprovar" e dos contadores, mas continua no calendário. O app aplica isso pelo mapa `DADOS.eventoItem` (id do item para a data do evento, formato AAAA-MM-DD). Todo item novo com data precisa entrar nesse mapa.
+
+## 3. Regra das 24 horas (pedido do Padre JP em 05/12/2026)
+A cada nova versão, conferir `DADOS.semanaMeta.gerado`. Se passaram mais de 24 horas:
+1. Rodar a varredura do Instagram dos perfis confirmados (item 5).
+2. Buscar notícias novas em: Vatican News (pt), CNBB Nacional, CNBB Leste 2 (cnbbleste2.org), vatican.va e site da Diocese (diocesedeuberlandia.org.br). Pautas novas entram já com rascunho, `[A CONFIRMAR]` onde faltar dado.
+3. Classificar os posts novos (Relevante `rel`, Só local `loc`, Não vale `no`) respeitando as marcações já feitas pelo Padre JP e pela Gaby.
+4. Só depois gerar o `index.html`. O cabeçalho mostra a data da varredura.
+Se o coletor ou a busca falhar, dizer isso na entrega e deixar a data antiga visível.
+
+Estado em 06/12/2026: a última varredura é de **05/12/2026** (versão 4). Já passou de 24 horas.
+
+## 4. Estado atual do projeto (fim da sessão de 05/12/2026)
+- Arquivo: `index.html` da **versão 4** (cabeçalho "Notícias e Instagram de 05/12/2026 · versão 4"), cerca de 1 MB. O Padre JP tem o arquivo. Ele precisa enviá-lo junto com este briefing.
+- A numeração de versões foi zerada em 02/12/2026. Antes disso houve a v25, que está obsoleta. A versão 4 do cabeçalho é a quarta da nova contagem. Confirmar com o Padre JP se prefere renumerar.
+- Tudo é um único arquivo. Dentro dele: CSS com o design system UDI e a fonte Mulish embutidas (base64), um `const DADOS = {...};` com todos os dados, e o JavaScript do app.
+- Abas (4 grupos): **Hoje** (Home, Calendário, Para aprovar, Pautas do dia, Novo pedido), **Radar** (Papa, Instagram, Centro e Museu, Festas, Fontes, Perfis), **Diocese** (Clero, Paróquias), **Equipe e crise** (Equipe, Crise, Conexão).
+- Entrada: tela "Quem está acessando?" com João e Gaby. O nome fica gravado em cada decisão (`por`, `em`).
+- Testado no Chromium (Playwright) em 05/12: João e Gaby, 16 abas, zero erro de console, sem "undefined" ou "NaN", sem texto de rádio, rascunhos novos aparecem em "Para aprovar".
+- **Não testado: a gravação real no GitHub (sincronia em tempo real).** Só foi testada com a API simulada.
+
+## 5. Varredura do Instagram (arquivos `varredura-instagram.cjs` e `perfis.json`)
+- Instagram sem login: `curl` e espelhos não funcionam. Usa-se Playwright com Chromium headless. Abre o perfil público, lista os posts mais recentes e abre cada um. Lê data, legenda (`og:description`) e curtidas. O perfil traz seguidores.
+- Instalação: `npm i playwright`, `npx playwright install chromium`, e no Linux `sudo npx playwright install-deps chromium`.
+- Uso: `node varredura-instagram.cjs perfis.json parcial.json 12 2 270` (limite de posts por perfil, workers, segundos). Grava `parcial.json` a cada perfil e retoma de onde parou. Rodar em lotes até completar os 37.
+- Manter **2 workers**. Com 4 a máquina de 4 GB morreu por memória.
+- **Data do post vem do shortcode**, não da data exibida: alfabeto `A-Za-z0-9-_`, `n` = base 64 do shortcode, `ms = (n >> 23) + 1314220021721`, menos 3 h (Brasília). A data exibida pode ser diferente em post reeditado ou repostado. Se `criado` está fora da janela e `exibido` está dentro, é divergente (`semanaDiv`) e não conta como novo.
+- Curtidas às vezes vêm vazias. Gravar `''` e nunca inventar número. O app só mostra "N curtidas" quando o valor existe.
+- Reels e alguns posts vêm sem legenda no HTML público. Stories e vídeos não são lidos. Listas de seguidores exigem login e não têm solução. Não entrar em contas.
+- Desempenho medido: cerca de 3 minutos por lote de 12 perfis. A varredura completa leva uns 10 minutos.
+- Os 4 perfis de `D.paroquias.ig` que **não** estão em `perfis.json` e nunca foram varridos: `catedralsantateresinha_oficial`, `espiritosantodocerrado`, `matrizimaculadaconceicao`, `paroquiasaobenedito.udi`. Conferir `DADOS.padrao.ig` antes de afirmar cobertura. Os perfis do Centro Sociocultural e do Museu são `csd.uberlandia` e `masudimg`, tratados à parte (item 6).
+- O Instagram pode bloquear IP de servidor. Rodar a varredura no computador do Padre JP é o caminho testado. Rodar em GitHub Actions agendado **não foi testado**.
+
+## 6. Como o `DADOS` é montado a cada varredura
+Trabalhar com a lista de posts da janela de 7 dias (hoje menos 7 até hoje).
+- `dia`: `'DD/MM/AAAA'` de hoje.
+- `semanaMeta`: `{janela:[ini,fim], gerado, perfis:37, lidos, curados}`. `lidos` = posts na janela dos 37 perfis. `curados` = posts em `semana`.
+- `semanaPerfis`: para cada um dos 37 handles, `{perfil, seg, vistos, janela, teto}`. `seg` com ponto de milhar ("2.793"); manter "12K" quando o Instagram só dá abreviado. `vistos` = posts lidos. `janela` = posts com `criado` na janela. `teto` só é `true` quando `janela == vistos` (a janela pode ter mais posts do que o limite lido).
+- `semana`: um item por paróquia com post escolhido, **no máximo 2 posts por paróquia**. Item: `{slug, paroquia, local, perfil, seg, lidos, posts}`. Post: `{id, url, tipo, data:'dd/mm', iso, curtidas, titulo, resumo, site:{n:'rel'|'loc'|'no', m}, materia:null, pend:[], ressalva:''}`. URL: `/reel/ID/` para Reel e `/p/ID/` para Post. Título e resumo só com o que está na legenda. Posts com `criado` antes da janela saem.
+- `semanaOutros`: `{perfil, data, url, tipo, texto}` dos demais posts da janela. Texto = primeiros 110 caracteres + "…", ou "Sem legenda lida".
+- `semanaDiv`: `{perfil, url, criado, exibido}` (dd/mm) dos posts divergentes.
+- `semanaSem`: `{paroquia, perfil}` dos perfis com 0 posts na janela.
+- `csd`: `{inst, atencao, perfis, gerado, posts}`. Post: `{id, url, tipo, data, iso, curtidas, perfis:[...], ev, pend, titulo, resumo, site}`. `ev` é a data do evento (ou `null`). Post publicado nos dois perfis aparece uma vez só. Atenção: congado e cultura afro-brasileira, usar os termos da própria legenda e nunca tratar como folclore; legendas de parceiros e artistas são texto de terceiros; visitas escolares sem nome nem foto de aluno.
+- `pautas`: `{id, fonte, data, urgencia:'alta'|'media'|'baixa', prazo, rec:'sim'|'ressalva'|'opcional'|'nao', titulo, url, perguntas:[1..4], porque, formatos, rascunho:'rNN'|null}`. Ids novos continuam a sequência (a última é **p39**).
+- `rascunhos`: `{id, grupo, publicar, pauta, origem:{fonte,data,url}, tipo, agente, revisa, aprova:'Padre JP', prazo, titulo, resumo, pendencias, partes:[{nome, html, campos?}]}`. Grupos aceitos: `Pauta do dia`, `Calendário`, `Antecipado`, `Radar do Papa`, `Instagram das paróquias`. A última é **r33**.
+- **`ORDEM`**: no JavaScript do app há `const ORDEM = ['r1', 'r4', ...];`. Só rascunhos listados ali aparecem. Todo rascunho novo precisa entrar nessa lista. O `r28` ficou de fora por erro até a versão 4. A lista atual vai até `'r33'`.
+- `eventoItem`: ver regra 12. `recentes`: últimas matérias do site, `{t, d:'DD/MM', u}`. `fontes`: estado e nota de cada fonte lida.
+- `padrao`: **não mexer**. É onde ficam as marcações do Padre JP e da Gaby (decisões, perfis confirmados, relevância). Hoje nenhuma publicação de `semana` foi marcada.
+- Campos `ig*` (`igposts`, `igoutros`, `igperfis`, `igdivergentes`, `igvarredura`, `igjanela`) não são usados pelo app. Só `igcriterios` é usado.
+- Ao gravar o JSON no HTML: escapar `</` como `<\/`, para não fechar o `<script>`.
+- O app calcula `DADOS.hojeISO` pelo relógio (fuso America/Sao_Paulo) ao abrir.
+
+## 7. Critérios de classificação do Instagram
+- **Relevante (`rel`)**: ato ou presença do Bispo, decisão da Cúria, data litúrgica ou campanha que vale para todas as paróquias, ação social que outras paróquias podem copiar, fato que a imprensa local cobriria, festa de padroeiro de paróquia, aniversário de paróquia ou de padre (jubileu).
+- **Só local (`loc`)**: festa, novena, bazar, galinhada, missa de comunidade ou capela, convite de uma única paróquia.
+- **Não vale (`no`)**: horário de missa, Evangelho do dia, reflexão do Advento, post sem legenda, concurso de camisa por visualização, aniversário de ordenação de diácono, repostagem sem fato novo, aviso sem data.
+- Novena dia a dia: o Padre JP prefere a **programação geral**. Marcar um post só e anotar na `ressalva` que a programação geral não apareceu.
+- Rascunho de post já nasce com ideia de entrevista quando o tema pedir.
+- Parabéns de aniversário e evento que já passou não geram rascunho.
+- Máximo de 2 posts por paróquia.
+
+## 8. Publicação e tempo real (o que o Padre JP quer)
+Meta: o Padre JP e a Gaby usam a mesma página ao mesmo tempo, sem copiar decisões, e as decisões chegam à próxima versão automaticamente.
+
+Desenho já embutido na página (versão 2 do projeto, **sem teste real**):
+- Site e dados num repositório público do GitHub com Pages (`main`, raiz). Repositório principal (desde 06/12/2026, decisão do Padre JP): `comunicacao-diocese-uberlandia/ESCRITORIO`. O antigo `ESCRITORIO-COMUNICACAO` não é mais usado. Supabase foi abandonado.
+- A página grava as decisões no ramo `dados`, cada pessoa no seu arquivo: `estado-joao.json` e `estado-gaby.json`. Formato: `{v:1, quem, em, ent:{'dec:<id>'|'ig:<slug>'|'rel:<id>'|'cal:<k>'|'ev:<id>': {v, por, em} ou {x:1, por, em}}, log:[...]}`. `x:1` é remoção. Vence a alteração com `em` mais recente. A página lê o estado do outro a cada 20 segundos.
+- Cada pessoa cola o próprio token do GitHub na aba **Conexão**. O token fica só no navegador. Contas colaboradoras podem exigir token clássico com `public_repo`, porque token fine-grained não gravava como colaborador. Como o repositório agora é de uma organização, vale testar com fine-grained (Contents read/write, só nesse repositório).
+- Ao montar a próxima versão: ler os dois arquivos do ramo `dados` (via `raw.githubusercontent.com`, sem token, repositório público) e embutir o resultado em `DADOS.padrao`. É isto que "leva as decisões em consideração".
+- O Claude Code pode fazer isso direto com `git`: `git fetch origin dados`, ler os dois JSON e fundir em `padrao`.
+
+Para publicar uma versão nova: substituir `index.html` na `main` e dar `git push`. O Pages atualiza sozinho. Se o Claude Code tiver o repositório clonado e credencial do Padre JP, o ciclo é: gerar, testar, `git push`.
+
+Limpeza pendente no repositório público (ele é público): apagar `config.js` (tem URL e chave do Supabase antigo), `index-2.html`, `escritorio-comunicacao-diocese-v25.html` e `design-system-diocese-udi-5.0.0.zip` (o design system já está embutido). Considerar rotacionar a chave publishable do Supabase.
+
+Privacidade: com Pages público, quem tiver o link lê tudo. A página tem `noindex`, mas isso não é proteção. Opção a oferecer: senha compartilhada com criptografia no navegador. Perguntar ao Padre JP.
+
+## 9. Como testar antes de entregar
+Playwright com Chromium. Para cada pessoa (João e Gaby): abrir o `file://.../index.html`, clicar no botão `data-acao="quem"`, passar por todas as abas (clicar em `[role=tab][data-aba=...]` do grupo, depois nas subabas), abrir todos os `<details>`, ler `document.body.innerText` e checar:
+- zero erro de console e de `pageerror`;
+- nenhuma ocorrência de `undefined`, `NaN` ou `[object`;
+- nenhum texto de rádio (só "Rádio América" no aniversariante é aceito);
+- os rascunhos novos aparecem em "Para aprovar" e abrem ao clicar em `data-acao="ler"`.
+Sempre dizer no fim o que foi testado e o que não foi.
+
+## 10. Pendências em aberto (perguntar ao Padre JP, sem bloquear)
+1. Apagar as skills de rádio, teleprompter e vídeo do ambiente antigo? (Não afetam este site.)
+2. Confirmar a numeração: "versão 4" ou recomeçar em 1.
+3. 4 perfis de Instagram nunca varridos (item 5) e 12 paróquias sem perfil decidido.
+4. 8 divergências de data nas festas das comunidades.
+5. Agendar a varredura (GitHub Action ou outro). Hoje só roda quando alguém pede. Não testado, e o Instagram pode bloquear IP de servidor.
+6. Privacidade do site público (item 8).
+7. Rascunhos r29 a r33 e pautas p33 a p39 aguardam decisão. Itens marcados `[A CONFIRMAR]` dependem de dado da Diocese: nome completo do Padre Ernane (cadastro do clero indica Pe. Sebastião Ernane da Silva, ordenado em 15/12/2001), o que é a "Fly High" e o endereço dela, o salão do Café da Manhã de Natal do Santuário Aparecida.
+8. O perfil `@amigosdaguadalupe` pode não ser o oficial da Paróquia Nossa Senhora de Guadalupe.
+
+## 11. O que o Padre JP deve enviar junto com este arquivo
+1. O `index.html` da versão 4 (o último que o agente anterior entregou).
+2. O repositório de memória `comunicacao-diocese-uberlandia/escritorio` (baixar como ZIP): decisões, regras, projetos e fontes registrados, inclusive as notas listadas abaixo.
+3. O pacote `escritorio-conhecimento.zip` entregue em 05/12/2026, se ainda existir (arquitetura, regras, 12 skills dos agentes e o script `extrair.js`).
+4. `varredura-instagram.cjs` e `perfis.json` (já neste pacote).
+Notas de memória mais importantes para o Claude ler: `projetos/escritorio-de-comunicacao-da-diocese-de-uberlandia.md` (histórico por versão), `regras/leitura-do-instagram-das-paroquias-sem-login.md`, `regras/criterios-de-relevancia-do-instagram-das-paroquias.md`, `regras/materias-de-outros-lugares-viram-pauta-local.md`, `regras/pautas-de-data-envelhecem.md`, `regras/radar-das-mensagens-do-papa-e-antecipacao-por-calendario.md`, `regras/festas-das-comunidades-e-datas-moveis.md`, `fontes/centro-sociocultural-de-uberlandia-csd-e-museu-de-arte-sacra.md`, `procedimentos/atualizar-o-radar-a-cada-geracao-de-versao-regra-das-24-hora.md` e `procedimentos/registrar-aprovacoes-do-escritorio-e-perfis-de-instagram.md`.
+
+## 12. Aviso sobre o ambiente anterior
+Os arquivos de trabalho do agente anterior (script de montagem `build.py`, dados em JSON, scripts de geração) ficavam em pasta temporária e foram apagados. Não dependa deles. A fonte da verdade agora é o próprio `index.html`: edite o bloco `const DADOS = ...`, a lista `ORDEM` e o texto do cabeçalho diretamente, ou extraia o `DADOS` para um arquivo `.json` próprio, edite e reinjete. Antes de qualquer edição grande, copiar o arquivo para `index.backup.html`.
+
+## 13. Primeira tarefa sugerida para o Claude
+1. Ler este briefing e o `index.html`. Confirmar com o Padre JP o que entendeu, em poucas linhas.
+2. Criar a estrutura do repositório: `index.html`, `CLAUDE.md` (este arquivo), `ferramentas/varredura-instagram.cjs`, `ferramentas/perfis.json`.
+3. Extrair `DADOS` para `dados/dados.json` e criar um script `montar.js` que reinjeta no `index.html` (escapando `</`) e atualiza `ORDEM`, para não depender de edição manual.
+4. Testar a sincronia real com um token de teste do Padre JP e da Gaby. Registrar o que falhar.
+5. Rodar a regra das 24 horas e entregar a versão 5.
+
+---
+
+## 14. Estrutura do repositório (desde a versão 5, 06/12/2026)
+```
+index.html                 site publicado (GitHub Pages, main, raiz)
+CLAUDE.md                  este briefing
+SINCRONIA.md               passo a passo para João e Gaby ligarem e testarem a sincronia
+dados/dados.json           o DADOS inteiro, legível. É aqui que se edita.
+dados/versao.json          número da versão, data das notícias, data do Instagram e a lista ORDEM
+ferramentas/montar.js      extrair | montar | conferir (reinjeta DADOS, ORDEM e cabeçalho no index.html)
+ferramentas/ler-estado.js  lê o ramo dados (git) e funde dec, ig e rel em DADOS.padrao (--gravar)
+ferramentas/testar.cjs     abas (João e Gaby, todas as abas) | sync (GitHub simulado, duas sessões)
+ferramentas/varredura-instagram.cjs e perfis.json   coletor do Instagram (rodar no computador do Padre JP)
+```
+
+Ciclo de uma versão nova:
+1. `node ferramentas/ler-estado.js --gravar` (traz as decisões do ramo `dados` para `DADOS.padrao`).
+2. Regra das 24 horas (item 3): notícias e, se possível, Instagram. Editar `dados/dados.json`.
+3. Em `dados/versao.json`: subir `versao` e acertar `noticias` e `instagram`. Se o Instagram não foi relido, a data dele fica a antiga e o cabeçalho mostra as duas datas separadas.
+4. `node ferramentas/montar.js montar` (faz `index.backup.html`, confere ORDEM e confere a ida e volta do JSON).
+5. `node ferramentas/testar.cjs abas` e `node ferramentas/testar.cjs sync`.
+6. Commit e push na `main` só com autorização do Padre JP.
+
+`montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
+
+## 15. Estado em 06/12/2026 (versão 5)
+- Cabeçalho: "Notícias de 06/12/2026 · Instagram de 05/12/2026 · versão 5".
+- Notícias lidas em 06/12: Vatican News (cópia das 5h47 de Brasília, sem o Angelus de 06/12), CNBB, site da Diocese. Leste 2 bloqueia leitura automática (robots): marcado como falha.
+- Novas pautas p40 a p43 e rascunhos r34 (Concerto com os Pobres) e r35 (Inter mirifica e Magnifica humanitas). Última pauta: **p43**. Último rascunho: **r35**.
+- Instagram **não** relido: o servidor do Claude não alcança o Instagram (bloqueio de rede). Fontes do Instagram marcadas como falha, com a data de 05/12 visível.
+- Ramo `dados` no GitHub: **ainda não existe** (conferido em 06/12 com `git ls-remote`). Ninguém gravou pela página.
+- No ar no Pages em 06/12: um `index.html` antigo (tela de login do Supabase). A versão 4 nunca foi publicada.
+- Sincronia: testada só com GitHub simulado (`testar.cjs sync`, 7 verificações). Teste real depende de João e Gaby colarem os tokens (ver SINCRONIA.md).
+
+## 16. Identidade visual (decisão do Padre JP em 06/12/2026)
+O Design System da Diocese de Uberlândia (DS 5.0.0) é o modelo de identidade visual de **todos** os projetos da Diocese. O pacote original está em `referencia/design-system-diocese-udi-5.0.0.zip`.
+- Vale o que está em `no-site-agora/` (produção): `tema-udi-0.2.17/tokens.json` (cores, Mulish 400 a 700, marcas) e `tema-base-0.2.39/` (componentes, prefixo `vi-`). A pasta `documentacao-5.0.0/` (prefixo `du-`) é a documentação aprovada; quando difere, a produção vence.
+- Esta página já usa as classes `vi-` e a paleta da produção. Ao mexer no visual, conferir contra o `tokens.json` da produção e não inventar cor, fonte ou componente.
+- Sem emojis nos componentes, sem sublinhado, ícones Phosphor, sem CDN.
+- Versão navegável (tokens, marcas, componentes com prévia), de uso do Claude em qualquer projeto: artefato "Design System · Diocese de Uberlândia" (https://claude.ai/artifact/UScGbeTRy7LrBmDuW25dEp), privado do Padre JP.
+
+## 17. Repositório principal (06/12/2026)
+O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local principal **só deste projeto** (o escritório). Tudo do escritório vai para lá: `index.html`, `CLAUDE.md`, `dados/`, `ferramentas/`, `referencia/`. O `ESCRITORIO-COMUNICACAO` fica como histórico e não recebe mais versões.
+- A página grava a sincronia nesse repositório (padrão do app em `GH.cfg.repo`) e no ramo `dados`.
+- Em 06/12 o repositório novo estava vazio e pedia login (privado). Repositório privado muda duas coisas: GitHub Pages em organização gratuita só publica repositório público; e `ler-estado.js` precisa de credencial para `git fetch`. Confirmar com o Padre JP se ele fica público ou privado.
+- Em 06/12/2026 o repositório `ESCRITORIO` (o GitHub não diferencia maiúsculas: é o mesmo `comunicacao-diocese-uberlandia/escritorio`) estava vazio. Recebeu a versão 5 e as notas de `memoria/` (cópia do antigo repositório de memória, só o que é do escritório; Na Real, palestra e documentário ficaram de fora). O ramo `dados` foi criado a partir da `main`.
