@@ -7,7 +7,7 @@ run-name: Coleta ${{ github.event_name == 'schedule' && 'automática' || format(
 
 on:
   schedule:
-    - cron: '41 11 * * *'
+    - cron: '41 11 * * 1-5'
   workflow_dispatch:
     inputs:
       quem:

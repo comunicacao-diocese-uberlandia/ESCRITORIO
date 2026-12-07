@@ -82,6 +82,7 @@ Trabalhar com a lista de posts da janela de 7 dias (hoje menos 7 até hoje).
 - **Só local (`loc`)**: festa, novena, bazar, galinhada, missa de comunidade ou capela, convite de uma única paróquia.
 - **Não vale (`no`)**: horário de missa, Evangelho do dia, reflexão do Advento, post sem legenda, concurso de camisa por visualização, aniversário de ordenação de diácono, repostagem sem fato novo, aviso sem data.
 - Novena dia a dia: o Padre JP prefere a **programação geral**. Marcar um post só e anotar na `ressalva` que a programação geral não apareceu.
+- Evento de vários dias (novena, tríduo, festa de padroeiro): o item fica em **destaque durante todo o evento**, como um item só para o programa geral. Em `eventoItem` vai o **último dia** do evento, não o primeiro, para a regra 12 não tirar o item da lista no meio da novena. Posts de dias soltos da mesma novena não viram itens novos. (Pedido do Padre JP em 07/12/2026; a frase dele veio cortada, confirmar se era isto.)
 - Rascunho de post já nasce com ideia de entrevista quando o tema pedir.
 - Parabéns de aniversário e evento que já passou não geram rascunho.
 - Máximo de 2 posts por paróquia.
@@ -163,6 +164,7 @@ Ciclo de uma versão nova:
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
 ## 15. Estado em 07/12/2026 (versão 7)
+- Economia (07/12): atualização **só em dias úteis** (segunda a sexta): os robôs do GitHub e as duas tarefas agendadas usam `1-5`. A de segunda cobre o fim de semana. Leitura do Instagram baixou de 12 para 6 posts por perfil (`LIMITE_POSTS`); perfil com 6 posts na janela sai com `teto: true`. A tarefa das 9h47 roda no Sonnet 5.5; a das 9h15 ainda está no Opus (trocar no app do Mac).
 - Cabeçalho: "Notícias e Instagram de 07/12/2026 · versão 7". Publicada à mão pelo Claude em 07/12, depois da versão 6 das 9h47.
 - Notícias: as mesmas da versão 6 (coleta de 07/12, 9h36). Falharam Leste 2 (HTTP 403), Agência Ecclesia (HTTP 403) e ACI Digital (feed sem matérias).
 - Instagram relido em 07/12 pela conta @opadrejoao no navegador do Mac, gravado no Supabase e levado ao ramo `dados` por `instagram.yml`: 37 perfis, 443 posts vistos, 153 na janela de 30/11 a 07/12, 29 curados em 17 paróquias, 12 perfis sem post na janela. Curadoria feita por `ferramentas/curar-instagram-0712.js` (uso único, fica como exemplo).
