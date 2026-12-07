@@ -162,13 +162,13 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
-## 15. Estado em 07/12/2026 (versão 6)
-- Cabeçalho: "Notícias de 07/12/2026 · Instagram de 05/12/2026 · versão 6". Gerada pela tarefa agendada das 9h47.
-- Notícias pela coleta de 07/12 (9h36 de Brasília, 84 manchetes). Funcionaram: Vatican News, CNBB, site da Diocese (nada novo desde 04/12), Canção Nova e Aleteia. Falharam: Leste 2 (HTTP 403), Agência Ecclesia (HTTP 403) e ACI Digital (feed sem matérias).
-- Novas pautas p44 a p48 (Angelus do 2º Domingo do Advento, presépio e árvore, viagem à Croácia e Eslovênia, homilia em Santo Elói, apelo pela Ucrânia e Gaza) e rascunhos r36 (Angelus) e r37 (presépio). Última pauta: **p48**. Último rascunho: **r37**.
-- Instagram **não** relido: `coleta/instagram.json` não existia no ramo `dados` (a leitura das 9h15 no Mac não gravou) e o GitHub continua bloqueado (0 de 37). Data do Instagram segue 05/12.
+## 15. Estado em 07/12/2026 (versão 7)
+- Cabeçalho: "Notícias e Instagram de 07/12/2026 · versão 7". Publicada à mão pelo Claude em 07/12, depois da versão 6 das 9h47.
+- Notícias: as mesmas da versão 6 (coleta de 07/12, 9h36). Falharam Leste 2 (HTTP 403), Agência Ecclesia (HTTP 403) e ACI Digital (feed sem matérias).
+- Instagram relido em 07/12 pela conta @opadrejoao no navegador do Mac, gravado no Supabase e levado ao ramo `dados` por `instagram.yml`: 37 perfis, 443 posts vistos, 153 na janela de 30/11 a 07/12, 29 curados em 17 paróquias, 12 perfis sem post na janela. Curadoria feita por `ferramentas/curar-instagram-0712.js` (uso único, fica como exemplo).
+- Nova pauta **p49** (lançamento das Diretrizes Diocesanas para a Animação Bíblico-Catequética, 05/12, vista no Instagram da Paróquia de Fátima; o site da Diocese ainda não publicou). Sem rascunho. Última pauta: **p49**. Último rascunho: **r37**.
 - Ramo `dados` ainda sem `estado-joao.json` e `estado-gaby.json`: 0 marcações fundidas.
-- Testes: `testar.cjs abas` (João e Gaby, 17 abas) e `testar.cjs sync` (simulado) passaram. Não testado: sincronia real com tokens.
+- Testes: `testar.cjs abas`, `sync` e `coleta` passaram. O teste `coleta` usava um shortcode real e passou a usar um fictício. Não testado: sincronia real com tokens.
 - Repositório público; Pages em https://comunicacao-diocese-uberlandia.github.io/ESCRITORIO/.
 
 ## 16. Identidade visual (decisão do Padre JP em 06/12/2026)

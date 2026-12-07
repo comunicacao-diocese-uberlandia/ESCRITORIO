@@ -224,7 +224,7 @@ async function testeColeta() {
   ok(/Última coleta: .*automática/.test(txt), 'A situação mostra a data da coleta automática');
   // leitura do Instagram feita no navegador do app e gravada pela própria página
   const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
-  const res = await pg.evaluate(d => window.escGravarColetaIG(d), { dia: hoje, perfis: { paroquiax: { slug: 'x', handle: 'paroquiax', seg: '1', posts: [{ sc: 'DgpVBO3yTMm', tipo: 'Post', criado: hoje, legenda: 'Teste via navegador' }] } } });
+  const res = await pg.evaluate(d => window.escGravarColetaIG(d), { dia: hoje, perfis: { paroquiax: { slug: 'x', handle: 'paroquiax', seg: '1', posts: [{ sc: 'TESTEnavegador1', tipo: 'Post', criado: hoje, legenda: 'Teste via navegador' }] } } });
   ok(res && res.ok && gh.ramos.dados['coleta/instagram.json'] && !gh.ramos.dados['coleta/instagram.json'].includes('tok_'), 'A página grava coleta/instagram.json no ramo dados, sem o token');
   await pg.click('[data-acao="col-ler"]');
   await pg.waitForFunction(() => document.body.innerText.includes('Teste via navegador'), null, { timeout: 8000 }).catch(() => {});
