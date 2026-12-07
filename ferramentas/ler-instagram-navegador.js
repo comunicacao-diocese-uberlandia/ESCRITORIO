@@ -2,13 +2,12 @@
 // Uso (tarefa diária, no Mac do Padre JP, com o app do Claude aberto):
 //   1. cole este arquivo inteiro no browser_repl uma vez; ele define tudo e já roda a primeira rodada;
 //   2. chame `await rodada();` de novo até aparecer "FIM" (cada rodada trabalha ~38 s);
-//   3. chame `await gravar();`: abre a página do escritório e grava coleta/instagram.json no ramo dados
-//      pela função da própria página (usa o token colado na aba Conexão desse navegador).
+//   3. chame `await gravar();`: grava a leitura na tabela coleta_instagram do Supabase do Padre JP.
 // Se o navegador fechar no meio, chame `await reabrir();` e depois `await rodada();`.
 // Regras: só lê. A única ação na conta é seguir no máximo SEGUIR_POR_DIA paróquias novas por dia
 // (pedido do Padre JP em 07/12/2026: 3 por dia, para não ter problema com o Instagram).
 // Nunca curte, comenta, envia mensagem ou deixa de seguir.
-// O resultado não passa pela conversa: fica no navegador e vai direto para o GitHub.
+// O resultado não passa pela conversa: vai do navegador direto para o Supabase.
 var PERFIS = [["nossa-senhora-das-gracas","paroquiansragracasipanema"],["nossa-senhora-da-abadia-3","abadiadopatrimonio"],["nossa-senhora-do-carmo","padroeiradeuberlandia"],["nossa-senhora-de-guadalupe","amigosdaguadalupe"],["bom-jesus","paroquiabomjesusuberlandia"],["jesus-bom-pastor","capelaniajesusbompastor"],["cristo-rei","paroquiadecristoreiuberlandia"],["imaculada-conceicao-e-sao-gaspar-bertoni","imaculada.saogasparbertoni"],["nossa-senhora-das-dores","paroquiansdasdoresudi"],["nossa-senhora-da-abadia-2","paroquianossasenhoradaabadia"],["nossa-senhora-das-gracas-da-medalha-milagrosa","medalhamilagrosaudi"],["nossa-senhora-de-fatima","paroquiadefatima.udi"],["nossa-senhora-do-caminho","paroquianscaminho"],["sagrada-familia","sagradafamiliaudi"],["nossa-senhora-mae-dos-homens","paroquiasenhoramaedoshomens"],["santanna","paroquiasantanaindi"],["santa-edwiges","paroquiasantaedwigesuberlandia"],["santa-monica","paroquiasantamonicaudi"],["santa-isabel-de-portugal","paroquiasantaisabeludia"],["santa-rita-de-cassia","paroquiasantaritadecassiaudi"],["santa-rosa-de-lima","santarosaudi"],["santo-antonio","santoantonioudi"],["sao-cristovao","saocristovaoudi"],["sao-francisco-de-assis","paroquiasaofrancisco.udi"],["sao-francisco-de-assis-e-santa-clara","paroquiasfranciscoestaclara"],["sao-geraldo-magela","paroquiasaogeraldoudi"],["sao-joao-batista","psjb.udi"],["sao-francisco-das-chagas","psaofranciscomam"],["sao-mateus","paroquiasaomateusuberlandia"],["sao-jose","psaojoseudia"],["sao-pedro","paroquiasaopedroudi"],["sao-sebastiao","paroquiasaosebastiaoudia"],["senhor-bom-jesus-da-cana-verde","senhorbomjesusmatriz"],["sao-vicente-de-paulo","psvicentedepaulo"],["nossa-senhora-aparecida-2","santuarioaparecida_udi"],["nossa-senhora-da-abadia","santuarioabadiaudia"],["sao-judas-tadeu","saojudasudi"]];
 var SEGUIR_POR_DIA = 3, DIAS = 7, LIMITE_POSTS = 12;
 var ESCRITORIO = 'https://comunicacao-diocese-uberlandia.github.io/ESCRITORIO/';
@@ -82,11 +81,18 @@ async function rodada() {
   }
 }
 async function gravar() {
+  // Grava a leitura no Supabase do Padre JP (tabela coleta_instagram, autorizada em 07/12/2026).
+  // A chave é a pública (publishable): só insere e lê essa tabela. O robô "Trazer leitura do Instagram"
+  // do GitHub leva a leitura para coleta/instagram.json no ramo dados às 9h38.
   const perfis = {}; Object.values(IG.saida).forEach(r => { perfis[r.handle] = { slug: r.slug, handle: r.handle, seg: r.seg, posts: r.posts }; });
   const dado = { dia: IG.dia, conta: 'opadrejoao', seguiu: IG.seguiu, erros: IG.erros, perfis };
   const te = await browser.tabs.create(ESCRITORIO);
-  await te.page.waitForFunction(() => typeof window.escGravarColetaIG === 'function', null, { timeout: 15000 });
-  const r = await te.page.evaluate(d => window.escGravarColetaIG(d), dado);
+  const r = await te.page.evaluate(async d => {
+    const resp = await fetch('https://lyfhgpqerxokunkqhpoh.supabase.co/rest/v1/coleta_instagram', { method: 'POST',
+      headers: { apikey: 'sb_publishable_zZkFJ_oi2pW_EurPDne8tQ_CBx4DXYJ', 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify({ dia: d.dia, dado: d }) });
+    return { ok: resp.status === 201, status: resp.status };
+  }, dado);
   console.log('gravação:', JSON.stringify(r));
   await te.close();
 }

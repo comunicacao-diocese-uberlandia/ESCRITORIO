@@ -1,0 +1,44 @@
+# Traz a leitura do Instagram do dia (feita no Mac do Padre JP e guardada no Supabase) para o ramo dados.
+# 9h38 de Brasília (12h38 UTC), entre a leitura das 9h15 e a montagem das 9h47. Também roda à mão.
+# A chave abaixo é a chave PÚBLICA (publishable) do Supabase: só insere e lê a tabela coleta_instagram.
+name: Trazer leitura do Instagram
+on:
+  schedule:
+    - cron: '38 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+jobs:
+  trazer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SUPABASE_URL: https://lyfhgpqerxokunkqhpoh.supabase.co
+      SUPABASE_CHAVE_PUBLICA: sb_publishable_zZkFJ_oi2pW_EurPDne8tQ_CBx4DXYJ
+    steps:
+      - name: Ler a leitura mais recente
+        run: |
+          curl -sf "$SUPABASE_URL/rest/v1/coleta_instagram?select=dia,dado&order=id.desc&limit=1" \
+            -H "apikey: $SUPABASE_CHAVE_PUBLICA" -H "Accept: application/json" > /tmp/r.json
+          node -e "
+            const r=JSON.parse(require('fs').readFileSync('/tmp/r.json','utf8'));
+            if(!r.length){console.log('Nenhuma leitura no Supabase.');process.exit(0)}
+            const d=r[0].dado; if(!d||!d.perfis) throw new Error('Leitura sem perfis');
+            require('fs').writeFileSync('/tmp/instagram.json',JSON.stringify(d));
+            console.log('Leitura de',d.dia,'com',Object.keys(d.perfis).length,'perfis');"
+      - name: Gravar no ramo dados
+        run: |
+          [ -f /tmp/instagram.json ] || exit 0
+          git init -q /tmp/dados && cd /tmp/dados
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git fetch -q --depth 1 origin dados && git checkout -q -b dados FETCH_HEAD
+          git config user.name "Coleta do escritório"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p coleta && cp /tmp/instagram.json coleta/instagram.json
+          git add coleta/instagram.json
+          git commit -qm "Leitura do Instagram do dia" || exit 0
+          for i in 1 2 3; do git push -q origin HEAD:dados && exit 0; git fetch -q --depth 1 origin dados && git rebase -q FETCH_HEAD; done
+          exit 1
