@@ -169,7 +169,7 @@ Ciclo de uma versão nova:
 - Instagram **não** relido: o servidor do Claude não alcança o Instagram (bloqueio de rede). Fontes do Instagram marcadas como falha, com a data de 05/12 visível.
 - Ramo `dados` criado em 06/12 no `ESCRITORIO`, ainda sem `estado-joao.json` nem `estado-gaby.json`: ninguém gravou pela página.
 - Repositório `ESCRITORIO` **público** desde 06/12/2026 (decisão do Padre JP). Quem tiver o link lê pautas e rascunhos.
-- GitHub Pages: o Padre JP liga em Settings > Pages (main, raiz). O proxy do Claude não permite ligar o Pages pela API. Endereço esperado: https://comunicacao-diocese-uberlandia.github.io/escritorio/
+- GitHub Pages ligado em 06/12/2026 (main, raiz). Endereço: https://comunicacao-diocese-uberlandia.github.io/ESCRITORIO/ (com maiúsculas; em minúsculas dá 404). Conferido no ar: versão 5, tela de entrada, zero erro de script.
 - Sincronia: testada só com GitHub simulado (`testar.cjs sync`, 7 verificações). Teste real depende de João e Gaby colarem os tokens (ver SINCRONIA.md).
 
 ## 16. Identidade visual (decisão do Padre JP em 06/12/2026)
