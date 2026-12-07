@@ -1560,6 +1560,12 @@ button.esc-foto:hover { border-color: rgba(var(--vi-primaria-700-rgb), .28); box
 .esc-conexao{max-width:44rem}
 .esc-in{width:100%;min-height:44px;margin:6px 0 14px;padding:10px 14px;border:1px solid var(--vi-linha-forte);border-radius:var(--vi-raio-md);background:#fff;font:inherit;color:var(--vi-texto)}
 .esc-in:focus{outline:2px solid var(--vi-foco);outline-offset:2px}
+.esc-coleta{max-width:52rem}
+.esc-lista{list-style:none;margin:0;padding:0}
+.esc-lista li{padding:10px 0;border-top:1px solid var(--vi-linha)}
+.esc-lista li:first-child{border-top:0}
+.esc-check{display:flex;gap:10px;align-items:center;margin:12px 0;font-size:var(--vi-tam-sm)}
+.esc-check input{width:20px;height:20px;accent-color:var(--vi-primaria-750)}
 
 </style>
 </head>
@@ -1628,7 +1634,7 @@ window.iniciarApp = function () {
     pd: Object.assign({ tipo: 'decreto', assunto: '', material: '', risco: '', campos: {} }, store.get('esc-pedido-v1', {}))
   };
   const hash = (location.hash || '').replace('#', '');
-  if (['home', 'equipe', 'pedidos', 'crise', 'aprov', 'pautas', 'papa', 'fontes', 'par', 'insta', 'festas', 'clero', 'dioc', 'calendario', 'csd', 'conexao'].includes(hash)) S.aba = hash;
+  if (['home', 'equipe', 'pedidos', 'crise', 'aprov', 'pautas', 'papa', 'fontes', 'par', 'insta', 'festas', 'clero', 'dioc', 'calendario', 'csd', 'conexao', 'coleta'].includes(hash)) S.aba = hash;
 
   const STATUS = { aprovado: 'Aprovado', ajuste: 'Ajustar', descartado: 'Descartar' };
   const REL = { rel: 'Relevante', loc: 'Só local', no: 'Não vale' };
@@ -2598,7 +2604,7 @@ window.iniciarApp = function () {
 
   const DIAS_L = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
   const MENU = [
-    ['hoje', 'Hoje', 'house', [['home', 'Home'], ['calendario', 'Calendário'], ['aprov', 'Para aprovar'], ['pautas', 'Pautas do dia'], ['pedidos', 'Novo pedido']]],
+    ['hoje', 'Hoje', 'house', [['home', 'Home'], ['calendario', 'Calendário'], ['aprov', 'Para aprovar'], ['pautas', 'Pautas do dia'], ['coleta', 'Novidades'], ['pedidos', 'Novo pedido']]],
     ['radar', 'Radar', 'globe-hemisphere-west', [['papa', 'Papa'], ['insta', 'Instagram'], ['csd', 'Centro e Museu'], ['festas', 'Festas'], ['fontes', 'Fontes'], ['par', 'Perfis']]],
     ['diocese', 'Diocese', 'church', [['clero', 'Clero'], ['dioc', 'Paróquias']]],
     ['equipe', 'Equipe e crise', 'users-three', [['equipe', 'Equipe'], ['crise', 'Crise'], ['conexao', 'Conexão']]]
@@ -2617,7 +2623,7 @@ window.iniciarApp = function () {
     const g = MENU.find(m => m[3].some(t => t[0] === S.aba)) || MENU[0];
     const grupos = MENU.map(m => `<button type="button" role="tab" data-aba="${m[3][0][0]}" aria-selected="${m[0] === g[0]}">${ic(m[2])}${m[1]}</button>`).join('');
     const sub = g[3].map(t => `<button type="button" role="tab" data-aba="${t[0]}" aria-selected="${t[0] === S.aba}">${t[1]}${t[0] === 'aprov' ? ' <small id="n-aprov">0</small>' : t[0] === 'insta' ? ' <small id="n-insta">0</small>' : t[0] === 'csd' ? ' <small id="n-csd">0</small>' : ''}</button>`).join('');
-    const quem = `<p class="esc-quem">${ic('user')}<span>Acessando como <b>${esc(S.quem)}</b></span><button type="button" class="vi-btn vi-btn--fantasma vi-btn--sm" data-acao="trocar-quem">Trocar</button><button type="button" class="esc-sync esc-sync--${!ghRepo() || !GH.cfg.token ? 'off' : GH.st}" id="sync-ind" data-aba="conexao">${esc(ghTexto())}</button></p>`;
+    const quem = `<p class="esc-quem">${ic('user')}<span>Acessando como <b>${esc(S.quem)}</b></span><button type="button" class="vi-btn vi-btn--fantasma vi-btn--sm" data-acao="trocar-quem">Trocar</button><button type="button" class="esc-sync esc-sync--${!ghRepo() || !GH.cfg.token ? 'off' : GH.st}" id="sync-ind" data-aba="conexao">${esc(ghTexto())}</button><button type="button" class="vi-btn vi-btn--sec vi-btn--sm" data-acao="col-ir">${ic('arrow-counter-clockwise')}Atualizar</button></p>`;
     return `${quem}<div class="esc-menu"><div class="vi-abas" role="tablist" aria-label="Áreas do escritório">${grupos}</div><div class="esc-sub" role="tablist" aria-label="${esc(g[1])}">${sub}</div></div>`;
   }
   function datasProx(limite) {
@@ -2933,6 +2939,115 @@ window.iniciarApp = function () {
     } catch (e) { GH.iniciado = true; ghEstado('err', e.msg || 'Sem conexão com o GitHub'); }
     GH.busy = false;
   }
+  // ═══ Coleta: botão Atualizar (GitHub Actions) e aba Novidades ═══
+  const COL = { st: 'parado', msg: '', dado: null, lido: 0, run: null, insta: store.get('esc-col-insta-v1', true) };
+  const COL_WF = 'atualizar.yml';
+  const COL_SEG = Number(new URLSearchParams(location.search).get('colseg')) || 15;
+  const colSemFone = t => String(t || '').replace(/(\(?\d{2}\)?\s?)?9?\d{4}[-\s.]?\d{4}/g, '[telefone omitido]');
+  const colConhecidas = () => {
+    const s = new Set();
+    (DADOS.pautas || []).forEach(p => p.url && s.add(p.url));
+    (DADOS.semana || []).forEach(i => (i.posts || []).forEach(p => s.add(p.url)));
+    (DADOS.semanaOutros || []).forEach(p => s.add(p.url));
+    ((DADOS.csd || {}).posts || []).forEach(p => s.add(p.url));
+    (DADOS.recentes || []).forEach(p => s.add(p.u));
+    return s;
+  };
+  function colMostra() { const e = $('#col-status'); if (e) e.textContent = colTexto(); }
+  function colTexto() {
+    if (COL.st === 'pedindo') return 'Pedindo a coleta ao GitHub…';
+    if (COL.st === 'rodando') return COL.msg || 'Coleta em andamento no GitHub. Pode levar até 15 minutos com o Instagram.';
+    if (COL.st === 'erro') return COL.msg;
+    if (COL.dado) return 'Última coleta: ' + new Date(COL.dado.gerado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) + (COL.dado.pedidoPor ? ', pedida por ' + COL.dado.pedidoPor : '') + '.';
+    return 'Nenhuma coleta lida ainda.';
+  }
+  async function colLer() {
+    try {
+      let d = null;
+      if (GH.cfg.token && ghRepo()) {
+        const r = await ghReq('GET', '/contents/coleta/ultima.json?ref=' + encodeURIComponent(ghRamo()));
+        if (r.s === 404) d = null; else if (r.s !== 200 || !r.j) throw ghErro(r.s); else d = JSON.parse(ghDeB64(r.j.content));
+      } else if (ghRepo()) {
+        const r = await fetch('https://raw.githubusercontent.com/' + ghRepo() + '/' + ghRamo() + '/coleta/ultima.json?t=' + Date.now(), { cache: 'no-store' });
+        d = r.ok ? await r.json() : null;
+      }
+      COL.dado = d; COL.lido = Date.now();
+      if (COL.st === 'erro') COL.st = 'parado';
+    } catch (e) { COL.st = 'erro'; COL.msg = 'Não consegui ler a coleta: ' + (e.msg || 'sem conexão com o GitHub') + '.'; }
+    if (S.aba === 'coleta') ghRender(); else colMostra();
+  }
+  async function colUltimaExecucao() {
+    const r = await ghReq('GET', '/actions/workflows/' + COL_WF + '/runs?per_page=1');
+    if (r.s !== 200 || !r.j) throw ghErro(r.s, r.s === 404 ? 'O robô de coleta não foi encontrado no repositório' : r.s === 403 ? 'O token não tem permissão para o robô (Actions). Veja o SINCRONIA.md' : null);
+    return (r.j.workflow_runs || [])[0] || null;
+  }
+  async function colAcompanhar(desde) {
+    const fim = Date.now() + 35 * 60000;
+    while (Date.now() < fim) {
+      let run = null;
+      try { run = await colUltimaExecucao(); } catch (e) { COL.st = 'erro'; COL.msg = e.msg || 'Falha ao acompanhar a coleta.'; colMostra(); return; }
+      if (run && Date.parse(run.created_at) >= desde - 60000) {
+        COL.run = run;
+        if (run.status === 'completed') {
+          if (run.conclusion === 'success') { COL.st = 'parado'; await colLer(); reg('', 'Atualizou a coleta de notícias e Instagram'); save(); }
+          else { COL.st = 'erro'; COL.msg = 'A coleta terminou com erro no GitHub (' + run.conclusion + '). Veja o registro no link abaixo.'; }
+          ghRender(); return;
+        }
+        COL.st = 'rodando';
+        const min = Math.max(0, Math.round((Date.now() - Date.parse(run.created_at)) / 60000));
+        COL.msg = 'Coleta em andamento no GitHub há ' + min + ' min.' + (COL.insta ? ' Com o Instagram leva de 10 a 15 minutos.' : '');
+        colMostra();
+      }
+      await new Promise(ok => setTimeout(ok, COL_SEG * 1000));
+    }
+    COL.st = 'erro'; COL.msg = 'A coleta passou de 35 minutos sem terminar. Veja o registro no GitHub.'; ghRender();
+  }
+  async function colAtualizar() {
+    if (!GH.cfg.token || !ghRepo()) { COL.st = 'erro'; COL.msg = 'Para atualizar, cole o seu token na aba Conexão (com permissão de Actions).'; ghRender(); return; }
+    if (COL.st === 'pedindo' || COL.st === 'rodando') return;
+    COL.st = 'pedindo'; COL.run = null; ghRender();
+    const desde = Date.now();
+    try {
+      const atual = await colUltimaExecucao();
+      if (atual && atual.status !== 'completed') { COL.st = 'rodando'; COL.msg = 'Já há uma coleta em andamento. Acompanhando essa.'; colMostra(); colAcompanhar(Date.parse(atual.created_at)); return; }
+      const r = await ghReq('POST', '/actions/workflows/' + COL_WF + '/dispatches', { ref: 'main', inputs: { quem: S.quem, instagram: COL.insta ? 'sim' : 'nao' } });
+      if (r.s !== 204) throw ghErro(r.s, r.s === 403 || r.s === 404 ? 'O token não pode acionar o robô. Ele precisa da permissão Actions: Read and write (veja o SINCRONIA.md)' : null);
+      COL.st = 'rodando'; COL.msg = 'Coleta pedida. Esperando o GitHub começar…'; ghRender();
+      colAcompanhar(desde);
+    } catch (e) { COL.st = 'erro'; COL.msg = e.msg || 'Não consegui pedir a coleta.'; ghRender(); }
+  }
+  function vistaColeta() {
+    if (!COL.lido) setTimeout(colLer, 0);
+    const d = COL.dado, conh = colConhecidas();
+    const ocupado = COL.st === 'pedindo' || COL.st === 'rodando';
+    const semToken = !GH.cfg.token;
+    const aviso = COL.st === 'erro' ? `<div class="vi-aviso" role="alert">${ic('warning')}<div><p>${esc(COL.msg)}</p></div></div>` : '';
+    const linkRun = COL.run ? `<p class="vi-meta"><a class="vi-link" href="${esc(COL.run.html_url)}" target="_blank" rel="noopener">Ver o registro da coleta no GitHub ${ic('arrow-up-right')}</a></p>` : '';
+    const topo = `<h2 class="vi-h2">Novidades</h2>
+      <p class="vi-lede">O botão Atualizar pede ao GitHub uma coleta nova: manchetes das fontes e posts do Instagram das paróquias dos últimos 7 dias. A coleta só reúne. A classificação, as pautas e os rascunhos saem quando o agente monta a próxima versão.</p>
+      <section class="vi-ficha"><h3>Atualizar</h3>${aviso}
+        <p class="esc-live" id="col-status" role="status">${esc(colTexto())}</p>
+        <label class="esc-check"><input type="checkbox" data-acao="col-insta" ${COL.insta ? 'checked' : ''} ${ocupado ? 'disabled' : ''}> Incluir o Instagram das paróquias (leva de 10 a 15 minutos)</label>
+        <div class="esc-acoes esc-acoes--linha"><button type="button" class="vi-btn" data-acao="col-atualizar" ${ocupado || semToken ? 'disabled' : ''}>${ic('arrow-counter-clockwise')}${ocupado ? 'Coletando…' : 'Atualizar agora'}</button><button type="button" class="vi-btn vi-btn--sec" data-acao="col-ler">Ler a última coleta</button></div>
+        ${semToken ? '<p class="vi-meta">Para usar o botão, cole o seu token na aba Conexão. Sem token, esta aba só mostra a última coleta.</p>' : ''}${linkRun}</section>`;
+    if (!d) return `<div class="esc-coleta">${topo}<p class="vi-meta">Ainda não há coleta gravada no repositório.</p></div>`;
+    const fontes = (d.fontes || []).map(f => `<li><b>${esc(f.nome)}</b> ${f.estado === 'ok' ? `<span class="vi-selo">${f.n} na janela</span>` : `<span class="vi-selo vi-selo--vermelho">falhou</span> <span class="vi-meta">${esc(f.erro || '')}</span>`}</li>`).join('');
+    const novas = (d.noticias || []).filter(n => !conh.has(n.url)), vistas = (d.noticias || []).length - novas.length;
+    const dataBr = iso => iso ? iso.slice(8, 10) + '/' + iso.slice(5, 7) : 'sem data';
+    const nots = novas.map(n => `<li><a class="vi-link" href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.titulo)}</a><br><span class="vi-meta">${esc(n.fonte)} · ${dataBr(n.iso)}</span></li>`).join('');
+    const ig = d.instagram || {};
+    let igHtml;
+    if (ig.estado === 'nao_rodou') igHtml = '<p class="vi-meta">O Instagram não foi lido nesta coleta.</p>';
+    else if (ig.estado !== 'ok') igHtml = `<div class="vi-aviso" role="status">${ic('warning')}<div><p>${esc(ig.erro || 'A leitura do Instagram falhou.')} A data da última varredura completa continua a do cabeçalho.</p></div></div>`;
+    else {
+      const posts = (ig.posts || []).filter(p => !conh.has(p.url));
+      igHtml = `<p class="vi-meta">${ig.perfisLidos} de ${ig.perfisTentados} perfis responderam. ${posts.length} ${posts.length === 1 ? 'post novo' : 'posts novos'} na janela.</p><ul class="esc-lista">${posts.map(p => `<li><a class="vi-link" href="${esc(p.url)}" target="_blank" rel="noopener">@${esc(p.perfil)}</a> <span class="vi-meta">${esc(p.tipo)} · ${dataBr(p.criado)}${p.curtidas ? ' · ' + esc(p.curtidas) + ' curtidas' : ''}</span><br>${p.legenda ? esc(colSemFone(p.legenda).slice(0, 160)) + (p.legenda.length > 160 ? '…' : '') : '<span class="vi-meta">Sem legenda lida</span>'}</li>`).join('')}</ul>`;
+    }
+    return `<div class="esc-coleta">${topo}
+      <section class="vi-ficha"><h3>Fontes desta coleta</h3><ul class="esc-lista">${fontes}</ul></section>
+      <section class="vi-ficha"><h3>Notícias novas <small>${novas.length}</small></h3><p class="vi-meta">A classificar.${vistas ? ' ' + vistas + (vistas === 1 ? ' já estava' : ' já estavam') + ' no escritório e não aparece' + (vistas === 1 ? '' : 'm') + ' aqui.' : ''}</p><ul class="esc-lista">${nots || '<li class="vi-meta">Nada novo.</li>'}</ul></section>
+      <section class="vi-ficha"><h3>Instagram das paróquias</h3>${igHtml}</section></div>`;
+  }
   function vistaConexao() {
     const msg = GH.msgForm ? `<div class="vi-aviso vi-aviso--info" role="status">${ic('info')}<div><p>${esc(GH.msgForm)}</p></div></div>` : '';
     return `<div class="esc-conexao"><h2 class="vi-h2">Conexão com o GitHub</h2>
@@ -2960,7 +3075,7 @@ window.iniciarApp = function () {
     const na = $('#n-aprov'); if (na) na.textContent = pendentes();
     const nc = $('#n-csd'); if (nc) nc.textContent = csdAtivos().filter(p => !igMarcado(p.id)).length;
     const ni = $('#n-insta'); if (ni) ni.textContent = Object.keys(IGP).filter(id => !igMarcado(id)).length;
-    $('#vista').innerHTML = S.aba === 'calendario' ? vistaCalendario() : S.aba === 'home' ? vistaHome() : S.aba === 'equipe' ? vistaEquipe() : S.aba === 'pedidos' ? vistaPedidos() : S.aba === 'crise' ? vistaCrise() : S.aba === 'par' ? vistaParoquias() : S.aba === 'insta' ? vistaInsta() : S.aba === 'aprov' ? (S.leitor ? vistaLeitor() : vistaFila()) : S.aba === 'pautas' ? vistaPautas() : S.aba === 'papa' ? vistaPapa() : S.aba === 'festas' ? vistaFestas() : S.aba === 'clero' ? vistaClero() : S.aba === 'dioc' ? vistaDioc() : S.aba === 'csd' ? vistaCsd() : S.aba === 'conexao' ? vistaConexao() : vistaFontes();
+    $('#vista').innerHTML = S.aba === 'calendario' ? vistaCalendario() : S.aba === 'home' ? vistaHome() : S.aba === 'equipe' ? vistaEquipe() : S.aba === 'pedidos' ? vistaPedidos() : S.aba === 'crise' ? vistaCrise() : S.aba === 'par' ? vistaParoquias() : S.aba === 'insta' ? vistaInsta() : S.aba === 'aprov' ? (S.leitor ? vistaLeitor() : vistaFila()) : S.aba === 'pautas' ? vistaPautas() : S.aba === 'papa' ? vistaPapa() : S.aba === 'festas' ? vistaFestas() : S.aba === 'clero' ? vistaClero() : S.aba === 'dioc' ? vistaDioc() : S.aba === 'csd' ? vistaCsd() : S.aba === 'conexao' ? vistaConexao() : S.aba === 'coleta' ? vistaColeta() : vistaFontes();
     window.scrollTo(0, y);
   }
 
@@ -2969,6 +3084,10 @@ window.iniciarApp = function () {
     if (aba) { S.aba = aba.dataset.aba; if (S.aba !== 'aprov') S.leitor = null; history.replaceState(null, '', '#' + S.aba); render(); return; }
     const el = ev.target.closest('[data-acao]'); if (!el) return;
     const a = el.dataset.acao, id = el.dataset.id;
+    if (a === 'col-ir') { S.aba = 'coleta'; S.leitor = null; history.replaceState(null, '', '#coleta'); render(); colAtualizar(); return; }
+    if (a === 'col-atualizar') { colAtualizar(); return; }
+    if (a === 'col-ler') { colLer(); return; }
+    if (a === 'col-insta') { COL.insta = el.checked; store.set('esc-col-insta-v1', COL.insta); return; }
     if (a === 'quem') { S.quem = el.dataset.v; store.set('esc-quem-v1', S.quem); reg('', 'Entrou no escritório'); save(); render(); ghInicia(); return; }
     if (a === 'trocar-quem') { S.quem = ''; store.set('esc-quem-v1', ''); render(); return; }
     if (a === 'gh-salvar') {

@@ -4,6 +4,7 @@
 // Uso:
 //   node ferramentas/testar.cjs abas  [index.html] [AAAA-MM-DD]  -> João e Gaby, todas as abas, sem erros
 //   node ferramentas/testar.cjs sync  [index.html]               -> duas sessões contra um GitHub SIMULADO
+//   node ferramentas/testar.cjs coleta [index.html]              -> botão Atualizar e aba Novidades contra o GitHub SIMULADO
 //
 // O teste "sync" não fala com o GitHub de verdade. Ele intercepta api.github.com e responde de memória,
 // imitando o comportamento da API de conteúdos (sha, 409/422, ramo inexistente, ETag/304).
@@ -56,7 +57,10 @@ async function testeAbas() {
   const browser = await chromium.launch();
   for (const quem of ['João', 'Gaby']) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
-    const { pg, erros } = await abrir(ctx, quem);
+    // a aba Novidades lê a coleta no GitHub; aqui o teste responde "ainda não há coleta"
+    await ctx.route('https://raw.githubusercontent.com/**', r => r.fulfill({ status: 404, headers: { 'access-control-allow-origin': '*' }, body: '' }));
+    const { pg, erros: errosTodos } = await abrir(ctx, quem);
+    const erros = errosTodos;
     const { vistas, textos } = await todasAbas(pg);
     ok(vistas.size >= 16, `${quem}: ${vistas.size} abas abertas (${[...vistas].join(', ')})`);
     const ruins = textos.filter(([, t]) => RE_RUIM.test(t)).map(([s, t]) => s + ': "' + t.match(new RegExp('.{0,40}(' + RE_RUIM.source + ').{0,40}'))[0].replace(/\s+/g, ' ') + '"');
@@ -79,18 +83,25 @@ async function testeAbas() {
       await pg.waitForTimeout(40);
     }
     ok(ids.length > 0 && abriu === ids.length, `${quem}: Para aprovar lista ${ids.length} rascunhos e ${abriu} abrem sem erro (${ids.join(' ')})`);
-    ok(!erros.length, `${quem}: zero erro de console` + (erros.length ? ' -> ' + erros.slice(0, 3).join(' | ') : ''));
+    const errs = erros.filter(e => !/status of 404/.test(e));
+    ok(!errs.length, `${quem}: zero erro de console (404 da coleta ainda inexistente é esperado)` + (errs.length ? ' -> ' + errs.slice(0, 3).join(' | ') : ''));
     await ctx.close();
   }
   await browser.close();
 }
 
 // ---------- GitHub simulado ----------
+const COLETA_TESTE = inp => ({ gerado: new Date().toISOString(), pedidoPor: inp.quem, janelaDias: 7,
+  fontes: [{ nome: 'Vatican News (português)', estado: 'ok', n: 2 }, { nome: 'CNBB Regional Leste 2', estado: 'falha', n: 0, erro: 'HTTP 404' }],
+  noticias: [{ fonte: 'Vatican News (português)', titulo: 'Notícia nova de teste', url: 'https://exemplo.va/nova', iso: '2026-12-06' },
+    { fonte: 'Vatican News (português)', titulo: 'Já conhecida', url: 'https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-concerto-pobres-musica-necessitados.html', iso: '2026-12-05' }],
+  instagram: inp.instagram === 'nao' ? { estado: 'nao_rodou' } : { estado: 'ok', perfisLidos: 30, perfisTentados: 37, posts: [{ perfil: 'paroquiateste', tipo: 'Post', criado: '2026-12-06', url: 'https://www.instagram.com/p/TESTE1/', curtidas: '12', legenda: 'Novena de Natal. Informações (34) 99999-1234' }] } });
 function githubSimulado() {
   const ramos = { main: { 'README.md': 'oi' } }, shas = {};
   let n = 0;
   const sha = () => 'sha' + (++n);
   const log = [];
+  const runs = [];
   async function rota(route) {
     const req = route.request(), u = new URL(req.url()), m = req.method();
     const p = u.pathname.replace(/^\/repos\/[^/]+\/[^/]+/, '');
@@ -100,6 +111,21 @@ function githubSimulado() {
     if (m === 'OPTIONS') return route.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': 'GET,PUT,POST', 'access-control-expose-headers': 'ETag' } });
     if (!/^Bearer tok_(joao|gaby)_[a-z0-9]{20,}$/.test(auth)) return resp(401, { message: 'Bad credentials' });
     if (p === '' && m === 'GET') return resp(200, { default_branch: 'main' });
+    if (p === '/actions/workflows/atualizar.yml/dispatches' && m === 'POST') {
+      const corpo = JSON.parse(req.postData());
+      runs.unshift({ id: runs.length + 1, status: 'queued', conclusion: null, created_at: new Date().toISOString(), html_url: 'https://github.com/teste/run', polls: 0, inputs: corpo.inputs });
+      return route.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*' } });
+    }
+    if (p.startsWith('/actions/workflows/atualizar.yml/runs') && m === 'GET') {
+      const r = runs[0];
+      if (r && r.status !== 'completed' && ++r.polls >= 2) {
+        r.status = 'completed'; r.conclusion = 'success';
+        if (!ramos.dados) ramos.dados = {};
+        ramos.dados['coleta/ultima.json'] = JSON.stringify(COLETA_TESTE(r.inputs));
+        shas['dados/coleta/ultima.json'] = sha();
+      } else if (r && r.status === 'queued') r.status = 'in_progress';
+      return resp(200, { workflow_runs: r ? [r] : [] });
+    }
     let mm;
     if ((mm = p.match(/^\/branches\/(.+)$/))) return ramos[mm[1]] ? resp(200, { name: mm[1] }) : resp(404, { message: 'Branch not found' });
     if ((mm = p.match(/^\/git\/ref\/heads\/(.+)$/))) return ramos[mm[1]] ? resp(200, { object: { sha: 'c1' } }) : resp(404, {});
@@ -128,7 +154,7 @@ function githubSimulado() {
     }
     return resp(404, { message: 'rota não simulada: ' + m + ' ' + p });
   }
-  return { rota, ramos, log };
+  return { rota, ramos, log, runs };
 }
 
 async function testeSync() {
@@ -176,8 +202,37 @@ async function testeSync() {
   await browser.close();
 }
 
+async function testeColeta() {
+  const gh = githubSimulado();
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext();
+  await ctx.route('https://api.github.com/**', gh.rota);
+  await ctx.addInitScript(() => { if (!localStorage.getItem('esc-sync-v1')) localStorage.setItem('esc-sync-v1', JSON.stringify({ repo: 'teste/escritorio', token: 'tok_joao_abcdefghijklmnopqrstu', ramo: 'dados' })); });
+  const { pg, erros } = await abrir(ctx, 'João', 'sincseg=2&colseg=1');
+  await pg.waitForTimeout(1500);
+  await pg.click('[data-acao="col-ir"]');
+  await pg.waitForFunction(() => document.body.innerText.includes('Notícia nova de teste'), null, { timeout: 15000 }).catch(() => {});
+  if (process.env.FOTO) await pg.screenshot({ path: process.env.FOTO, fullPage: true });
+  const txt = await pg.evaluate(() => document.body.innerText);
+  ok(gh.runs.length === 1 && gh.runs[0].inputs.quem === 'João', 'O botão Atualizar acionou o robô uma vez, com o nome de quem pediu');
+  ok(txt.includes('Notícia nova de teste'), 'A notícia nova da coleta aparece na aba Novidades');
+  ok(!txt.includes('Já conhecida'), 'A notícia que já está no escritório não aparece de novo');
+  ok(/CNBB Regional Leste 2[\s\S]{0,40}falhou/.test(txt), 'A fonte que falhou aparece como falha');
+  ok(txt.includes('@paroquiateste') && txt.includes('[telefone omitido]') && !txt.includes('99999-1234'), 'O post do Instagram aparece, sem o telefone da legenda');
+  ok(/Última coleta: .*pedida por João/.test(txt), 'A situação mostra a data da coleta e quem pediu');
+  const errs = erros.filter(e => !/status of 404/.test(e));
+  ok(!errs.length, 'Zero erro de script' + (errs.length ? ' -> ' + errs.slice(0, 3).join(' | ') : ''));
+  // sem token: botão desabilitado
+  const ctx2 = await browser.newContext();
+  const s2 = await abrir(ctx2, 'Gaby');
+  await s2.pg.click('[data-acao="col-ir"]');
+  const des = await s2.pg.$eval('.esc-coleta [data-acao="col-atualizar"]', b => b.disabled).catch(() => null);
+  ok(des === true, 'Sem token, o botão Atualizar fica desabilitado e a página explica por quê');
+  await browser.close();
+}
+
 (async () => {
-  if (modo === 'sync') await testeSync(); else await testeAbas();
+  if (modo === 'sync') await testeSync(); else if (modo === 'coleta') await testeColeta(); else await testeAbas();
   console.log(falhas ? `\n${falhas} falha(s).` : '\nTudo passou.');
   process.exit(falhas ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(2); });

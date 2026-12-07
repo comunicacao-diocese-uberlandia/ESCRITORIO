@@ -1,0 +1,73 @@
+# Botão "Atualizar" da página: coleta manchetes e posts do Instagram e grava em coleta/ultima.json no ramo dados.
+# Não classifica nem escreve pautas: isso é feito pelo Claude ao montar a próxima versão.
+name: Atualizar coleta
+run-name: Coleta pedida por ${{ inputs.quem || 'alguém' }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      quem:
+        description: Quem pediu (João ou Gaby)
+        required: false
+        default: ''
+      instagram:
+        description: Ler também o Instagram das paróquias (sim ou nao)
+        required: false
+        default: 'sim'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Notícias
+        run: node ferramentas/coletar.cjs noticias /tmp/ultima.json
+
+      - name: Preparar o leitor do Instagram
+        if: ${{ inputs.instagram != 'nao' }}
+        continue-on-error: true
+        run: |
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+
+      - name: Instagram (37 perfis, 2 leitores, até 15 minutos)
+        if: ${{ inputs.instagram != 'nao' }}
+        continue-on-error: true
+        timeout-minutes: 17
+        run: node ferramentas/varredura-instagram.cjs ferramentas/perfis.json /tmp/parcial.json 12 2 900
+
+      - name: Juntar o Instagram à coleta
+        if: ${{ inputs.instagram != 'nao' }}
+        run: node ferramentas/coletar.cjs instagram /tmp/parcial.json /tmp/ultima.json
+
+      - name: Gravar no ramo dados
+        env:
+          QUEM: ${{ inputs.quem }}
+        run: |
+          node -e "const f='/tmp/ultima.json',d=JSON.parse(require('fs').readFileSync(f));d.pedidoPor=process.env.QUEM||'';d.execucao=process.env.GITHUB_RUN_ID;require('fs').writeFileSync(f,JSON.stringify(d,null,1))"
+          git config user.name "Coleta do escritório"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin dados
+          git worktree add /tmp/dados origin/dados
+          mkdir -p /tmp/dados/coleta
+          cp /tmp/ultima.json /tmp/dados/coleta/ultima.json
+          cd /tmp/dados
+          git add coleta/ultima.json
+          git commit -m "Coleta pedida por ${QUEM:-alguém}" || exit 0
+          for i in 1 2 3; do
+            git push origin HEAD:dados && exit 0
+            git fetch origin dados && git rebase origin/dados
+          done
+          exit 1
