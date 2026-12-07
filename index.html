@@ -3163,7 +3163,10 @@ window.iniciarApp = function () {
   document.addEventListener('focusout', () => { if (GH.renderDepois) { GH.renderDepois = false; setTimeout(ghRender, 250); } });
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') ghPuxa(false); });
   window.addEventListener('online', () => ghPuxa(true));
-  setInterval(() => { if (document.visibilityState === 'visible') ghPuxa(false); }, GH_SEG * 1000);
+  // Com o banco do artefato as mudanças chegam em tempo real (onSnapshot); a consulta periódica vira só uma rede de segurança a cada 5 minutos.
+  // Nada disso usa o Claude: é o navegador conversando com o banco.
+  let ghUltPuxa = 0;
+  setInterval(() => { if (document.visibilityState !== 'visible') return; const passo = DBX ? 300000 : GH_SEG * 1000; if (Date.now() - ghUltPuxa < passo - 500) return; ghUltPuxa = Date.now(); ghPuxa(false); }, GH_SEG * 1000);
 
 
   /* ===== Início: agenda dos próximos dias e lista única por importância ===== */

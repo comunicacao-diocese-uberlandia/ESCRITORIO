@@ -251,3 +251,7 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - Ordem no resumão: Notícias (já aconteceu), Hoje, Em andamento (campanhas e convites sem data: `conv` sem `ev`), Amanhã, Ainda nesta semana, No fim de semana, Mais adiante. Tema e paróquia ficam na seção do item mais próximo.
 - Na Início, itens do mesmo tema ficam lado a lado na mesma seção e levam o selo do tema.
 - Temas de 07/12: imaculada, desatadora, jubileus, natalsolidario, natalcomunidades, assembleias, angelus, presepio. A curadoria diária deve reaproveitar ou criar temas (ex.: Santa Luzia, galinhadas, Natal) sempre que houver 2 itens ou mais parecidos.
+
+## 27. Frequência da sincronia (07/12/2026, 18h59)
+- A página não gasta tokens do Claude ao sincronizar: é o navegador falando com o banco do artefato (ou com o GitHub). O Claude só roda nas duas tarefas agendadas de dias úteis (9h15 Instagram no Mac, 9h47 atualização) e quando alguém conversa com ele.
+- Mesmo assim, a pedido do Padre JP: no artefato, as marcações chegam em tempo real e a consulta de segurança passou de 20 s para 5 min. Sem o banco (GitHub Pages com token), continua a cada 20 s.
