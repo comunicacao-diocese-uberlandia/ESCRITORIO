@@ -244,3 +244,10 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - Recado de paróquia **sempre** diz qual é a paróquia, e a comunidade quando for o caso: "Na Paróquia X, a Comunidade Y, no bairro Z…" (pedido do Padre JP, 07/12 17h46: há comunidades com nome repetido, como Santa Rosa de Lima e Santa Luzia). `montar.js` avisa quando o texto de um post não cita a paróquia.
 - O r19 dizia "Comunidade Santa Rosa de Lima"; o post de 05/12 da mesma paróquia diz Comunidade Imaculada Conceição (Pacaembu), da Paróquia Santa Rosa de Lima. O texto de rádio segue o post de 05/12.
 - A curadoria diária deve escrever `locucao` para todo item novo que possa ir para a rádio.
+
+## 26. Agrupamento inteligente por tema (07/12/2026, 17h55)
+- Pedido do Padre JP: notícias parecidas (várias festas da Imaculada, várias novenas da mesma devoção) juntas, sem misturar e sem deixar nenhuma de fora; agrupar por data, paróquia e tema.
+- `DADOS.temas[chave] = {nome, abre}` e, em `locucao[id]`, `tema` e `tc` (texto curto usado dentro do tema, sempre com a paróquia). No resumão, um tema com 2 itens ou mais no mesmo lado (já aconteceu / vai acontecer) vira um quadro com o nome do tema, a frase de abertura da Gaby e um aviso por paróquia. Com 1 item só, vale o texto normal.
+- Ordem no resumão: Notícias (já aconteceu), Hoje, Em andamento (campanhas e convites sem data: `conv` sem `ev`), Amanhã, Ainda nesta semana, No fim de semana, Mais adiante. Tema e paróquia ficam na seção do item mais próximo.
+- Na Início, itens do mesmo tema ficam lado a lado na mesma seção e levam o selo do tema.
+- Temas de 07/12: imaculada, desatadora, jubileus, natalsolidario, natalcomunidades, assembleias, angelus, presepio. A curadoria diária deve reaproveitar ou criar temas (ex.: Santa Luzia, galinhadas, Natal) sempre que houver 2 itens ou mais parecidos.

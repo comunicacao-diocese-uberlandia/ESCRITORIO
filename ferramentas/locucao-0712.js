@@ -43,6 +43,7 @@ const L = {
   DgdY4iwn7t8: { t: 'A Paróquia Imaculada Conceição e São Gaspar Bertoni, no bairro Tocantins, está em novena da padroeira, com terço às 19h e missa às 19h30. A festa da Imaculada é na terça-feira, dia 8.' },
   DgZ6sqiyeoc: { t: 'Na Paróquia Nossa Senhora de Guadalupe, no bairro Laranjeiras, a novena segue até a sexta-feira, dia 11, com novena às 19h e missa às 19h30. A grande festa é no sábado, dia 12, com missas às 7h e às 19h30, na Matriz, na Avenida Iraque, 182. E tem venda de rosas na porta da igreja.' },
   DgnxQPjxzVC: { t: 'No Santuário São Judas Tadeu, no bairro Roosevelt, a Solenidade de Nossa Senhora Desatadora dos Nós é nesta segunda-feira, dia 7, às 19h. O Santuário reza toda segunda-feira a missa e o momento devocional a Nossa Senhora Desatadora dos Nós.' },
+  'DgY33Y2BpX-': { t: 'No Santuário São Judas Tadeu, no bairro Roosevelt, a Solenidade de Nossa Senhora Desatadora dos Nós é nesta segunda-feira, dia 7, às 19h. O Santuário reza toda segunda-feira a missa e o momento devocional a Nossa Senhora Desatadora dos Nós.' },
   DgoL0THpYNY: { t: 'Na Paróquia São Cristóvão, no bairro Brasil, a novena festiva de Nossa Senhora Desatadora dos Nós segue até a quarta-feira, dia 9, sempre às 19h.' },
   Dgh3zb4kc0L: { t: 'E na segunda-feira, dia 7, durante e depois da novena, o Clube das Mães da Paróquia São Cristóvão, no bairro Brasil, vende artesanato feito pelas próprias integrantes.' },
   Dggt9o4SVOG: { t: 'A Paróquia São Geraldo Magela, no bairro Pampulha, está em novena de Santa Luzia, que vai até o domingo, dia 13, dia da festa. Tem quermesse de quinta-feira, dia 10, a domingo, dia 13. O convite é do pároco, Padre Ezimar.' },
@@ -72,7 +73,47 @@ const L = {
 };
 
 // conv: convite para algo com data. Depois da data do evento o aviso não vai mais ao ar.
-['r10','r30','r8','r11','r19','DgkOcgbpXbo','DgbOkzyB6kB','DgdY4iwn7t8','DgZ6sqiyeoc','DgnxQPjxzVC','DgoL0THpYNY','Dgh3zb4kc0L','Dggt9o4SVOG','DghnYitDA-Q','DgiQdaKhR8J','DgduJFUpmbz','Dgh7EX6BdKx','r31','DgijTdbgjx8','r32','DgdT33evsFw','DgN3wHsydtX','Dgh2w3Nx_sX'].forEach(id => { L[id].conv = 1; });
+['r10','r30','r8','r11','r19','DgkOcgbpXbo','DgbOkzyB6kB','DgdY4iwn7t8','DgZ6sqiyeoc','DgnxQPjxzVC','DgoL0THpYNY','Dgh3zb4kc0L','Dggt9o4SVOG','DghnYitDA-Q','DgiQdaKhR8J','DgduJFUpmbz','Dgh7EX6BdKx','r31','DgijTdbgjx8','r32','DgdT33evsFw','DgN3wHsydtX','Dgh2w3Nx_sX','DgY33Y2BpX-','r33','DgiqL_hJwVx','Dgn88g7gBHd'].forEach(id => { L[id].conv = 1; });
+// Convite sem data de evento (campanha, iluminação) aparece como "Em andamento" no resumão.
+
+// ---- Temas: notícias parecidas ficam juntas no resumão, sem se misturar ----
+// tema: chave em D.temas; tc: texto curto usado quando o tema junta 2 itens ou mais (sempre com a paróquia).
+const TEMAS = {
+  imaculada: { nome: 'Festa da Imaculada Conceição', abre: 'Na terça-feira, dia 8, é a Solenidade da Imaculada Conceição, e várias comunidades da nossa Diocese preparam a festa. Anota aí:' },
+  desatadora: { nome: 'Nossa Senhora Desatadora dos Nós', abre: 'A devoção a Nossa Senhora Desatadora dos Nós também está movimentando as nossas paróquias:' },
+  jubileus: { nome: 'Jubileus de sacerdócio', abre: 'E tem padre da nossa Diocese celebrando jubileu de sacerdócio:' },
+  natalsolidario: { nome: 'Natal solidário', abre: 'Neste Natal, as paróquias estão mobilizadas para ajudar quem mais precisa:' },
+  natalcomunidades: { nome: 'Clima de Natal nas comunidades', abre: 'E o clima de Natal já chegou às nossas comunidades:' },
+  assembleias: { nome: 'Assembleias pastorais', abre: 'Algumas paróquias fizeram a sua assembleia pastoral, para escutar a comunidade e planejar a caminhada:' },
+  angelus: { nome: 'Angelus do domingo', abre: '' },
+  presepio: { nome: 'Presépio', abre: '' }
+};
+const TEMA = {
+  r10: ['imaculada'], r30: ['imaculada'],
+  r19: ['imaculada', 'Na Paróquia Santa Rosa de Lima, a Comunidade Imaculada Conceição, no bairro Pacaembu, faz o tríduo até o dia 8, com missas às 19h, barraquinhas e bingo, na Rua Wilson Pantaleão de Oliveira, 38.'],
+  DgkOcgbpXbo: ['imaculada', 'Na Paróquia Santa Rosa de Lima, a Comunidade Imaculada Conceição, no bairro Pacaembu, faz o tríduo até o dia 8, com missas às 19h, barraquinhas e bingo, na Rua Wilson Pantaleão de Oliveira, 38.'],
+  DgbOkzyB6kB: ['imaculada', 'Na Paróquia Santa Edwiges, no Luizote de Freitas, no dia 8 tem procissão às 19h e missa às 19h30. E no domingo, dia 13, tem a galinhada da Imaculada, das 10h30 às 14h, no drive-thru.'],
+  DgdY4iwn7t8: ['imaculada', 'Na Paróquia Imaculada Conceição e São Gaspar Bertoni, no bairro Tocantins, a novena da padroeira tem terço às 19h e missa às 19h30, até a festa, no dia 8.'],
+  'DgY33Y2BpX-': ['desatadora', 'No Santuário São Judas Tadeu, no bairro Roosevelt, a solenidade é na segunda-feira, dia 7, às 19h. E toda segunda-feira tem missa e momento devocional a Nossa Senhora Desatadora dos Nós.'],
+  DgnxQPjxzVC: ['desatadora', 'No Santuário São Judas Tadeu, no bairro Roosevelt, a solenidade é na segunda-feira, dia 7, às 19h. E toda segunda-feira tem missa e momento devocional a Nossa Senhora Desatadora dos Nós.'],
+  DgoL0THpYNY: ['desatadora', 'Na Paróquia São Cristóvão, no bairro Brasil, a novena festiva segue até a quarta-feira, dia 9, sempre às 19h.'],
+  Dgh3zb4kc0L: ['desatadora', 'E ainda na Paróquia São Cristóvão, na segunda-feira, dia 7, o Clube das Mães vende artesanato durante e depois da novena.'],
+  DgpTGZhycvH: ['jubileus', 'Na Paróquia São Mateus, no Jardim Finotti, a comunidade celebrou missa em ação de graças pelos 25 anos de sacerdócio do Padre Flávio e pelos 33 anos do Padre Gilberto.'],
+  Dgh7EX6BdKx: ['jubileus', 'Na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz.'],
+  r31: ['jubileus', 'Na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz.'],
+  DgiTeNnhJ0P: ['jubileus', 'Ainda na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane publicou uma carta agradecendo à Diocese e a Dom Paulo pelo jubileu.'],
+  DgijTdbgjx8: ['natalsolidario', 'No Santuário Diocesano Nossa Senhora Aparecida, a Pastoral Social prepara um café da manhã de Natal para as famílias assistidas, no sábado, dia 19, às 8h, e recebe doações de bolos, pães de queijo, sucos e quitandas.'],
+  r32: ['natalsolidario', 'No Santuário Diocesano Nossa Senhora Aparecida, a Pastoral Social prepara um café da manhã de Natal para as famílias assistidas, no sábado, dia 19, às 8h, e recebe doações de bolos, pães de queijo, sucos e quitandas.'],
+  r33: ['natalsolidario', 'Na Paróquia São Francisco de Assis, no bairro Tubalina, a campanha de Natal arrecada alimentos não perecíveis e panetones. As doações podem ser levadas à paróquia.'],
+  DgiqL_hJwVx: ['natalsolidario', 'Na Paróquia São Francisco de Assis, no bairro Tubalina, a campanha de Natal arrecada alimentos não perecíveis e panetones. As doações podem ser levadas à paróquia.'],
+  Dgn88g7gBHd: ['natalcomunidades', 'No Santuário Diocesano Nossa Senhora Aparecida, a praça ganhou uma iluminação de Natal em forma do manto de Nossa Senhora. Vale a visita.'],
+  'DghnYitDA-Q': ['natalcomunidades', 'Na Paróquia São Sebastião, no Tibery, as missas do sábado, dia 12, e do domingo, dia 13, têm bênção das imagens do Menino Jesus. Leve a do presépio da sua casa.'],
+  DgiCgnnkapr: ['assembleias', 'Na Paróquia São Francisco de Assis, no bairro Tubalina, foi a 6ª Assembleia Pastoral Paroquial.'],
+  DgmzwwEEaMR: ['assembleias', 'Na Paróquia São João Batista, no Segismundo Pereira, também teve Assembleia Pastoral Paroquial.'],
+  r36: ['angelus'], p48: ['angelus'], r37: ['presepio'], p42: ['presepio']
+};
+Object.entries(TEMA).forEach(([id, [tema, tc]]) => { if (!L[id]) return; L[id].tema = tema; if (tc) L[id].tc = tc; });
+D.temas = TEMAS;
 D.locucao = L;
 fs.writeFileSync(ARQ, JSON.stringify(D, null, 1) + '\n');
 console.log('locucao:', Object.keys(L).length, 'textos');

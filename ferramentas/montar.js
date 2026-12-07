@@ -69,9 +69,9 @@ function conferir(dados, versao, silencioso) {
   // há comunidades com nome repetido (Santa Rosa de Lima, Santa Luzia...).
   const loc = dados.locucao || {};
   (dados.semana || []).forEach(par => (par.posts || []).forEach(x => {
-    const t = (loc[x.id] || {}).t; if (!t) return;
+    const t = [(loc[x.id] || {}).t, (loc[x.id] || {}).tc].filter(Boolean).join(' '); if (!t) return;
     const nome = String(par.paroquia || '').replace(/^(Paróquia|Quase-Paróquia|Santuário Diocesano|Santuário)\s+/i, '');
-    if (nome && t.indexOf(nome) < 0) avisos.push('Texto de rádio de ' + x.id + ' não cita a paróquia (' + par.paroquia + ')');
+    if (nome && [(loc[x.id] || {}).t, (loc[x.id] || {}).tc].some(v => v && v.indexOf(nome) < 0)) avisos.push('Texto de rádio de ' + x.id + ' não cita a paróquia (' + par.paroquia + ')');
   }));
   if (!silencioso) avisos.forEach(a => console.log('Aviso: ' + a));
   return { ordemFinal, avisos };

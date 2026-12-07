@@ -27136,18 +27136,22 @@
      "q": "Padre JotaPê",
      "f": "(resposta livre)"
     }
-   ]
+   ],
+   "tema": "presepio"
   },
   "r36": {
-   "t": "No Angelus deste domingo, o segundo do Advento, o Papa falou de João Batista e de preparar o caminho do Senhor. Ele lembrou que preparar o Natal é reconhecer que precisamos de Deus, e que, quando acolhemos Jesus, o mundo muda. O Papa também pediu orações pela paz, pela justiça e pelo amor entre os povos."
+   "t": "No Angelus deste domingo, o segundo do Advento, o Papa falou de João Batista e de preparar o caminho do Senhor. Ele lembrou que preparar o Natal é reconhecer que precisamos de Deus, e que, quando acolhemos Jesus, o mundo muda. O Papa também pediu orações pela paz, pela justiça e pelo amor entre os povos.",
+   "tema": "angelus"
   },
   "r10": {
    "t": "Na terça-feira, dia 8 de dezembro, a Igreja celebra a Solenidade da Imaculada Conceição. É a festa que lembra que Maria foi preservada do pecado desde o primeiro instante, para ser a Mãe de Jesus. Ela é para nós modelo de fé e de confiança em Deus. Procure a programação da sua paróquia e participe.",
-   "conv": 1
+   "conv": 1,
+   "tema": "imaculada"
   },
   "r30": {
    "t": "Também no dia 8 de dezembro, festa da Imaculada Conceição, o Papa Leão XIV faz em Roma a tradicional homenagem a Nossa Senhora. É um gesto que une a Igreja do mundo inteiro em oração a Maria.",
-   "conv": 1
+   "conv": 1,
+   "tema": "imaculada"
   },
   "r34": {
    "t": "O Papa recebeu, neste sábado, artistas e organizadores do Concerto com os Pobres, no Vaticano. Ele disse que o encontro com os mais necessitados é uma forma concreta de viver o Natal. E aqui na nossa Diocese não faltam campanhas de Natal nas paróquias, para quem quiser colocar isso em prática."
@@ -27176,7 +27180,8 @@
    "t": "O tema do próximo Dia Mundial das Comunicações Sociais já foi anunciado pelo Papa. Ele propõe \"prestar atenção\", num tempo em que tudo disputa o nosso clique. A mensagem completa ainda vai sair."
   },
   "p48": {
-   "t": "Também no Angelus deste domingo, o Papa fez um apelo pela paz. Ele disse que nenhuma razão justifica a violência contra civis na Ucrânia e pediu ajuda urgente para a população de Gaza. Vamos unir a nossa oração à do Papa por todos que sofrem com a guerra."
+   "t": "Também no Angelus deste domingo, o Papa fez um apelo pela paz. Ele disse que nenhuma razão justifica a violência contra civis na Ucrânia e pediu ajuda urgente para a população de Gaza. Vamos unir a nossa oração à do Papa por todos que sofrem com a guerra.",
+   "tema": "angelus"
   },
   "p47": {
    "t": "Em visita a uma paróquia de Roma, o Papa pediu que as comunidades caminhem juntas para fazer florescer os desertos da cidade, cuidando de quem mais precisa e está nas periferias."
@@ -27195,7 +27200,8 @@
      "q": "Padre JotaPê",
      "f": "(resposta livre)"
     }
-   ]
+   ],
+   "tema": "presepio"
   },
   "p39": {
    "t": "A Secretaria-Geral do Sínodo anunciou novas datas para a Assembleia Eclesial: ela vai acontecer de 24 de janeiro a 4 de fevereiro de 2029."
@@ -27214,19 +27220,27 @@
   },
   "r19": {
    "t": "Na Paróquia Santa Rosa de Lima, a Comunidade Imaculada Conceição, no bairro Pacaembu, faz o tríduo da padroeira até a terça-feira, dia 8, com missas às 19h, barraquinhas e bingo. O endereço é Rua Wilson Pantaleão de Oliveira, 38.",
-   "conv": 1
+   "conv": 1,
+   "tema": "imaculada",
+   "tc": "Na Paróquia Santa Rosa de Lima, a Comunidade Imaculada Conceição, no bairro Pacaembu, faz o tríduo até o dia 8, com missas às 19h, barraquinhas e bingo, na Rua Wilson Pantaleão de Oliveira, 38."
   },
   "DgkOcgbpXbo": {
    "t": "Na Paróquia Santa Rosa de Lima, a Comunidade Imaculada Conceição, no bairro Pacaembu, faz o tríduo da padroeira até a terça-feira, dia 8, com missas às 19h, barraquinhas e bingo. O endereço é Rua Wilson Pantaleão de Oliveira, 38.",
-   "conv": 1
+   "conv": 1,
+   "tema": "imaculada",
+   "tc": "Na Paróquia Santa Rosa de Lima, a Comunidade Imaculada Conceição, no bairro Pacaembu, faz o tríduo até o dia 8, com missas às 19h, barraquinhas e bingo, na Rua Wilson Pantaleão de Oliveira, 38."
   },
   "DgbOkzyB6kB": {
    "t": "Na Paróquia Santa Edwiges, no Luizote de Freitas, a festa da Imaculada Conceição é na terça-feira, dia 8, com procissão às 19h e missa às 19h30. E no domingo, dia 13, tem a galinhada da Imaculada, das 10h30 às 14h, no sistema drive-thru.",
-   "conv": 1
+   "conv": 1,
+   "tema": "imaculada",
+   "tc": "Na Paróquia Santa Edwiges, no Luizote de Freitas, no dia 8 tem procissão às 19h e missa às 19h30. E no domingo, dia 13, tem a galinhada da Imaculada, das 10h30 às 14h, no drive-thru."
   },
   "DgdY4iwn7t8": {
    "t": "A Paróquia Imaculada Conceição e São Gaspar Bertoni, no bairro Tocantins, está em novena da padroeira, com terço às 19h e missa às 19h30. A festa da Imaculada é na terça-feira, dia 8.",
-   "conv": 1
+   "conv": 1,
+   "tema": "imaculada",
+   "tc": "Na Paróquia Imaculada Conceição e São Gaspar Bertoni, no bairro Tocantins, a novena da padroeira tem terço às 19h e missa às 19h30, até a festa, no dia 8."
   },
   "DgZ6sqiyeoc": {
    "t": "Na Paróquia Nossa Senhora de Guadalupe, no bairro Laranjeiras, a novena segue até a sexta-feira, dia 11, com novena às 19h e missa às 19h30. A grande festa é no sábado, dia 12, com missas às 7h e às 19h30, na Matriz, na Avenida Iraque, 182. E tem venda de rosas na porta da igreja.",
@@ -27234,15 +27248,27 @@
   },
   "DgnxQPjxzVC": {
    "t": "No Santuário São Judas Tadeu, no bairro Roosevelt, a Solenidade de Nossa Senhora Desatadora dos Nós é nesta segunda-feira, dia 7, às 19h. O Santuário reza toda segunda-feira a missa e o momento devocional a Nossa Senhora Desatadora dos Nós.",
-   "conv": 1
+   "conv": 1,
+   "tema": "desatadora",
+   "tc": "No Santuário São Judas Tadeu, no bairro Roosevelt, a solenidade é na segunda-feira, dia 7, às 19h. E toda segunda-feira tem missa e momento devocional a Nossa Senhora Desatadora dos Nós."
+  },
+  "DgY33Y2BpX-": {
+   "t": "No Santuário São Judas Tadeu, no bairro Roosevelt, a Solenidade de Nossa Senhora Desatadora dos Nós é nesta segunda-feira, dia 7, às 19h. O Santuário reza toda segunda-feira a missa e o momento devocional a Nossa Senhora Desatadora dos Nós.",
+   "conv": 1,
+   "tema": "desatadora",
+   "tc": "No Santuário São Judas Tadeu, no bairro Roosevelt, a solenidade é na segunda-feira, dia 7, às 19h. E toda segunda-feira tem missa e momento devocional a Nossa Senhora Desatadora dos Nós."
   },
   "DgoL0THpYNY": {
    "t": "Na Paróquia São Cristóvão, no bairro Brasil, a novena festiva de Nossa Senhora Desatadora dos Nós segue até a quarta-feira, dia 9, sempre às 19h.",
-   "conv": 1
+   "conv": 1,
+   "tema": "desatadora",
+   "tc": "Na Paróquia São Cristóvão, no bairro Brasil, a novena festiva segue até a quarta-feira, dia 9, sempre às 19h."
   },
   "Dgh3zb4kc0L": {
    "t": "E na segunda-feira, dia 7, durante e depois da novena, o Clube das Mães da Paróquia São Cristóvão, no bairro Brasil, vende artesanato feito pelas próprias integrantes.",
-   "conv": 1
+   "conv": 1,
+   "tema": "desatadora",
+   "tc": "E ainda na Paróquia São Cristóvão, na segunda-feira, dia 7, o Clube das Mães vende artesanato durante e depois da novena."
   },
   "Dggt9o4SVOG": {
    "t": "A Paróquia São Geraldo Magela, no bairro Pampulha, está em novena de Santa Luzia, que vai até o domingo, dia 13, dia da festa. Tem quermesse de quinta-feira, dia 10, a domingo, dia 13. O convite é do pároco, Padre Ezimar.",
@@ -27250,7 +27276,9 @@
   },
   "DghnYitDA-Q": {
    "t": "Na Paróquia São Sebastião, no Tibery, nas missas do sábado, dia 12, e do domingo, dia 13, tem bênção das imagens do Menino Jesus. Leve a imagem do presépio da sua casa para ser abençoada.",
-   "conv": 1
+   "conv": 1,
+   "tema": "natalcomunidades",
+   "tc": "Na Paróquia São Sebastião, no Tibery, as missas do sábado, dia 12, e do domingo, dia 13, têm bênção das imagens do Menino Jesus. Leve a do presépio da sua casa."
   },
   "DgiQdaKhR8J": {
    "t": "E no domingo, dia 13, a Paróquia São Sebastião, no Tibery, faz a sua galinhada, das 11h às 13h30. Tem galinhada, tutu, macarronada e vinagrete, no marmitex ou para comer lá mesmo. O valor é de 20 reais, e criança a partir de 7 anos paga.",
@@ -27262,17 +27290,25 @@
   },
   "Dgh7EX6BdKx": {
    "t": "Na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz. A comunidade está convidada.",
-   "conv": 1
+   "conv": 1,
+   "tema": "jubileus",
+   "tc": "Na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz."
   },
   "r31": {
    "t": "Na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz. A comunidade está convidada.",
-   "conv": 1
+   "conv": 1,
+   "tema": "jubileus",
+   "tc": "Na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz."
   },
   "DgiTeNnhJ0P": {
-   "t": "O Padre Ernane, da Paróquia Nossa Senhora da Abadia, em Tupaciguara, publicou uma carta de agradecimento pelo jubileu de prata. Ele agradece à Diocese de Uberlândia e a Dom Paulo. Parabéns, Padre Ernane!"
+   "t": "O Padre Ernane, da Paróquia Nossa Senhora da Abadia, em Tupaciguara, publicou uma carta de agradecimento pelo jubileu de prata. Ele agradece à Diocese de Uberlândia e a Dom Paulo. Parabéns, Padre Ernane!",
+   "tema": "jubileus",
+   "tc": "Ainda na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane publicou uma carta agradecendo à Diocese e a Dom Paulo pelo jubileu."
   },
   "DgpTGZhycvH": {
-   "t": "A Paróquia São Mateus, no Jardim Finotti, celebrou uma missa em ação de graças pelos 25 anos de sacerdócio do Padre Flávio e pelos 33 anos de sacerdócio do Padre Gilberto. Parabéns aos dois padres!"
+   "t": "A Paróquia São Mateus, no Jardim Finotti, celebrou uma missa em ação de graças pelos 25 anos de sacerdócio do Padre Flávio e pelos 33 anos de sacerdócio do Padre Gilberto. Parabéns aos dois padres!",
+   "tema": "jubileus",
+   "tc": "Na Paróquia São Mateus, no Jardim Finotti, a comunidade celebrou missa em ação de graças pelos 25 anos de sacerdócio do Padre Flávio e pelos 33 anos do Padre Gilberto."
   },
   "Dgn88g7gBHd": {
    "t": "A praça do Santuário Diocesano Nossa Senhora Aparecida ganhou uma iluminação de Natal em forma do manto de Nossa Senhora. O Santuário convida todo mundo para ir lá ver de pertinho.",
@@ -27285,15 +27321,22 @@
      "q": "Padre JotaPê",
      "f": "(resposta livre)"
     }
-   ]
+   ],
+   "conv": 1,
+   "tema": "natalcomunidades",
+   "tc": "No Santuário Diocesano Nossa Senhora Aparecida, a praça ganhou uma iluminação de Natal em forma do manto de Nossa Senhora. Vale a visita."
   },
   "DgijTdbgjx8": {
    "t": "A Pastoral Social do Santuário Nossa Senhora Aparecida prepara um café da manhã de Natal para as famílias assistidas, no sábado, dia 19, às 8h. Quem quiser ajudar pode doar bolos, pães de queijo, sucos e quitandas, ou ajudar a organizar e servir.",
-   "conv": 1
+   "conv": 1,
+   "tema": "natalsolidario",
+   "tc": "No Santuário Diocesano Nossa Senhora Aparecida, a Pastoral Social prepara um café da manhã de Natal para as famílias assistidas, no sábado, dia 19, às 8h, e recebe doações de bolos, pães de queijo, sucos e quitandas."
   },
   "r32": {
    "t": "A Pastoral Social do Santuário Nossa Senhora Aparecida prepara um café da manhã de Natal para as famílias assistidas, no sábado, dia 19, às 8h. Quem quiser ajudar pode doar bolos, pães de queijo, sucos e quitandas, ou ajudar a organizar e servir.",
-   "conv": 1
+   "conv": 1,
+   "tema": "natalsolidario",
+   "tc": "No Santuário Diocesano Nossa Senhora Aparecida, a Pastoral Social prepara um café da manhã de Natal para as famílias assistidas, no sábado, dia 19, às 8h, e recebe doações de bolos, pães de queijo, sucos e quitandas."
   },
   "Dgn5NBKToOc": {
    "t": "Os catequistas da Paróquia Nossa Senhora de Fátima, no bairro Martins, estiveram na missa de lançamento das novas Diretrizes Diocesanas para a Catequese, no Santuário Diocesano Nossa Senhora Aparecida."
@@ -27312,16 +27355,26 @@
    ]
   },
   "r33": {
-   "t": "A Paróquia São Francisco de Assis, no bairro Tubalina, faz uma campanha de Natal para arrecadar alimentos não perecíveis e panetones para famílias em situação de vulnerabilidade. As doações podem ser levadas à paróquia."
+   "t": "A Paróquia São Francisco de Assis, no bairro Tubalina, faz uma campanha de Natal para arrecadar alimentos não perecíveis e panetones para famílias em situação de vulnerabilidade. As doações podem ser levadas à paróquia.",
+   "conv": 1,
+   "tema": "natalsolidario",
+   "tc": "Na Paróquia São Francisco de Assis, no bairro Tubalina, a campanha de Natal arrecada alimentos não perecíveis e panetones. As doações podem ser levadas à paróquia."
   },
   "DgiqL_hJwVx": {
-   "t": "A Paróquia São Francisco de Assis, no bairro Tubalina, faz uma campanha de Natal para arrecadar alimentos não perecíveis e panetones para famílias em situação de vulnerabilidade. As doações podem ser levadas à paróquia."
+   "t": "A Paróquia São Francisco de Assis, no bairro Tubalina, faz uma campanha de Natal para arrecadar alimentos não perecíveis e panetones para famílias em situação de vulnerabilidade. As doações podem ser levadas à paróquia.",
+   "conv": 1,
+   "tema": "natalsolidario",
+   "tc": "Na Paróquia São Francisco de Assis, no bairro Tubalina, a campanha de Natal arrecada alimentos não perecíveis e panetones. As doações podem ser levadas à paróquia."
   },
   "DgiCgnnkapr": {
-   "t": "A Paróquia São Francisco de Assis, no bairro Tubalina, realizou a sua 6ª Assembleia Pastoral Paroquial, um momento de escuta, partilha e discernimento da caminhada da comunidade."
+   "t": "A Paróquia São Francisco de Assis, no bairro Tubalina, realizou a sua 6ª Assembleia Pastoral Paroquial, um momento de escuta, partilha e discernimento da caminhada da comunidade.",
+   "tema": "assembleias",
+   "tc": "Na Paróquia São Francisco de Assis, no bairro Tubalina, foi a 6ª Assembleia Pastoral Paroquial."
   },
   "DgmzwwEEaMR": {
-   "t": "A Paróquia São João Batista, no Segismundo Pereira, também realizou a sua Assembleia Pastoral Paroquial, para escutar a comunidade e planejar a caminhada."
+   "t": "A Paróquia São João Batista, no Segismundo Pereira, também realizou a sua Assembleia Pastoral Paroquial, para escutar a comunidade e planejar a caminhada.",
+   "tema": "assembleias",
+   "tc": "Na Paróquia São João Batista, no Segismundo Pereira, também teve Assembleia Pastoral Paroquial."
   },
   "DgaKg_ohXRM": {
    "t": "O grupo de jovens da Paróquia São Francisco de Assis e Santa Clara, no Umuarama, realizou o seu 12º Encontro, com missa e um almoço de partilha."
@@ -27337,6 +27390,40 @@
   "Dgh2w3Nx_sX": {
    "t": "A Revista Relicário, do Museu de Arte Sacra, abriu chamada de artigos para um dossiê sobre diálogo inter-religioso. Pesquisadores podem enviar textos até 31 de janeiro de 2027.",
    "conv": 1
+  }
+ },
+ "temas": {
+  "imaculada": {
+   "nome": "Festa da Imaculada Conceição",
+   "abre": "Na terça-feira, dia 8, é a Solenidade da Imaculada Conceição, e várias comunidades da nossa Diocese preparam a festa. Anota aí:"
+  },
+  "desatadora": {
+   "nome": "Nossa Senhora Desatadora dos Nós",
+   "abre": "A devoção a Nossa Senhora Desatadora dos Nós também está movimentando as nossas paróquias:"
+  },
+  "jubileus": {
+   "nome": "Jubileus de sacerdócio",
+   "abre": "E tem padre da nossa Diocese celebrando jubileu de sacerdócio:"
+  },
+  "natalsolidario": {
+   "nome": "Natal solidário",
+   "abre": "Neste Natal, as paróquias estão mobilizadas para ajudar quem mais precisa:"
+  },
+  "natalcomunidades": {
+   "nome": "Clima de Natal nas comunidades",
+   "abre": "E o clima de Natal já chegou às nossas comunidades:"
+  },
+  "assembleias": {
+   "nome": "Assembleias pastorais",
+   "abre": "Algumas paróquias fizeram a sua assembleia pastoral, para escutar a comunidade e planejar a caminhada:"
+  },
+  "angelus": {
+   "nome": "Angelus do domingo",
+   "abre": ""
+  },
+  "presepio": {
+   "nome": "Presépio",
+   "abre": ""
   }
  }
 }
