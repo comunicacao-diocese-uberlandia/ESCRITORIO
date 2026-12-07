@@ -1,9 +1,13 @@
-# Botão "Atualizar" da página: coleta manchetes e posts do Instagram e grava em coleta/ultima.json no ramo dados.
-# Não classifica nem escreve pautas: isso é feito pelo Claude ao montar a próxima versão.
+# Coleta diária do escritório (pedido do Padre JP em 06/12/2026: atualizar sozinho todo dia antes das 10h).
+# Todo dia às 8h41 de Brasília (11h41 UTC) coleta manchetes e posts do Instagram e grava coleta/ultima.json no ramo dados.
+# Às 9h47 a tarefa agendada do Claude lê essa coleta, monta a versão nova e publica (ferramentas/prompt-atualizar.md).
+# O GitHub pode atrasar execuções agendadas em alguns minutos.
 name: Atualizar coleta
-run-name: Coleta pedida por ${{ inputs.quem || 'alguém' }}
+run-name: Coleta ${{ github.event_name == 'schedule' && 'automática' || format('pedida por {0}', inputs.quem) }}
 
 on:
+  schedule:
+    - cron: '41 11 * * *'
   workflow_dispatch:
     inputs:
       quem:
@@ -23,11 +27,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  coletar:
+  atualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -35,28 +41,34 @@ jobs:
       - name: Notícias
         run: node ferramentas/coletar.cjs noticias /tmp/ultima.json
 
-      - name: Preparar o leitor do Instagram
-        if: ${{ inputs.instagram != 'nao' }}
+      - name: Preparar o navegador (Instagram e testes da página)
         continue-on-error: true
         run: |
           npm install --no-save playwright@1.49.1
           npx playwright install --with-deps chromium
 
       - name: Instagram (37 perfis, 2 leitores, até 15 minutos)
-        if: ${{ inputs.instagram != 'nao' }}
+        if: ${{ github.event_name == 'schedule' || inputs.instagram != 'nao' }}
         continue-on-error: true
         timeout-minutes: 17
         run: node ferramentas/varredura-instagram.cjs ferramentas/perfis.json /tmp/parcial.json 12 2 900
 
       - name: Juntar o Instagram à coleta
-        if: ${{ inputs.instagram != 'nao' }}
+        if: ${{ github.event_name == 'schedule' || inputs.instagram != 'nao' }}
         run: node ferramentas/coletar.cjs instagram /tmp/parcial.json /tmp/ultima.json
 
-      - name: Gravar no ramo dados
+      - name: Gravar o resultado no ramo dados
+        if: ${{ always() }}
         env:
           QUEM: ${{ inputs.quem }}
         run: |
-          node -e "const f='/tmp/ultima.json',d=JSON.parse(require('fs').readFileSync(f));d.pedidoPor=process.env.QUEM||'';d.execucao=process.env.GITHUB_RUN_ID;require('fs').writeFileSync(f,JSON.stringify(d,null,1))"
+          git fetch -q origin main
+          node -e "
+            const fs=require('fs'),f='/tmp/ultima.json';
+            let d={}; try{d=JSON.parse(fs.readFileSync(f))}catch(e){d={gerado:new Date().toISOString(),fontes:[],noticias:[],instagram:{estado:'nao_rodou'}}}
+            d.pedidoPor=process.env.QUEM||''; d.execucao=process.env.GITHUB_RUN_ID;
+            try{const v=JSON.parse(require('child_process').execSync('git show origin/main:dados/versao.json'));d.versaoNoAr=v.versao}catch(e){}
+            fs.writeFileSync(f,JSON.stringify(d,null,1))"
           git config user.name "Coleta do escritório"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin dados

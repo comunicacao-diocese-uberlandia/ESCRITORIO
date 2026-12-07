@@ -2623,7 +2623,7 @@ window.iniciarApp = function () {
     const g = MENU.find(m => m[3].some(t => t[0] === S.aba)) || MENU[0];
     const grupos = MENU.map(m => `<button type="button" role="tab" data-aba="${m[3][0][0]}" aria-selected="${m[0] === g[0]}">${ic(m[2])}${m[1]}</button>`).join('');
     const sub = g[3].map(t => `<button type="button" role="tab" data-aba="${t[0]}" aria-selected="${t[0] === S.aba}">${t[1]}${t[0] === 'aprov' ? ' <small id="n-aprov">0</small>' : t[0] === 'insta' ? ' <small id="n-insta">0</small>' : t[0] === 'csd' ? ' <small id="n-csd">0</small>' : ''}</button>`).join('');
-    const quem = `<p class="esc-quem">${ic('user')}<span>Acessando como <b>${esc(S.quem)}</b></span><button type="button" class="vi-btn vi-btn--fantasma vi-btn--sm" data-acao="trocar-quem">Trocar</button><button type="button" class="esc-sync esc-sync--${!ghRepo() || !GH.cfg.token ? 'off' : GH.st}" id="sync-ind" data-aba="conexao">${esc(ghTexto())}</button><button type="button" class="vi-btn vi-btn--sec vi-btn--sm" data-acao="col-ir">${ic('arrow-counter-clockwise')}Atualizar</button></p>`;
+    const quem = `<p class="esc-quem">${ic('user')}<span>Acessando como <b>${esc(S.quem)}</b></span><button type="button" class="vi-btn vi-btn--fantasma vi-btn--sm" data-acao="trocar-quem">Trocar</button><button type="button" class="esc-sync esc-sync--${!ghRepo() || !GH.cfg.token ? 'off' : GH.st}" id="sync-ind" data-aba="conexao">${esc(ghTexto())}</button></p>`;
     return `${quem}<div class="esc-menu"><div class="vi-abas" role="tablist" aria-label="Áreas do escritório">${grupos}</div><div class="esc-sub" role="tablist" aria-label="${esc(g[1])}">${sub}</div></div>`;
   }
   function datasProx(limite) {
@@ -2958,7 +2958,7 @@ window.iniciarApp = function () {
     if (COL.st === 'pedindo') return 'Pedindo a coleta ao GitHub…';
     if (COL.st === 'rodando') return COL.msg || 'Coleta em andamento no GitHub. Pode levar até 15 minutos com o Instagram.';
     if (COL.st === 'erro') return COL.msg;
-    if (COL.dado) return 'Última coleta: ' + new Date(COL.dado.gerado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) + (COL.dado.pedidoPor ? ', pedida por ' + COL.dado.pedidoPor : '') + '.';
+    if (COL.dado) return 'Última coleta: ' + new Date(COL.dado.gerado).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) + (COL.dado.pedidoPor ? ', pedida por ' + COL.dado.pedidoPor : ', automática') + '.';
     return 'Nenhuma coleta lida ainda.';
   }
   async function colLer() {
@@ -3024,12 +3024,10 @@ window.iniciarApp = function () {
     const aviso = COL.st === 'erro' ? `<div class="vi-aviso" role="alert">${ic('warning')}<div><p>${esc(COL.msg)}</p></div></div>` : '';
     const linkRun = COL.run ? `<p class="vi-meta"><a class="vi-link" href="${esc(COL.run.html_url)}" target="_blank" rel="noopener">Ver o registro da coleta no GitHub ${ic('arrow-up-right')}</a></p>` : '';
     const topo = `<h2 class="vi-h2">Novidades</h2>
-      <p class="vi-lede">O botão Atualizar pede ao GitHub uma coleta nova: manchetes das fontes e posts do Instagram das paróquias dos últimos 7 dias. A coleta só reúne. A classificação, as pautas e os rascunhos saem quando o agente monta a próxima versão.</p>
-      <section class="vi-ficha"><h3>Atualizar</h3>${aviso}
+      <p class="vi-lede">A atualização roda sozinha todo dia. De manhã cedo o GitHub coleta as manchetes das fontes e os posts do Instagram das paróquias dos últimos 7 dias. Antes das 10h o agente lê a coleta, classifica, escreve pautas e rascunhos e publica a versão nova desta página. Aqui fica o que a última coleta trouxe.</p>
+      <section class="vi-ficha"><h3>Última coleta</h3>${aviso}
         <p class="esc-live" id="col-status" role="status">${esc(colTexto())}</p>
-        <label class="esc-check"><input type="checkbox" data-acao="col-insta" ${COL.insta ? 'checked' : ''} ${ocupado ? 'disabled' : ''}> Incluir o Instagram das paróquias (leva de 10 a 15 minutos)</label>
-        <div class="esc-acoes esc-acoes--linha"><button type="button" class="vi-btn" data-acao="col-atualizar" ${ocupado || semToken ? 'disabled' : ''}>${ic('arrow-counter-clockwise')}${ocupado ? 'Coletando…' : 'Atualizar agora'}</button><button type="button" class="vi-btn vi-btn--sec" data-acao="col-ler">Ler a última coleta</button></div>
-        ${semToken ? '<p class="vi-meta">Para usar o botão, cole o seu token na aba Conexão. Sem token, esta aba só mostra a última coleta.</p>' : ''}${linkRun}</section>`;
+        <div class="esc-acoes esc-acoes--linha"><button type="button" class="vi-btn vi-btn--sec" data-acao="col-ler">${ic('arrow-counter-clockwise')}Ler de novo</button></div></section>`;
     if (!d) return `<div class="esc-coleta">${topo}<p class="vi-meta">Ainda não há coleta gravada no repositório.</p></div>`;
     const fontes = (d.fontes || []).map(f => `<li><b>${esc(f.nome)}</b> ${f.estado === 'ok' ? `<span class="vi-selo">${f.n} na janela</span>` : `<span class="vi-selo vi-selo--vermelho">falhou</span> <span class="vi-meta">${esc(f.erro || '')}</span>`}</li>`).join('');
     const novas = (d.noticias || []).filter(n => !conh.has(n.url)), vistas = (d.noticias || []).length - novas.length;
@@ -3084,10 +3082,7 @@ window.iniciarApp = function () {
     if (aba) { S.aba = aba.dataset.aba; if (S.aba !== 'aprov') S.leitor = null; history.replaceState(null, '', '#' + S.aba); render(); return; }
     const el = ev.target.closest('[data-acao]'); if (!el) return;
     const a = el.dataset.acao, id = el.dataset.id;
-    if (a === 'col-ir') { S.aba = 'coleta'; S.leitor = null; history.replaceState(null, '', '#coleta'); render(); colAtualizar(); return; }
-    if (a === 'col-atualizar') { colAtualizar(); return; }
     if (a === 'col-ler') { colLer(); return; }
-    if (a === 'col-insta') { COL.insta = el.checked; store.set('esc-col-insta-v1', COL.insta); return; }
     if (a === 'quem') { S.quem = el.dataset.v; store.set('esc-quem-v1', S.quem); reg('', 'Entrou no escritório'); save(); render(); ghInicia(); return; }
     if (a === 'trocar-quem') { S.quem = ''; store.set('esc-quem-v1', ''); render(); return; }
     if (a === 'gh-salvar') {

@@ -4,7 +4,7 @@
 // Uso:
 //   node ferramentas/testar.cjs abas  [index.html] [AAAA-MM-DD]  -> João e Gaby, todas as abas, sem erros
 //   node ferramentas/testar.cjs sync  [index.html]               -> duas sessões contra um GitHub SIMULADO
-//   node ferramentas/testar.cjs coleta [index.html]              -> botão Atualizar e aba Novidades contra o GitHub SIMULADO
+//   node ferramentas/testar.cjs coleta [index.html]              -> aba Novidades (última coleta) contra o GitHub SIMULADO
 //
 // O teste "sync" não fala com o GitHub de verdade. Ele intercepta api.github.com e responde de memória,
 // imitando o comportamento da API de conteúdos (sha, 409/422, ramo inexistente, ETag/304).
@@ -204,30 +204,26 @@ async function testeSync() {
 
 async function testeColeta() {
   const gh = githubSimulado();
+  gh.ramos.dados = { 'coleta/ultima.json': JSON.stringify(COLETA_TESTE({ quem: '', instagram: 'sim' })) };
   const browser = await chromium.launch();
   const ctx = await browser.newContext();
   await ctx.route('https://api.github.com/**', gh.rota);
   await ctx.addInitScript(() => { if (!localStorage.getItem('esc-sync-v1')) localStorage.setItem('esc-sync-v1', JSON.stringify({ repo: 'teste/escritorio', token: 'tok_joao_abcdefghijklmnopqrstu', ramo: 'dados' })); });
-  const { pg, erros } = await abrir(ctx, 'João', 'sincseg=2&colseg=1');
+  const { pg, erros } = await abrir(ctx, 'João', 'sincseg=2');
   await pg.waitForTimeout(1500);
-  await pg.click('[data-acao="col-ir"]');
+  await pg.click('#menu [data-aba="coleta"]');
   await pg.waitForFunction(() => document.body.innerText.includes('Notícia nova de teste'), null, { timeout: 15000 }).catch(() => {});
   if (process.env.FOTO) await pg.screenshot({ path: process.env.FOTO, fullPage: true });
   const txt = await pg.evaluate(() => document.body.innerText);
-  ok(gh.runs.length === 1 && gh.runs[0].inputs.quem === 'João', 'O botão Atualizar acionou o robô uma vez, com o nome de quem pediu');
+  ok(!(await pg.$('[data-acao="col-atualizar"], [data-acao="col-ir"]')), 'Não há mais botão Atualizar: a atualização é diária e automática');
+  ok(txt.includes('roda sozinha todo dia'), 'A aba Novidades explica a atualização diária');
   ok(txt.includes('Notícia nova de teste'), 'A notícia nova da coleta aparece na aba Novidades');
   ok(!txt.includes('Já conhecida'), 'A notícia que já está no escritório não aparece de novo');
   ok(/CNBB Regional Leste 2[\s\S]{0,40}falhou/.test(txt), 'A fonte que falhou aparece como falha');
   ok(txt.includes('@paroquiateste') && txt.includes('[telefone omitido]') && !txt.includes('99999-1234'), 'O post do Instagram aparece, sem o telefone da legenda');
-  ok(/Última coleta: .*pedida por João/.test(txt), 'A situação mostra a data da coleta e quem pediu');
+  ok(/Última coleta: .*automática/.test(txt), 'A situação mostra a data da coleta automática');
   const errs = erros.filter(e => !/status of 404/.test(e));
   ok(!errs.length, 'Zero erro de script' + (errs.length ? ' -> ' + errs.slice(0, 3).join(' | ') : ''));
-  // sem token: botão desabilitado
-  const ctx2 = await browser.newContext();
-  const s2 = await abrir(ctx2, 'Gaby');
-  await s2.pg.click('[data-acao="col-ir"]');
-  const des = await s2.pg.$eval('.esc-coleta [data-acao="col-atualizar"]', b => b.disabled).catch(() => null);
-  ok(des === true, 'Sem token, o botão Atualizar fica desabilitado e a página explica por quê');
   await browser.close();
 }
 

@@ -6,10 +6,7 @@ A página grava as marcações de cada pessoa no ramo `dados` deste repositório
 1. No GitHub: foto do perfil > Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token.
 2. Resource owner: a organização `comunicacao-diocese-uberlandia`.
 3. Repository access: Only select repositories > `ESCRITORIO`.
-4. Permissions > Repository permissions:
-   - Contents: **Read and write** (sincronia das decisões).
-   - Actions: **Read and write** (botão Atualizar, que pede a coleta ao GitHub).
-   Nada mais.
+4. Permissions > Repository permissions > Contents: **Read and write**. Nada mais.
 5. Validade: o prazo que preferirem (90 dias é um bom meio-termo).
 6. Se a organização exigir aprovação de tokens, o dono da organização aprova o pedido em Settings da organização > Personal access tokens.
 
@@ -31,8 +28,5 @@ Se o token fine-grained não gravar (erro 403 ou 404 na aba Conexão), o plano B
 - A frase do indicador (por exemplo "Token inválido ou vencido", "Sem permissão ou limite do GitHub atingido", "Repositório não encontrado ou token sem acesso").
 - Qual pessoa, qual navegador e se era celular ou computador.
 
-## 4. Botão Atualizar (aba Hoje > Novidades)
-- Pede ao GitHub uma coleta nova: manchetes das fontes (Vatican News, CNBB, Leste 2, site da Diocese, ACI Digital, Canção Nova, Aleteia, Agência Ecclesia) e, se marcado, os posts do Instagram das paróquias dos últimos 7 dias.
-- Só notícias: cerca de 1 minuto. Com Instagram: de 10 a 15 minutos. A página acompanha sozinha e mostra o resultado.
-- A coleta só reúne. Classificação, pautas e rascunhos saem quando o Claude monta a próxima versão.
-- Se o token não tiver a permissão Actions, o botão avisa. Crie o token de novo com as duas permissões.
+## 4. Atualização diária
+A página se atualiza sozinha todo dia, antes das 10h. Não precisa fazer nada. A aba Hoje > Novidades mostra o que a coleta da manhã trouxe.
