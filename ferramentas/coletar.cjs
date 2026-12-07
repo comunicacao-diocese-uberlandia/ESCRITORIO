@@ -78,6 +78,7 @@ function instagram(parcialArq, saida) {
   const limite = new Date(Date.now() - 3 * 3600e3 - DIAS * 864e5).toISOString().slice(0, 10);
   let parcial = {};
   try { parcial = JSON.parse(fs.readFileSync(parcialArq, 'utf8')); } catch (e) {}
+  if (parcial && parcial.perfis) parcial = parcial.perfis; // formato de coleta/instagram.json (leitura pelo navegador)
   const perfis = Object.values(parcial);
   const posts = [];
   perfis.forEach(p => (p.posts || []).forEach(x => {

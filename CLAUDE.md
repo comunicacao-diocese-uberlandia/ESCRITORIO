@@ -196,3 +196,11 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - Instagram pelo GitHub: **bloqueado** (0 de 37 perfis). A versão mantém a data antiga do Instagram. Caminhos: rodar no computador do Padre JP, ou a API oficial (abaixo).
 - Instagram oficial (indicado ao Padre JP em 06/12, nada construído): a API do Instagram com login do Facebook tem a Business Discovery, que lê legenda, tipo, link da mídia, data e curtidas de outras contas profissionais (empresa ou criador). Exige a conta profissional da Diocese ligada a uma Página do Facebook e um app da Meta. Contas pessoais de paróquias ficam de fora.
 - Não testado: a primeira execução agendada (do GitHub e do Claude). Conferir em 07/12.
+
+## 19. Instagram pela conta logada no Mac (07/12/2026)
+- O Instagram bloqueia servidores (GitHub e nuvem), mas abre no navegador do app do Claude no Mac do Padre JP. Ele entrou com a conta **@opadrejoao** (dele, pouco usada, liberada para o projeto e para testes). A senha fica só com ele; o login fica salvo no navegador do app.
+- Pedido dele: seguir **3 paróquias novas por dia** para não ter problema com o Instagram. Nunca curtir, comentar, mandar mensagem ou deixar de seguir. Em 07/12 seguiu: paroquiansragracasipanema, abadiadopatrimonio, padroeiradeuberlandia.
+- `ferramentas/ler-instagram-navegador.js`: roteiro para o browser_repl do navegador do app. Lê os 37 perfis (12 posts por perfil, abre só os da janela de 7 dias), segue até 3 e grava `coleta/instagram.json` no ramo `dados` chamando `window.escGravarColetaIG` na própria página do escritório (usa o token colado na aba Conexão **desse** navegador). Os dados não passam pela conversa.
+- Primeira leitura (07/12, ~9h): 37 perfis, 443 posts vistos, 153 na janela, 145 com legenda, 0 erros. Levou uns 10 minutos.
+- Tarefa agendada "Escritório: leitura do Instagram", todo dia às 9h15, no Mac (precisa do Mac ligado e do app aberto). Se não rodar, a versão das 9h47 sai sem Instagram novo e diz isso.
+- A pasta `Documentos/Escritorio` foi criada no Mac em 07/12 a pedido do Padre JP, mas a máquina de comandos do app não tem internet; a leitura é feita pelo navegador do app.

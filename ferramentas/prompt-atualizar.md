@@ -5,6 +5,7 @@ Você é o agente do Escritório de Comunicação da Diocese de Uberlândia. O P
 ## Preparar
 - Repositório: `comunicacao-diocese-uberlandia/ESCRITORIO` (ramo `main`). Clone, ou use o clone que já existir.
 - A coleta das 8h41 está no ramo `dados`: `git fetch origin dados` e `git show FETCH_HEAD:coleta/ultima.json > /tmp/ultima.json`.
+- Instagram: às 9h15 a tarefa "Escritório: leitura do Instagram" lê os perfis pelo navegador do app no Mac do Padre JP (conta @opadrejoao) e grava `coleta/instagram.json` no mesmo ramo. Se esse arquivo for de hoje (campo `dia`), use-o: `git show FETCH_HEAD:coleta/instagram.json > /tmp/instagram.json` e `node ferramentas/coletar.cjs instagram /tmp/instagram.json /tmp/ultima.json`. Se não for de hoje, mantenha o Instagram como está e diga no resumo.
 - Se a coleta não for de hoje (campo `gerado`), ou não existir, faça a busca de notícias você mesmo com WebFetch nas fontes do item 3 do CLAUDE.md e diga isso no resumo final.
 - Se hoje a página já tiver versão com notícias de hoje (`dados/versao.json`), não gere outra: responda só que já estava atualizada.
 

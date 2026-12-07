@@ -2793,6 +2793,18 @@ window.iniciarApp = function () {
   }
   const ghB64 = txt => { const by = new TextEncoder().encode(txt); let bin = ''; for (let i = 0; i < by.length; i += 8192) bin += String.fromCharCode.apply(null, by.subarray(i, i + 8192)); return btoa(bin); };
   const ghDeB64 = b => new TextDecoder().decode(Uint8Array.from(atob(String(b).replace(/\s/g, '')), c => c.charCodeAt(0)));
+  // Leitura do Instagram feita pelo agente no navegador do app (conta logada no Mac do Padre JP).
+  // O agente chama esta função nesta página; ela grava coleta/instagram.json no ramo dados com o token já colado na aba Conexão.
+  window.escGravarColetaIG = async function (dado) {
+    if (!GH.cfg.token || !ghRepo()) return { ok: false, erro: 'Sem token nesta página (aba Conexão).' };
+    if (!dado || typeof dado !== 'object' || !dado.perfis) return { ok: false, erro: 'Dado inválido.' };
+    const nome = 'coleta/instagram.json';
+    const l = await ghReq('GET', '/contents/' + nome + '?ref=' + encodeURIComponent(ghRamo()));
+    const corpo = { message: 'Leitura do Instagram de ' + (dado.dia || ''), content: ghB64(JSON.stringify(dado)), branch: ghRamo() };
+    if (l.s === 200 && l.j && l.j.sha) corpo.sha = l.j.sha;
+    const r = await ghReq('PUT', '/contents/' + nome, corpo);
+    return { ok: r.s === 200 || r.s === 201, status: r.s };
+  };
   async function ghLe(nome, forca) {
     const extra = {}; if (!forca && GH.et[nome]) extra['If-None-Match'] = GH.et[nome];
     const r = await ghReq('GET', '/contents/' + nome + '?ref=' + encodeURIComponent(ghRamo()), null, extra);
@@ -2971,6 +2983,18 @@ window.iniciarApp = function () {
         const r = await fetch('https://raw.githubusercontent.com/' + ghRepo() + '/' + ghRamo() + '/coleta/ultima.json?t=' + Date.now(), { cache: 'no-store' });
         d = r.ok ? await r.json() : null;
       }
+      let ig = null;
+      try {
+        if (GH.cfg.token && ghRepo()) { const r2 = await ghReq('GET', '/contents/coleta/instagram.json?ref=' + encodeURIComponent(ghRamo())); if (r2.s === 200 && r2.j) ig = JSON.parse(ghDeB64(r2.j.content)); }
+        else if (ghRepo()) { const r2 = await fetch('https://raw.githubusercontent.com/' + ghRepo() + '/' + ghRamo() + '/coleta/instagram.json?t=' + Date.now(), { cache: 'no-store' }); ig = r2.ok ? await r2.json() : null; }
+      } catch (e) { ig = null; }
+      if (ig && ig.perfis && d && (!d.instagram || d.instagram.estado !== 'ok' || String(ig.dia) >= String(d.gerado).slice(0, 10))) {
+        const lim = new Date(Date.now() - 3 * 3600e3 - 7 * 864e5).toISOString().slice(0, 10), posts = [];
+        const perf = Object.values(ig.perfis);
+        perf.forEach(p => (p.posts || []).forEach(x => { if (x.criado >= lim) posts.push({ perfil: p.handle, tipo: x.tipo, criado: x.criado, url: 'https://www.instagram.com/' + (x.tipo === 'Reel' ? 'reel' : 'p') + '/' + x.sc + '/', curtidas: x.curtidas || '', legenda: x.legenda || '' }); }));
+        posts.sort((a, b) => b.criado.localeCompare(a.criado));
+        d.instagram = { estado: 'ok', perfisLidos: perf.filter(p => (p.posts || []).length).length, perfisTentados: perf.length, posts, viaNavegador: ig.dia };
+      }
       COL.dado = d; COL.lido = Date.now();
       if (COL.st === 'erro') COL.st = 'parado';
     } catch (e) { COL.st = 'erro'; COL.msg = 'Não consegui ler a coleta: ' + (e.msg || 'sem conexão com o GitHub') + '.'; }
@@ -3039,7 +3063,7 @@ window.iniciarApp = function () {
     else if (ig.estado !== 'ok') igHtml = `<div class="vi-aviso" role="status">${ic('warning')}<div><p>${esc(ig.erro || 'A leitura do Instagram falhou.')} A data da última varredura completa continua a do cabeçalho.</p></div></div>`;
     else {
       const posts = (ig.posts || []).filter(p => !conh.has(p.url));
-      igHtml = `<p class="vi-meta">${ig.perfisLidos} de ${ig.perfisTentados} perfis responderam. ${posts.length} ${posts.length === 1 ? 'post novo' : 'posts novos'} na janela.</p><ul class="esc-lista">${posts.map(p => `<li><a class="vi-link" href="${esc(p.url)}" target="_blank" rel="noopener">@${esc(p.perfil)}</a> <span class="vi-meta">${esc(p.tipo)} · ${dataBr(p.criado)}${p.curtidas ? ' · ' + esc(p.curtidas) + ' curtidas' : ''}</span><br>${p.legenda ? esc(colSemFone(p.legenda).slice(0, 160)) + (p.legenda.length > 160 ? '…' : '') : '<span class="vi-meta">Sem legenda lida</span>'}</li>`).join('')}</ul>`;
+      igHtml = `<p class="vi-meta">${ig.viaNavegador ? 'Lido em ' + ig.viaNavegador.slice(8, 10) + '/' + ig.viaNavegador.slice(5, 7) + ' pela conta do escritório. ' : ''}${ig.perfisLidos} de ${ig.perfisTentados} perfis responderam. ${posts.length} ${posts.length === 1 ? 'post novo' : 'posts novos'} na janela.</p><ul class="esc-lista">${posts.map(p => `<li><a class="vi-link" href="${esc(p.url)}" target="_blank" rel="noopener">@${esc(p.perfil)}</a> <span class="vi-meta">${esc(p.tipo)} · ${dataBr(p.criado)}${p.curtidas ? ' · ' + esc(p.curtidas) + ' curtidas' : ''}</span><br>${p.legenda ? esc(colSemFone(p.legenda).slice(0, 160)) + (p.legenda.length > 160 ? '…' : '') : '<span class="vi-meta">Sem legenda lida</span>'}</li>`).join('')}</ul>`;
     }
     return `<div class="esc-coleta">${topo}
       <section class="vi-ficha"><h3>Fontes desta coleta</h3><ul class="esc-lista">${fontes}</ul></section>

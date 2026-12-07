@@ -222,6 +222,14 @@ async function testeColeta() {
   ok(/CNBB Regional Leste 2[\s\S]{0,40}falhou/.test(txt), 'A fonte que falhou aparece como falha');
   ok(txt.includes('@paroquiateste') && txt.includes('[telefone omitido]') && !txt.includes('99999-1234'), 'O post do Instagram aparece, sem o telefone da legenda');
   ok(/Última coleta: .*automática/.test(txt), 'A situação mostra a data da coleta automática');
+  // leitura do Instagram feita no navegador do app e gravada pela própria página
+  const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+  const res = await pg.evaluate(d => window.escGravarColetaIG(d), { dia: hoje, perfis: { paroquiax: { slug: 'x', handle: 'paroquiax', seg: '1', posts: [{ sc: 'DgpVBO3yTMm', tipo: 'Post', criado: hoje, legenda: 'Teste via navegador' }] } } });
+  ok(res && res.ok && gh.ramos.dados['coleta/instagram.json'] && !gh.ramos.dados['coleta/instagram.json'].includes('tok_'), 'A página grava coleta/instagram.json no ramo dados, sem o token');
+  await pg.click('[data-acao="col-ler"]');
+  await pg.waitForFunction(() => document.body.innerText.includes('Teste via navegador'), null, { timeout: 8000 }).catch(() => {});
+  const txt2 = await pg.evaluate(() => document.body.innerText);
+  ok(txt2.includes('Teste via navegador') && txt2.includes('pela conta do escritório'), 'A aba Novidades mostra a leitura do Instagram feita pelo navegador');
   const errs = erros.filter(e => !/status of 404/.test(e));
   ok(!errs.length, 'Zero erro de script' + (errs.length ? ' -> ' + errs.slice(0, 3).join(' | ') : ''));
   await browser.close();
