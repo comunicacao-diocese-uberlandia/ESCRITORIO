@@ -1579,6 +1579,20 @@ button.esc-foto:hover { border-color: rgba(var(--vi-primaria-700-rgb), .28); box
 .esc-ag-b ul{margin:0;padding-left:16px}
 .esc-ag-vazio,.esc-ag-mais{opacity:.6}
 .esc-destinos{margin-top:12px}
+.esc-destinos .vi-chips>button[aria-expanded="true"]:not([aria-pressed="true"]){box-shadow:inset 0 0 0 2px var(--vi-titulo)}
+.esc-igsub,.esc-motivo{position:relative;margin-top:12px;padding:14px;border-radius:14px;background:var(--vi-fundo-controle,rgba(0,0,0,.04));display:grid;gap:10px}
+.esc-igsub-t{font-size:var(--vi-tam-xs,.8rem);font-weight:700;color:var(--vi-titulo)}
+.esc-igsub-op{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.esc-igop{display:grid;justify-items:start;gap:2px;padding:12px 14px;min-height:72px;border:2px solid transparent;border-radius:12px;background:var(--vi-fundo,#fff);color:inherit;font:inherit;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.esc-igop svg{width:22px;height:22px;margin-bottom:4px;color:var(--vi-titulo)}
+.esc-igop small{font-size:var(--vi-tam-xs,.8rem);opacity:.75}
+.esc-igop:hover{border-color:var(--vi-fundo-controle-hover,rgba(0,0,0,.12))}
+.esc-igop[aria-pressed="true"]{border-color:var(--vi-titulo);background:var(--vi-fundo,#fff)}
+.esc-igop[aria-pressed="true"] b::after{content:" ✓";color:var(--vi-titulo)}
+.esc-igop:focus-visible{outline:3px solid var(--vi-titulo);outline-offset:2px}
+.esc-motivo input{font-size:16px;min-height:42px}
+.esc-motivo .vi-chips>button:not([aria-pressed="true"]){background:var(--vi-fundo,#fff)}
+.esc-igop{min-height:64px}
 .esc-radio{margin-top:10px;padding:12px;border-radius:12px;background:var(--vi-fundo-controle,rgba(0,0,0,.04));display:grid;gap:8px}
 .esc-radio .vi-rotulo{display:flex;align-items:center;gap:6px}
 .esc-radio-datas{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
@@ -1735,6 +1749,11 @@ window.iniciarApp = function () {
   }
   function notaAjuste(id) {
     const d = S.dec[id];
+    if (d && d.s === 'descartado') {
+      const r = S.rel[id] || {}, b = (v, i, t) => `<button type="button" data-acao="motivo" data-id="${id}" data-v="${v}" aria-pressed="${r.s === v}">${ic(i)}${t}</button>`;
+      return `<div class="esc-motivo"><span class="esc-igsub-t">Por que não?</span><div class="vi-chips vi-chips--sm" role="group" aria-label="Motivo">${b('loc', 'house', 'Só local')}${b('no', 'x-circle', 'Não vale')}</div>
+        <input type="text" class="esc-in" data-relnota="${id}" value="${esc(r.n || '')}" placeholder="Ou escreva o motivo" aria-label="Motivo"></div>`;
+    }
     if (!d || d.s !== 'ajuste') return '';
     return `<label class="esc-nota"><span class="vi-rotulo">O que precisa mudar</span><input type="text" data-nota="${id}" value="${esc(d.n || '')}" placeholder="Ex.: tirar o intertítulo final e encurtar a legenda"></label>`;
   }
@@ -3130,7 +3149,7 @@ window.iniciarApp = function () {
 
   /* ===== Início: agenda dos próximos dias e lista única por importância ===== */
   const VALID_REC = 7, VALID_OUT = 4;
-  const FORMATOS = [['site', 'Site', 'newspaper'], ['igpost', 'Instagram: post', 'instagram-logo'], ['igvideo', 'Instagram: vídeo', 'camera'], ['radio', 'Rádio', 'megaphone']];
+  const FORMATOS = [['site', 'Site', 'newspaper'], ['igpost', 'Instagram: post', 'image'], ['igvideo', 'Instagram: vídeo', 'camera'], ['radio', 'Rádio', 'megaphone']];
   const FM_ANT = { ig: 'Instagram', fb: 'Facebook', car: 'Carrossel', guardar: 'Só guardar' };
   const nomesFm = fm => fm.map(x => (FORMATOS.find(f => f[0] === x) || [0, FM_ANT[x] || x])[1]).join(', ');
   /* Avisos na rádio: frequência e período de cada aviso */
@@ -3170,7 +3189,7 @@ window.iniciarApp = function () {
   const TIT = id => (R[id] && R[id].titulo) || (P[id] && P[id].titulo) || (IGA[id] && IGA[id].titulo) || id;
   const aberto = id => { const d = S.dec[id]; return !d || !d.s || d.s === 'ajuste'; };
   const isoDM = t => { const m = String(t || '').match(/(\d{1,2})\/(\d{2})(?:\/(\d{4}))?/); return m ? `${m[3] || DADOS.hojeISO.slice(0, 4)}-${m[2]}-${String(m[1]).padStart(2, '0')}` : ''; };
-  Object.assign(S, { fs: 'decidir', ft: 'todos', arq: false, vis: new Set() });
+  Object.assign(S, { fs: 'decidir', ft: 'todos', arq: false, vis: new Set(), igOpen: new Set() });
   const RECW = { sim: 3, ressalva: 2, opcional: 1, nao: 0 }, URGW = { alta: 2, media: 1, baixa: 0 };
 
   function feedItens() {
@@ -3220,8 +3239,15 @@ window.iniciarApp = function () {
 
   function destinosHtml(id, sug) {
     const d = S.dec[id] || {}, fm = d.fm || [];
+    if (d.s === 'descartado') return '';
     const dica = !fm.length && sug && sug.length ? `<p class="vi-meta">O Radar sugere: ${esc(sug.join(', '))}.</p>` : '';
-    return `<div class="esc-destinos"><span class="vi-rotulo">O que fazer com isto</span><div class="vi-chips" role="group" aria-label="Destino">${FORMATOS.map(f => `<button type="button" data-acao="fm" data-id="${id}" data-v="${f[0]}" aria-pressed="${fm.indexOf(f[0]) >= 0}">${f[1]}</button>`).join('')}</div>${dica}</div>`;
+    const tem = v => fm.indexOf(v) >= 0, temIg = tem('igpost') || tem('igvideo'), abreIg = temIg || S.igOpen.has(id);
+    const chip = (acao, v, icone, txt, on, extra) => `<button type="button" data-acao="${acao}" data-id="${id}" data-v="${v}" aria-pressed="${on}"${extra || ''}>${ic(icone)}${txt}</button>`;
+    const sub = abreIg ? `<div class="esc-igsub" role="group" aria-label="Formato no Instagram"><span class="esc-igsub-t">Formato no Instagram</span><div class="esc-igsub-op">
+      <button type="button" class="esc-igop" data-acao="fm" data-id="${id}" data-v="igpost" aria-pressed="${tem('igpost')}">${ic('image')}<b>Post</b><small>Foto ou carrossel</small></button>
+      <button type="button" class="esc-igop" data-acao="fm" data-id="${id}" data-v="igvideo" aria-pressed="${tem('igvideo')}">${ic('camera')}<b>Vídeo</b><small>Reels</small></button></div>
+      ${temIg ? '' : '<p class="vi-meta">Escolha post, vídeo ou os dois.</p>'}</div>` : '';
+    return `<div class="esc-destinos"><span class="vi-rotulo">O que fazer com isto</span><div class="vi-chips" role="group" aria-label="Destino">${chip('fm', 'site', 'newspaper', 'Site', tem('site'))}${chip('fmig', 'ig', 'instagram-logo', 'Instagram', temIg || abreIg, ` aria-expanded="${abreIg}"`)}${chip('fm', 'radio', 'megaphone', 'Rádio', tem('radio'))}</div>${sub}${dica}</div>`;
   }
   function relHtml(id) {
     const r = S.rel[id] || {};
@@ -3254,7 +3280,6 @@ window.iniciarApp = function () {
         ${it.rid ? `<button type="button" class="vi-btn vi-btn--sm" data-acao="ver-rascunho" data-id="${it.rid}">Ler rascunho ${ic('arrow-right', 'vi-go')}</button>` : ''}
         ${it.url ? `<a class="vi-btn vi-btn--sec vi-btn--sm" href="${esc(it.url)}" target="_blank" rel="noopener"${it.pid ? ` data-acao="abrir" data-id="${it.pid}"` : ''}>${ic('arrow-up-right')}Abrir fonte</a>` : ''}
       </div>
-      <div class="esc-acoes esc-acoes--linha">${relHtml(it.id)}</div>
       <div class="esc-acoes">${segDecisao(it.id)}</div>${notaAjuste(it.id)}${destinosHtml(it.id, it.fmSug)}${radioHtml(it.id)}
     </div></article></li>`;
   }
@@ -3395,6 +3420,9 @@ window.iniciarApp = function () {
       S.vis.add(id);
       const atual = S.dec[id] || {};
       S.dec[id] = atual.s === el.dataset.v ? Object.assign({}, atual, { s: '', fm: atual.fm || [] }) : Object.assign({}, atual, { s: el.dataset.v, n: atual.n || '', fm: atual.fm || [] });
+      { const rs = (S.rel[id] || {}).s;
+        if (S.dec[id].s === 'aprovado') S.rel[id] = { s: 'rel', n: '' };
+        else if (rs === 'rel') S.rel[id] = { s: '', n: '' }; }
       reg('dec:' + id, (S.dec[id].s ? STATUS[S.dec[id].s] : 'Desfez a decisão') + ': ' + TIT(id));
       save(); render();
       if (S.dec[id].s === 'ajuste') { const c = $(`[data-nota="${id}"]`); if (c) c.focus(); }
@@ -3417,8 +3445,22 @@ window.iniciarApp = function () {
       const at = S.dec[id] || {}, fm = (at.fm || []).slice(), k = fm.indexOf(el.dataset.v);
       if (k >= 0) fm.splice(k, 1); else fm.push(el.dataset.v);
       S.dec[id] = Object.assign({}, at, { s: at.s === 'ajuste' ? 'ajuste' : (fm.length ? 'aprovado' : (at.s === 'aprovado' ? '' : at.s || '')), n: at.n || '', fm });
+      if (S.dec[id].s === 'aprovado' && (S.rel[id] || {}).s !== 'rel') S.rel[id] = { s: 'rel', n: '' };
       if (el.dataset.v === 'radio') { if (k < 0) S.dec[id].radio = at.radio || radioPadrao(feedItens().find(x => x.id === id)); else delete S.dec[id].radio; }
       reg('dec:' + id, 'Destino: ' + (fm.map(x => (FORMATOS.find(f => f[0] === x) || [0, x])[1]).join(', ') || 'nenhum') + ' · ' + TIT(id)); save(); render(); return;
+    }
+    else if (a === 'fmig') {
+      S.vis.add(id);
+      const at = S.dec[id] || {}, fm = (at.fm || []).filter(x => x !== 'igpost' && x !== 'igvideo' && x !== 'ig');
+      if (S.igOpen.has(id) || (at.fm || []).some(x => x === 'igpost' || x === 'igvideo')) {
+        S.igOpen.delete(id);
+        if (fm.length !== (at.fm || []).length) { S.dec[id] = Object.assign({}, at, { fm, s: at.s === 'aprovado' && !fm.length ? '' : at.s || '' }); reg('dec:' + id, 'Tirou o Instagram · ' + TIT(id)); save(); }
+      } else S.igOpen.add(id);
+      render(); return;
+    }
+    else if (a === 'motivo') {
+      const at = S.rel[id] || {}; S.rel[id] = { s: at.s === el.dataset.v ? '' : el.dataset.v, n: at.n || '' };
+      reg('rel:' + id, 'Não aprovado: ' + (S.rel[id].s ? REL[S.rel[id].s] : 'sem motivo') + ' · ' + TIT(id)); save(); render(); return;
     }
     else if (a === 'rfreq') {
       const at = S.dec[id] || {}; const r = Object.assign({}, at.radio || radioPadrao(feedItens().find(x => x.id === id)), { freq: el.dataset.v });

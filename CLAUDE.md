@@ -228,3 +228,7 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - Posts do Instagram precisam de `ev` (último dia do evento) para cair na seção certa. Em 07/12 foram postos à mão em 20 posts da `semana` e no `eventoItem`. A curadoria diária deve sempre pôr `ev`.
 - Avisos só em dias úteis (segunda a sexta; pedido do Padre JP, 07/12 16h45: o centro de comunicação não tem expediente no fim de semana). Evento de sábado ou domingo tem o último aviso na sexta. "Dia sim, dia não" alterna entre os dias úteis. Na aba, os botões são o dia útil atual e o seguinte.
 - Na Início, um cartão decidido continua visível até trocar de filtro ou de aba, para dar tempo de escolher a frequência.
+
+## 23. Aprovar = relevante; motivo ao descartar; Instagram com post ou vídeo (07/12/2026, 16h47)
+- A marcação separada de relevância saiu dos cartões. Aprovar grava `rel = 'rel'` sozinho. Descartar abre "Por que não?" com Só local (`loc`), Não vale (`no`) ou um motivo escrito (`rel.n`).
+- "O que fazer com isto": Site, Instagram, Rádio. Clicar em Instagram abre a escolha Post (foto ou carrossel) ou Vídeo (Reels), um ou os dois (`igpost`, `igvideo`). Item descartado não mostra destinos.
