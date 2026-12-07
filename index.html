@@ -3161,11 +3161,16 @@ window.iniciarApp = function () {
     if (ev && /novena|triduo|novenario|semana santa|setenario|oitava|missoes|jornada/.test(t)) freq = 'todo';
     else if (ev && /venda|bazar|galinhada|feijoada|almoco|jantar|caldo|pastel|rifa|bingo|leilao|quermesse|show|festa|cafe da manha|campanha|brecho/.test(t)) freq = 'alt';
     else if (ev && diasEntre(hoje, ev) >= 2) freq = 'alt';
-    return { freq, ini: hoje, fim: ev || hoje };
+    const ini = inicioRadio();
+    return { freq, ini, fim: ev && ev > ini ? ev : ini };
   }
   const diaUtil = d => { const w = new Date(d + 'T12:00:00Z').getUTCDay(); return w !== 0 && w !== 6; };
   const proxUtil = d => { let x = d; while (!diaUtil(x)) x = somaDias(x, 1); return x; };
   const diaRadioSel = () => { const h = DADOS.hojeISO; return S.rdia === 'amanha' ? proxUtil(somaDias(h, 1)) : proxUtil(h); };
+  // Aprovado até 14h (horário de Brasília) entra no programa do mesmo dia; depois disso, no próximo dia útil.
+  const HORA_CORTE = 14;
+  const horaBrasilia = () => { try { return Number(new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', hour: '2-digit', hour12: false }).format(new Date())); } catch (e) { return new Date().getHours(); } };
+  const inicioRadio = () => { const h = DADOS.hojeISO; return diaUtil(h) && horaBrasilia() < HORA_CORTE ? h : proxUtil(somaDias(h, 1)); };
   function diasRadio(r) {
     if (!r || !r.ini) return [];
     // Só dias úteis: o centro de comunicação não tem expediente no fim de semana.
@@ -3184,6 +3189,7 @@ window.iniciarApp = function () {
     return `<div class="esc-radio"><span class="vi-rotulo">${ic('megaphone')}Aviso na rádio</span>
       <div class="vi-chips" role="group" aria-label="Frequência do aviso">${RFREQ.map(chip).join('')}</div>
       <div class="esc-radio-datas"><label>De <input type="date" class="esc-in" data-rdata="ini" data-id="${id}" value="${esc(r.ini || '')}"></label>${r.freq === 'uma' ? '' : `<label>até <input type="date" class="esc-in" data-rdata="fim" data-id="${id}" value="${esc(r.fim || '')}"></label>`}</div>
+      <p class="vi-meta">Aprovado até as 14h entra no programa do mesmo dia; depois disso, começa no próximo dia útil.</p>
       <p class="vi-meta">${dias.length ? dias.length + (dias.length === 1 ? ' aviso: ' : ' avisos: ') + dias.map(fmtCurto).join(', ') + '. Só dias úteis.' : 'Escolha as datas.'}</p></div>`;
   }
   const TIT = id => (R[id] && R[id].titulo) || (P[id] && P[id].titulo) || (IGA[id] && IGA[id].titulo) || id;
