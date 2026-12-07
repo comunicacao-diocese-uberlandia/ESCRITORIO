@@ -4,6 +4,10 @@
 // Uso:
 //   node ferramentas/ler-estado.js            -> mostra o que há no ramo dados, sem gravar
 //   node ferramentas/ler-estado.js --gravar   -> funde dec, ig e rel em DADOS.padrao e grava dados/dados.json
+//   node ferramentas/ler-estado.js --de PASTA [--gravar]
+//        -> lê PASTA/estado-joao.json e PASTA/estado-gaby.json em vez do ramo dados.
+//           É o caminho do artefato do Claude (desde 07/12/2026): o agente lê a coleção "estado"
+//           do banco do artefato (db_query) e grava o campo "payload" de cada documento nesses arquivos.
 //
 // Lê com git (git fetch origin dados). Não precisa de token: o repositório é público.
 // Regra de fusão (a mesma da página): para cada chave vence a alteração com "em" mais recente.
@@ -20,7 +24,17 @@ const gravar = process.argv.includes('--gravar');
 
 const git = (...a) => execFileSync('git', a, { cwd: RAIZ, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 
+const iDe = process.argv.indexOf('--de');
+function lerPasta(dir) {
+  const arqs = {};
+  PESSOAS.forEach(p => {
+    try { let a = JSON.parse(fs.readFileSync(path.join(dir, 'estado-' + p + '.json'), 'utf8')); if (a && typeof a.payload === 'string') a = JSON.parse(a.payload); arqs[p] = a; }
+    catch (e) { arqs[p] = null; }
+  });
+  return { arqs, log: '(lido do banco do artefato, pasta ' + dir + ')' };
+}
 function lerRamo() {
+  if (iDe > 0) return lerPasta(process.argv[iDe + 1]);
   try { git('fetch', '-q', 'origin', 'dados'); } catch (e) {
     console.log('O ramo "dados" não existe no GitHub. Ninguém gravou pela página ainda.');
     return null;

@@ -212,3 +212,11 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - Validade: item com data de evento some 3 dias depois dela; sem data, vale 7 dias (rec. "sim") ou 4 dias a partir da data da pauta. Vencidas ficam num bloco recolhido. Factual do dia pesa mais que fila antiga.
 - Posts de Instagram só locais (`loc`/`no`) não entram na contagem de "esperam decisão" e só aparecem com o filtro de tipo.
 - Pendente: pôr `ev` (último dia) nos posts de novena/tríduo; sincronia automática sem token (decisão do Padre JP pendente).
+
+## 21. Artefato do Claude com sincronia automática (07/12/2026)
+- Pedido do Padre JP (07/12, 16h28): compartilhar com a Gaby como no projeto da rádio (artefato do Claude, convite por e-mail), sem token do GitHub.
+- Artefato: "Escritório de Comunicação · Diocese de Uberlândia", slug `52306eb4-5647-4438-83f9-5bfe24bba5dc`, https://claude.ai/artifact/B9eUdkyia3w6mH1FrdqoLw. Declara `db` com leitura `view` e gravação `interact`. A Gaby precisa entrar como **Contribuidor**; como Leitora ela vê, mas não grava.
+- A página detecta o banco (`claude.use('db')`). Com ele, cada pessoa grava `estado/estado-<slug>` com `{payload, quem, em}` (o mesmo JSON que ia para o ramo `dados`) e escuta o documento do outro em tempo real. Sem o banco (GitHub Pages), continua o caminho antigo por token.
+- A página no artefato não alcança raw.githubusercontent nem a API do GitHub (bloqueio do artefato): a tela de coleta (`#coleta`) não carrega lá.
+- A tarefa das 9h47 lê as decisões do banco (`db_query`, coleção `estado`) e publica o `index.html` também no artefato (passos 1 e 10 de `prompt-atualizar.md`).
+- Testado com um banco simulado no Chromium (João marca, Gaby vê). **Não testado: o artefato real com duas contas.**
