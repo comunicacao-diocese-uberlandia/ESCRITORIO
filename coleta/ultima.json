@@ -1,0 +1,669 @@
+{
+ "gerado": "2026-12-07T02:50:36.528Z",
+ "janelaDias": 7,
+ "fontes": [
+  {
+   "nome": "Vatican News (português)",
+   "url": "https://www.vaticannews.va/pt.html",
+   "feed": "https://www.vaticannews.va/pt.rss.xml",
+   "estado": "ok",
+   "n": 50,
+   "erro": ""
+  },
+  {
+   "nome": "CNBB Nacional",
+   "url": "https://www.cnbb.org.br/",
+   "feed": "https://www.cnbb.org.br/feed/",
+   "estado": "ok",
+   "n": 10,
+   "erro": ""
+  },
+  {
+   "nome": "CNBB Regional Leste 2",
+   "url": "https://cnbbleste2.org/",
+   "feed": "https://cnbbleste2.org/feed/",
+   "estado": "falha",
+   "n": 0,
+   "erro": "HTTP 403"
+  },
+  {
+   "nome": "Site da Diocese de Uberlândia",
+   "url": "https://diocesedeuberlandia.org.br/blog/",
+   "feed": "https://diocesedeuberlandia.org.br/feed/",
+   "estado": "ok",
+   "n": 2,
+   "erro": ""
+  },
+  {
+   "nome": "ACI Digital",
+   "url": "https://www.acidigital.com/",
+   "feed": "https://www.acidigital.com/rss",
+   "estado": "falha",
+   "n": 0,
+   "erro": "o feed não trouxe matérias"
+  },
+  {
+   "nome": "Canção Nova Notícias",
+   "url": "https://noticias.cancaonova.com/",
+   "feed": "https://noticias.cancaonova.com/feed/",
+   "estado": "ok",
+   "n": 12,
+   "erro": ""
+  },
+  {
+   "nome": "Aleteia (português)",
+   "url": "https://pt.aleteia.org/",
+   "feed": "https://pt.aleteia.org/feed/",
+   "estado": "ok",
+   "n": 10,
+   "erro": ""
+  },
+  {
+   "nome": "Agência Ecclesia",
+   "url": "https://agencia.ecclesia.pt/",
+   "feed": "https://agencia.ecclesia.pt/portal/feed/",
+   "estado": "falha",
+   "n": 0,
+   "erro": "HTTP 403"
+  }
+ ],
+ "noticias": [
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Núncio Apostólico no Peru: agradeço ao Papa por sua proximidade",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/entrevista-nuncio-peru-viagem-papa-leao-xiv.html",
+   "iso": "2026-12-06",
+   "resumo": "O arcebispo Paolo Rocco Gualtieri, Núncio Apostólico no Peru, expressou, à mídia do Vaticano, a gratidão da sua comunidade pelas palavras de Leão XIV, durante a audiência geral da última quarta-feira, 2 de dezembro, após as enchentes que atingiram o país. Recordando a recente Vis"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Leão em Santo Elói entre os que transformam desertos em aldeias",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-visita-pastoral-paroquia-santo-eloi-roma.html",
+   "iso": "2026-12-06",
+   "resumo": "Leão XIV visitou a paróquia situada na periferia leste de Roma. Foi acolhido por cerca de 4 mil fiéis reunidos sob duas tendas montadas para a ocasião. Ele encontrou as crianças, os doentes e as pessoas assistidas por diversas organizações solidárias da área, muitas vezes marcada"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O Papa: caminhar juntos para fazer florescer os desertos da cidade",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-santo-eloi-paroquia-advento-roma-periferia-desertos-cidade.html",
+   "iso": "2026-12-06",
+   "resumo": "Em sua terceira visita pastoral a uma paróquia na Diocese de Roma durante o Advento, Leão XIV encontrou-se com a comunidade de Santo Elói, situada entre Lunghezza e Villaggio Prenestino. Ele exortou a comunidade a cuidar dos mais vulneráveis e a transformar as desolações em lugar"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Papa: nenhuma razão justifica violência ou agressão contra a população civil",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-apelo-angelus-guerra-ucrania-chuvas-palestinos-gaza.html",
+   "iso": "2026-12-06",
+   "resumo": "Leão XIV recordou os \"ataques violentos causaram numerosas vítimas entre a população civil na Ucrânia\" e reiterou seu \"apelo sincero pelo fim deste conflito\". O Papa lembrou os palestinos deslocados em Gaza que estão sofrendo com as fortes chuvas que alagaram e danificaram milhar"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "A Santa Sé na OEA: liberdade religiosa, fundamento da democracia",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santa-se-oea-liberdade-religiosa-fundamento-democracia.html",
+   "iso": "2026-12-06",
+   "resumo": "Ao discursar em Washington na sessão do Conselho Permanente da Organização dos Estados Americanos, dom Juan Antonio Cruz Serrano destacou a necessidade de proteger a liberdade religiosa em todas as suas dimensões, combatendo toda forma de discriminação e perseguição. O representa"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Leão XIV: o Advento nos recorda que somos desejo, expectativa, esperança",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-advento-desejo-expectativa-esperanca-jesus.html",
+   "iso": "2026-12-06",
+   "resumo": "Ao falar no Angelus sobre a preparação para a vinda do Senhor, o Papa recordou que Jesus \"é o princípio de uma história nova. Prepararmo-nos para o seu Natal significa reconhecer que, ao acolhê-Lo, o mundo muda\", disse o Papa. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Jennifer Hudson no Concerto com os Pobres: \"Todos precisamos de esperança\"",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/jennifer-hudson-concerto-com-os-pobres-vaticano-papa-leao.html",
+   "iso": "2026-12-06",
+   "resumo": "O Vaticano sedia o sétimo Concerto com os Pobres na Sala Paulo VI no sábado, 5 de dezembro. Este ano, a premiada artista e atriz Jennifer Hudson se apresenta, uma oportunidade que ela descreve como importante porque \"a música é uma forma de levar esperança e unir as pessoas\". Lei"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Santo Elói, a paróquia que acolhe Leão XIV neste domingo, 6 de dezembro",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/visita-papa-leao-xiv-parroquia-santo-eligio.html",
+   "iso": "2026-12-06",
+   "resumo": "Neste domingo, 6 de dezembro, o Papa faz sua terceira visita pastoral à periferia leste de Roma. A comunidade, através de uma pastoral dedicada e seis grupos de jovens que receberam o Sacramento da Crisma, é uma referência para os jovens que enfrentam o isolamento e a dificuldade"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Faleceu dom Xavier Gilles, bispo emérito de Viana (MA)",
+   "url": "https://www.cnbb.org.br/faleceu-dom-xavier-gilles-bispo-emerito-de-viana-ma/",
+   "iso": "2026-12-06",
+   "resumo": "Faleceu neste domingo, 6 de dezembro, Dom Xavier Gilles de Maupeou d’Ableiges, bispo emérito de Viana (MA). Nascido na França, Dom Xavier ouviu o chamado missionário ainda diácono e foi em missão para o Maranhão logo após sua ordenação, em 1962. Foi o quarto bispo de Viana (1998-"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Santa Sé na OEA: liberdade religiosa é um fundamento da democracia",
+   "url": "https://noticias.cancaonova.com/igreja/santa-se-na-oea-liberdade-religiosa-e-um-fundamento-da-democracia/",
+   "iso": "2026-12-06",
+   "resumo": "Ao discursar em Washington na sessão do Conselho Permanente da OEA, dom Juan Antonio Cruz Serrano destacou a necessidade de proteger a liberdade religiosa Continue lendo → O post Santa Sé na OEA: liberdade religiosa é um fundamento da democracia apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Santo Elói, a paróquia que acolhe Leão XIV neste domingo",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/santo-eloi-a-paroquia-que-acolhe-leao-xiv-neste-domingo/",
+   "iso": "2026-12-06",
+   "resumo": "Neste domingo, 6 de dezembro, o Papa faz sua terceira visita pastoral à periferia leste de Roma. A comunidade é uma referência para os jovens da periferia Continue lendo → O post Santo Elói, a paróquia que acolhe Leão XIV neste domingo apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Papa sobre a guerra na Ucrânia: nada justifica a violência contra civis",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-sobre-a-guerra-na-ucrania-nada-justifica-a-violencia-contra-civis/",
+   "iso": "2026-12-06",
+   "resumo": "Ao final da oração do Angelus, o Papa renovou seu apelo pelo fim do conflito na Ucrânia e destacou o grande número de civis mortos em decorrência de ataques Continue lendo → O post Papa sobre a guerra na Ucrânia: nada justifica a violência contra civis apareceu primeiro em Notíci"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Papa no Angelus: Jesus Cristo é o início de uma nova história",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-no-angelus-jesus-cristo-e-o-inicio-de-uma-nova-historia/",
+   "iso": "2026-12-06",
+   "resumo": "Ao falar no Angelus sobre a preparação para a vinda do Senhor, o Papa recordou que Jesus \"é o princípio de uma história nova\", disse o Santo Padre Continue lendo → O post Papa no Angelus: Jesus Cristo é o início de uma nova história apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "\"Passarinheiros\" é o novo quadro no Canção Nova Agro",
+   "url": "https://noticias.cancaonova.com/cancao-nova/passarinheiros-e-o-novo-quadro-no-cancao-nova-agro/",
+   "iso": "2026-12-06",
+   "resumo": "Novo quadro vai mostrar a beleza, os hábitos e as curiosidades do mundo das aves. Continue lendo → O post \"Passarinheiros\" é o novo quadro no Canção Nova Agro apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O Papa: a beleza não faz classificações, se oferece a todos na mesma medida",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-concerto-pobres-beleza-oferece-todos-verbo-encarnado.html",
+   "iso": "2026-12-05",
+   "resumo": "\"Este concerto é um presente, um sinal concreto de solidariedade e, portanto, um testemunho da beleza do Natal, que é gratuita como a comunhão que ela pode gerar\", disse o Papa no final do Concerto com os Pobres na Sala Paulo VI, convidando cada uma interpretar o \"seu papel na gr"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Em Taubaté, Casa de Saúde Nossa Senhora dos Raros inaugura nova unidade",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/taubate-casa-saude-nossa-senhora-raros-inaugura-nova-unidade.html",
+   "iso": "2026-12-05",
+   "resumo": "Instituição fundada pelo padre Márlon Múcio completa três anos, ultrapassa 4,9 mil atendimentos gratuitos e recebe pacientes de todo o Brasil e do exterior. Programação comemorativa será realizada nos dias 7 e 8 de dezembro. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O Papa: o encontro com os mais necessitados, uma forma concreta de viver o Natal",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-concerto-pobres-musica-necessitados.html",
+   "iso": "2026-12-05",
+   "resumo": "A música \"tem a força de unir pessoas diferentes em termos de história, língua e condição, e de fazê-las sentir-se parte de uma única família\". Foi o que disse Leão XIV na audiência concedida aos promotores e artistas do Concerto com os Pobres. Uma iniciativa em vista do Natal e "
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Mario Pinto de Andrade e a Cultura como essência operativa da libertação",
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/mario-pinto-andrade-cultura-essencia-operativa-libertacao.html",
+   "iso": "2026-12-05",
+   "resumo": "Em 2028 ocorrerá o Centenário de Nascimento de Mário Pinto de Andrade, figura maior da história cultural e política de Angola e do pan-africanismo; ocasião para enaltecer o seu pensamento e o transmitir às novas gerações. É nesta senda que se inscreve o plano de comemorações já e"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Nossa Senhora de Nagasaki em Los Alamos: uma peregrinação pela paz",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/nossa-senhora-nagasaki-bomba-atomica-eua-igreja-cristaos-japao.html",
+   "iso": "2026-12-05",
+   "resumo": "\"Levar a imagem da Virgem Maria, danificada pelo bombardeio de 9 de agosto de 1945, ao local onde a bomba nuclear explodiu\": a iniciativa é promovida pelas Igrejas locais do Japão e Estados Unidos, segundo o arcebispo de Nagasaki, dom Peter Michiaki Nakamura. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Leão XIV: refletir sobre São Turíbio para responder aos desafios do nosso tempo",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telegrama-gregoriana-dia-sao-turibio.html",
+   "iso": "2026-12-05",
+   "resumo": "Telegrama do Papa, assinado pelo secretário de Estado Vaticano, cardeal Pietro Parolin, por ocasião do dia de estudos sobre a figura do conhecido arcebispo de Lima, realizado na sexta-feira, 4 de dezembro, na Universidade Gregoriana. O Pontífice define o prelado com um \"pastor il"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Antonio Cardoso na Canção e a Prece: O Profeta",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-profeta.html",
+   "iso": "2026-12-05",
+   "resumo": "O cantor, compositor e catequista está presente no Programa Brasileiro da Rádio Vaticano todos os domingos com o espaço especial intitulado \"A Canção e a Prece\". No programa de hoje: “a verdadeira grandeza está na humildade”… Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Reflexão para o Segundo Domingo do Advento",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-segundo-domingo-advento.html",
+   "iso": "2026-12-05",
+   "resumo": "Preparemo-nos para o Natal! Mas a verdadeira preparação, aquela que terá dimensões de eternidade, será a conversão de nosso coração. Leia tudo"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Arquidiocese de Salvador promove Concurso de Presépios de 2026",
+   "url": "https://noticias.cancaonova.com/igreja/arquidiocese-de-salvador-promove-concurso-de-presepios-de-2026/",
+   "iso": "2026-12-05",
+   "resumo": "Com inscrições abertas até 14 de dezembro, concurso contempla três categorias: residencial, paroquial e institucional Continue lendo → O post Arquidiocese de Salvador promove Concurso de Presépios de 2026 apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Tempo é dom de Deus que acolhemos e ofertamos aos irmãos, diz Papa",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/tempo-e-dom-de-deus-que-acolhemos-e-ofertamos-aos-irmaos-diz-papa/",
+   "iso": "2026-12-05",
+   "resumo": "Em audiência com artistas e promotores do Concerto com os Pobres, Leão XIV ressaltou que tempo doado à iniciativa reflete escolha de Deus pelos mais frágeis Continue lendo → O post Tempo é dom de Deus que acolhemos e ofertamos aos irmãos, diz Papa apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Reitor frisa “história de misericórdia” do Santuário do Pai das Misericórdias",
+   "url": "https://noticias.cancaonova.com/cancao-nova/reitor-frisa-historia-de-misericordia-do-santuario-do-pai-das-misericordias/",
+   "iso": "2026-12-05",
+   "resumo": "Padre Ricardo Rodolfo celebrou Missa em comemoração aos 12 anos de dedicação do santuário em Cachoeira Paulista (SP) e recordou inspiração do Padre Jonas Abib Continue lendo → O post Reitor frisa “história de misericórdia” do Santuário do Pai das Misericórdias apareceu primeiro e"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Cárceres, simpósio da Caritas de Roma: da cultura da rejeição à cultura do cuidado",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/simposio-pastoral-carceraria-caritas-diocese-de-roma-pe-bonaiuto.html",
+   "iso": "2026-12-04",
+   "resumo": "O cardeal vigário para a Diocese de Roma, Baldo Reina, abriu o simpósio “Cuida dele!” — organizado pela Pastoral Carcerária da Caritas diocesana — no Pontifício Seminário Maior Romano Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Emergência climática na Faixa de Gaza coloca 2 milhões de pessoas deslocadas em risco",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-emergencia-humanitaria-onu-chuvas-intensas-deslocados-risco.html",
+   "iso": "2026-12-04",
+   "resumo": "Chuvas torrenciais continuam a castigar a Faixa de Gaza, representando uma grave ameaça para uma população que já enfrenta uma crise humanitária desesperadora. As Nações Unidas pediram uma resposta imediata e mais eficaz para auxiliar os civis. Paralelamente, os Estados Unidos re"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O empresário argentino Enrique Shaw, será beatificado em abril de 2027",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/empresario-argentino-enrique-shaw-beatificado-abril.html",
+   "iso": "2026-12-04",
+   "resumo": "O empresário argentino Enrique Shaw, fundador da Associação de Dirigentes Cristãos de Empresa na América Latina será beatificado em 17/04/2027 na catedral de Buenos Aires. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Armas nucleares: assinada declaração inter-religiosa para “escolher a vida”",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/hiroshima-cem-anos-depois-ultima-bomba.html",
+   "iso": "2026-12-04",
+   "resumo": "Setenta organizações eclesiais e religiosas, da Comunidade de Santo Egídio ao Conselho Mundial de Igrejas, assinam o documento “Choose Life” (Escolha a Vida) durante a Conferência da ONU sobre o Tratado de Proibição das Armas Nucleares. São seis os apelos dirigidos aos Estados, e"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O tempo de preparação ao Natal e a visão de Maria em Tertuliano e em Orígenes",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/tempo-preparacao-natal-visao-maria-tertuliano.html",
+   "iso": "2026-12-04",
+   "resumo": "Por graça de Deus, Ela foi concebida sem o pecado original de modo que é um dogma de fé a sua Imaculada Conceição. O mistério de Maria está ligado ao do seu Filho Jesus Cristo. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Santuário Cristo Redentor leva presépio com a cara do Brasil à exposição internacional",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/santuario-cristo-redentor-presepio-brasil-vaticano.html",
+   "iso": "2026-12-04",
+   "resumo": "Obra criada pela artesã Tia Eva transforma fibras naturais em uma favela brasileira aos pés do Cristo Redentor, reunindo Natividade, cotidiano carioca e sustentabilidade. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Diocese de Santiago de Cabo Verde: Caritas em formação sobre dignidade humana",
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-caritas-dignidade-familias-solidariedade-dialogo.html",
+   "iso": "2026-12-04",
+   "resumo": "A Paróquia de São João Baptista, na Cidade Velha, ilha de Santiago, acolheu no dia 1º de dezembro um encontro de formação promovido pela Cáritas Diocesana de Santiago. A formação foi orientada pelo Padre João Baptista, Superior dos Missionários Espiritanos em Cabo Verde, que prop"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Em 12 de dezembro, o encontro do Papa com os sacerdotes italianos",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-encontro-sacerdotes-italia-12-dezembro.html",
+   "iso": "2026-12-04",
+   "resumo": "Ao término de um evento de dois dias, organizado pela Conferência Episcopal Italiana (CEI), a partir da tarde de 11 de dezembro, na Basílica de São Paulo Fora dos Muros, mais de 3 mil sacerdotes de toda a Itália serão recebidos por Leão XIV na manhã seguinte. O cardeal Zuppi dest"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O Concerto com os Pobres, uma música que vem do coração e restitui a dignidade",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/concerto-pobres-vaticano-papa-leao-jennifer-hudson.html",
+   "iso": "2026-12-04",
+   "resumo": "Apresentada na Sala de Imprensa da Santa Sé a sétima edição do evento, programado para este sábado, 5 de dezembro, às 17h30, na Sala Paulo VI, no Vaticano, com a presença de Leão XIV. O esmoleiro do Papa, dom Luis Marín de San Martín: “É comovente saber que muitas pessoas esperam"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Horror em Moçambique: dois cristãos decapitados",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/mocambique-dois-cristaos-decapitados.html",
+   "iso": "2026-12-04",
+   "resumo": "A notícia chega em meio ao recrudescimento da violência na região norte de Cabo Delgado. Segundo a ONU, somente na segunda quinzena de novembro, cerca de 33 mil pessoas foram deslocadas e pelo menos 41 foram mortas. “Desde 2017, estima-se que tenham ocorrido cerca de 6.600 mortes"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Iêmen: escalada dos combates entre Riad e Hutis deixa 430 mil deslocados",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/iemen-escalada-combates-quase-500-mil-deslocados.html",
+   "iso": "2026-12-04",
+   "resumo": "Operações militares e o prolongado cerco à cidade de Taiz agravam a crise humanitária no país. Enquanto milhares de famílias buscam refúgio, um ataque atribuído aos houthis teria matado quatro militares sírios durante exercícios conjuntos com a Arábia Saudita. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Famílias monoparentais: um chamado a repensar o acolhimento pastoral",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/familias-monoparentais-chamado-repensar-acolhimento-pastoral.html",
+   "iso": "2026-12-04",
+   "resumo": "Entre os desafios da criação dos filhos, a busca por redes de apoio e a participação na vida comunitária, as famílias monoparentais colocam em evidência a importância do acolhimento e do acompanhamento pastoral da Igreja. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Sínodo, novas datas para a Assembleia Eclesial: de 24 de janeiro a 4 de fevereiro de 2029",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/sinodo-novas-datas-assembleia-eclesial-2029.html",
+   "iso": "2026-12-04",
+   "resumo": "Novas datas para o evento, que será uma oportunidade para rever o caminho realizado pelo Sínodo e reconhecer e celebrar os frutos alcançados nos últimos anos. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Patriarcas de Antioquia dos Sírios e da Cilícia dos Armênios são destituídos pelos sínodos",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/patriarcas-antioquia-sirios-cilicia-armenios-destituidos-sinodos.html",
+   "iso": "2026-12-04",
+   "resumo": "O Papa Leão XIV concedeu seu consentimento às decisões tomadas pelos respectivos Sínodos dos Bispos, de acordo com os procedimentos estabelecidos pelo recente motu proprio “Mutua concordia”, com o objetivo de restabelecer a comunhão ferida Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Cinco funcionários morrem em acidente em instalação nuclear russa de Sarov",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/russia-acidente-centro-pesquisa-nuclear-sarov.html",
+   "iso": "2026-12-04",
+   "resumo": "Autoridades afirmam que acidente ocorreu em uma área de produção não nuclear durante trabalhos programados. Instalação é um dos principais centros russos de desenvolvimento de armas nucleares. Não há indicação de vazamento radioativo. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Advento: Tempo para esperançar e “recriançar” a vida",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/advento-tempo-esperancar-recriancar-vida.html",
+   "iso": "2026-12-04",
+   "resumo": "Somos despertados e fascinados pelas surpresas de um Deus que sempre nos visita inesperadamente. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Em Belém, Hospital da Sagrada Família amplia atendimento materno-infantil",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/belem-hospital-sagrada-familia-atendimento-materno-infantil.html",
+   "iso": "2026-12-04",
+   "resumo": "Em meio à violência, às restrições de circulação e ao agravamento da crise econômica na Cisjordânia, a unidade administrada pela Ordem de Malta amplia sua capacidade de atendimento a gestantes e recém-nascidos. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O trabalho da AVEPRO, a agência do Vaticano que promove a qualidade acadêmica",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/trabalho-avepro-agencia-vaticana-promuove-qualidade-academica.html",
+   "iso": "2026-12-04",
+   "resumo": "Fundada por Bento XVI em 2007, a organização realiza uma série de seminários regionais em vários continentes desde 2024 e, neste ano, lançou uma segunda série de encontros na América do Norte e do Sul. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "A Igreja e a comunicação: da Inter mirifica à Magnifica humanitas",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/a-igreja-e-a-comunicacao-da-inter-mirifica-a-magnifica-humanita.html",
+   "iso": "2026-12-04",
+   "resumo": "Promulgado em 4 de dezembro de 1963 por São Paulo VI, durante o Concílio Vaticano II, o decreto Inter mirifica, sobre os meios de comunicação social, completa hoje 63 anos. O texto colocou a comunicação na agenda conciliar. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Entre o Peru e Roma: frei Alex Lam e sua trajetória ao lado do Papa Leão XIV",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/peru-roma-frei-alex-lam-trajetoria-lado-papa-leao.html",
+   "iso": "2026-12-04",
+   "resumo": "É possível dizer que a relação do Papa Leão XIV com o Peru ultrapassa os limites de sua missão religiosa. Engloba laços profundos com a população, cenário de sua formação pastoral e seu lar. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Curiosidades sobre a Igreja Católica: importância e organização do Calendário Gregoriano",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-importancia-calendario-gregoriano.html",
+   "iso": "2026-12-04",
+   "resumo": "Muita gente ainda hoje se pergunta como foi possível unificar os calendários de modo que a maioria dos países do mundo siga hoje um único calendário, pelo menos no mundo ocidental. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Pasolini: acolher projetos inesperados abre caminho para uma fecundidade imprevisível",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/padre-pasolini-primeira-pregacao-advento-2026-rute-maria.html",
+   "iso": "2026-12-04",
+   "resumo": "O pregador da Casa Pontifícia profere, na manhã desta sexta-feira, 4 de dezembro, na Sala Paulo VI, na presença de Leão XIV, a primeira das três meditações do Advento, dedicada à figura veterotestamentária de Rute que, assim como a Virgem Maria, se doa com fidelidade a um vínculo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Ataque russo que atingiu Teatro Ópera de Kiev matou músico de 80 anos e feriu 5 funcionários",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataques-russos-cultura-teatro-opera-morte-musico.html",
+   "iso": "2026-12-04",
+   "resumo": "Em 2 de dezembro, um ataque russo com drones atingiu a região da Ópera Nacional da Ucrânia, em Kiev, danificando o prédio histórico, destruindo 91 janelas e comprometendo suas instalações. O músico Oleksandr Melnyk, de 80 anos, integrante da orquestra havia 46 anos, morreu no ata"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Evangelho de 4 de dezembro",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-04-dezembro-2026-dom-mario-spaki.html",
+   "iso": "2026-12-04",
+   "resumo": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Mateus 9,27-31 Leia tudo"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "O tempo de preparação ao Natal e a visão de Maria em Tertuliano e em Orígenes",
+   "url": "https://www.cnbb.org.br/o-tempo-de-preparacao-ao-natal-e-a-visao-de-maria-em-tertuliano-e-em-origenes/",
+   "iso": "2026-12-04",
+   "resumo": "Dom Vital Corbellini Bispo de Marabá (PA) Nós comemoramos no mês de dezembro o tempo de preparação para o Santo Natal, o nascimento de Jesus. Nós também temos presentes as figuras de José e de Maria, os pais adotivos do Salvador da humanidade, Jesus Cristo no mistério da encarnaç"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Secretaria Geral do Sínodo comunica novas datas para a Assembleia Eclesial: de 24 de janeiro a 4 de fevereiro de 2029",
+   "url": "https://www.cnbb.org.br/secretaria-geral-do-sinodo-comunica-novas-datas-para-a-assembleia-eclesial-de-24-de-janeiro-a-4-de-fevereiro-de-2029/",
+   "iso": "2026-12-04",
+   "resumo": "Esta primeira Assembleia eclesial foi adiada para o início de 2029, a fim de dar mais tempo para que as Igrejas locais, as Eparquias e os organismos nacionais e continentais se preparem para este importante momento de celebração e partilha entre as Igrejas. O resultante do discer"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Pedras vivas de fé e esperança: a alegria de reabrir a Casa da Mãe",
+   "url": "https://www.cnbb.org.br/pedras-vivas-de-fe-e-esperanca-a-alegria-de-reabrir-a-casa-da-mae/",
+   "iso": "2026-12-04",
+   "resumo": "Cardeal Orani João Tempesta Arcebispo do Rio de Janeiro (RJ) Reabertura da Igreja da Venerável Ordem Terceira de Nossa Senhora da Conceição e Boa Morte Queridos irmãos e irmãs, estimados membros da Venerável Ordem Terceira de Nossa Senhora da Conceição e Boa Morte, sacerdotes, di"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Em quem esperar?",
+   "url": "https://www.cnbb.org.br/em-quem-esperar/",
+   "iso": "2026-12-04",
+   "resumo": "Dom Walmor Oliveira de Azevedo Arcebispo de Belo Horizonte (MG) “Em quem esperar?”, eis uma interrogação que toca fortemente a existência humana, pois, sem a resposta a essa pergunta existencial, não se dá conta de viver. A esperança é o alicerce para que o ser humano trilhe seu "
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "A servidão acabou",
+   "url": "https://www.cnbb.org.br/a-servidao-acabou/",
+   "iso": "2026-12-04",
+   "resumo": "Dom Lindomar Rocha Mota Bispo de São Luís de Montes Belos (GO) Isaías, portador da esperança de uma civilização abatida pelo exílio, ergue a sua voz para anunciar que a servidão acabou, a culpa foi expiada e Deus vem ao nosso encontro. A esperança ocupa um lugar singular entre as"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "O coração sem fronteiras de Francisco Xavier",
+   "url": "https://www.cnbb.org.br/o-coracao-sem-fronteiras-de-francisco-xavier/",
+   "iso": "2026-12-04",
+   "resumo": "Dom Itacir Brassiani Bispo de Santa Cruz do Sul (RS) Este ano de 2026 marca os 400 anos da chegada dos missionários jesuítas ao Sul do Brasil. A epopeia dos santos Roque, Afonso e João foi possível graças a um fato que ocorreu em Paris, em 1534: a fundação da Companhia de Jesus, "
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Diocese de Alagoinhas reinstalou Paróquia Nossa Senhora da Abadia, em Jandaíra, criada em 1718",
+   "url": "https://www.cnbb.org.br/diocese-de-alagoinhas-reinstalou-paroquia-nossa-senhora-da-abadia-em-jandaira-criada-em-1718/",
+   "iso": "2026-12-04",
+   "resumo": "A história da fé católica no distrito de Abadia, no município de Jandaíra, no litoral norte da Bahia, remonta ao século XVIII. Em 1718, foi criada canonicamente a Freguesia de Nossa Senhora da Abadia, cuja trajetória atravessou séculos e testemunhou a vivência da fé de gerações d"
+  },
+  {
+   "fonte": "Site da Diocese de Uberlândia",
+   "titulo": "Quase-Paróquia Imaculada Conceição celebra cinco anos de sua criação",
+   "url": "https://diocesedeuberlandia.org.br/blog/quase-paroquia-imaculada-conceicao-celebra-cinco-anos-de-sua-criacao/",
+   "iso": "2026-12-04",
+   "resumo": "Nesta sexta-feira, 4 de dezembro, a Quase-Paróquia Imaculada Conceição, localizada no bairro Shopping Park, em Uberlândia, celebra cinco anos de sua criação. A data recorda um importante marco na história da comunidade, cuja caminhada teve início em 1996 e foi construída ao longo"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Símbolo das Missões Jesuíticas se torna fonte de renda para artesãos",
+   "url": "https://noticias.cancaonova.com/igreja/simbolo-das-missoes-jesuiticas-se-torna-fonte-de-renda-para-artesaos/",
+   "iso": "2026-12-04",
+   "resumo": "O artista, que há muitos anos trabalhou em outras áreas, passou a investir no artesanato que chegou como segunda renda. Continue lendo → O post Símbolo das Missões Jesuíticas se torna fonte de renda para artesãos apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Papa fala do compromisso da educação católica com a identidade cristã",
+   "url": "https://noticias.cancaonova.com/brasil/papa-fala-do-compromisso-da-educacao-catolica-com-a-identidade-crista/",
+   "iso": "2026-12-04",
+   "resumo": "Entre as palavras do Pontífice a de que a União Mundial dos Professores Católicos é um apostolado cristão, que deve servir de apoio mútuo, na vivência da vocação batismal exercida a serviço da educação católica. Continue lendo → O post Papa fala do compromisso da educação católic"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Famílias do interior paulista procuram opções contra enchentes",
+   "url": "https://noticias.cancaonova.com/brasil/familias-do-interior-paulista-procuram-opcoes-contra-enchentes/",
+   "iso": "2026-12-04",
+   "resumo": "Os móveis e pertences ficam suspensos, uma forma de se proteger da enxurrada, que pode chegar a qualquer momento, tanto pelos fundos quanto pela porta da frente./ Continue lendo → O post Famílias do interior paulista procuram opções contra enchentes apareceu primeiro em Notícias "
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Dia Internacional do Voluntariado amplia ações de solidariedade no mundo",
+   "url": "https://noticias.cancaonova.com/brasil/dia-internacional-do-voluntariado-amplia-acoes-de-solidariedade-no-mundo/",
+   "iso": "2026-12-04",
+   "resumo": "A Cáritas é uma organização da Igreja Católica que atua no atendimento à população em situação de vulnerabilidade. Continue lendo → O post Dia Internacional do Voluntariado amplia ações de solidariedade no mundo apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "A posição da Santa Sé sobre a missa em latim",
+   "url": "https://pt.aleteia.org/2026/12/04/a-posicao-da-santa-se-sobre-a-missa-em-latim/",
+   "iso": "2026-12-04",
+   "resumo": "O ritmo solene do latim, as genuflexões diante do altar e o peso histórico de séculos ecoam hoje no centro de um debate que vai muito além da estética litúrgica. De um lado, fiéis buscam na chamada Missa Tridentina uma experiência de recolhimento e sacralidade; de outro, Roma rea"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "Dan Carney, o filantropo por trás do sucesso da Pizza Hut.",
+   "url": "https://pt.aleteia.org/2026/12/04/dan-carney-o-filantropo-por-tras-do-sucesso-da-pizza-hut/",
+   "iso": "2026-12-04",
+   "resumo": "Dan Carney, cofundador da Pizza Hut, faleceu em 13 de novembro de 2026, aos 95 anos. Desde sua criação em 1958, sua famosa rede de pizzarias conquistou o mundo. Mas por trás desse sucesso estava um homem profundamente católico, cuja fé guiou toda a sua vida — uma fé que herdou de"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "Carolaine Dias achava que sonhar era luxo: hoje, está na universidade e quer ajudar sua comunidade",
+   "url": "https://pt.aleteia.org/2026/12/04/carolaine-dias-achava-que-sonhar-era-luxo-hoje-esta-na-universidade-e-quer-ajudar-sua-comunidade/",
+   "iso": "2026-12-04",
+   "resumo": "Há pessoas que aprendem a sonhar desde pequenas. Outras precisam, primeiro, aprender que têm o direito de sonhar. Carolaine Dias pertence ao segundo grupo. Aos 28 anos, ela cursa o 5º período de Letras Português na Universidade Estadual de Montes Claros (Unimontes), em Januária, "
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Pontifícia Academia de Teologia, apelo aos governos para regulamentar a Internet",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pontificia-academia-teologia-pede-regras-regulamentar-internet.html",
+   "iso": "2026-12-03",
+   "resumo": "Em coletiva de imprensa, a PATH solicitou medidas para a proteção dos menores, o respeito à privacidade e o combate a conteúdos perigosos: são necessárias normas comuns e uma responsabilidade compartilhada entre os Estados e as grandes plataformas digitais Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Já está disponível a revista em português de dezembro do L'Osservatore Romano",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/revista-em-portugues-dezembro-l-osservatore-romano-2026.html",
+   "iso": "2026-12-03",
+   "resumo": "O jornal da Santa Sé publica mensalmente uma revista em português, que reúne artigos sobre as atividades do Papa, a vida da Igreja e os desafios do mundo contemporâneo, realçando as vozes e realidades do universo lusófono. Na edição de dezembro doL’Osservatore Romano: a viagem ap"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Imaculada Conceição: homenagem no dia 8 de dezembro com o Papa Leão XIV",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/imaculada-conceicao-homenagem-papa-leao-xiv-praca-espanha-roma.html",
+   "iso": "2026-12-03",
+   "resumo": "Pela manhã e à tarde, associações, confrarias, delegações, grupos e fiéis individualmente se dirigirão à Praça Mignanelli, próxima à Praça de Espanha, para depositar flores aos pés da coluna dedicada à Virgem Maria. Às 16h, a homenagem do Pontífice, recebido pelo cardeal vigário "
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Na OSCE, Santa Sé pede que a diplomacia prevaleça sobre a lógica da força",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/arcebispo-paul-gallagher-discurso-osce-guerra-multilateralismo.html",
+   "iso": "2026-12-03",
+   "resumo": "O secretário para as Relações com os Estados e as Organizações Internacionais da Santa Sé, rcebispo Paul Richard Gallagher, alertou em seu pronunciamento para a transformação dos conflitos armados em instrumentos ordinários da política, criticou a crescente dependência da dissuas"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Papa aos judeus espanhóis: trabalhar pela paz, os povos constituem uma só comunidade",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-aos-judeus-espanhois-trabalhar-pela-paz.html",
+   "iso": "2026-12-03",
+   "resumo": "Em sua saudação à Federação das Comunidades Judaicas do país ibérico, Leão XIV cita o apelo da “Magnifica humanitas” a evitar “palavras que humilham ou contrapõem”, respeitando a “dignidade da pessoa” e incluindo “os mais frágeis”. Recorda também a Declaração conciliar “Nostra ae"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Leão XIV: não renunciar ao projeto educacional centrado em Cristo",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-uniao-mundial-professores-catolicos-vaticano-2026.html",
+   "iso": "2026-12-03",
+   "resumo": "Na saudação aos participantes da Assembleia Geral da União Mundial dos Professores Católicos, o Papa lembra que “os desafios específicos do nosso tempo” não são obstáculos para viver a missão, mas “oportunidades para demonstrar a força persistente do Evangelho”. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Terra Santa: apelo à paz do padre Faltas no Parlamento Europeu",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/terra-santa-apelo-paz-padre-faltas-parlamento-europeu.html",
+   "iso": "2026-12-03",
+   "resumo": "O diretor das Escolas da Custódia da Terra Santa interveio nesta quinta-feira (03/12) no Parlamento Europeu, em Bruxelas, para relançar um apelo veemente pela promoção da paz e pela defesa da dignidade humana no Oriente Médio: “chega” de guerra e violência, foi seu grito. “Em Gaz"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Cabo Verde. SDC da Diocese de Mindelo se retira para estar com Deus",
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-cabo-verde-diocese-mindelo-pastoral-retiro-oracao.html",
+   "iso": "2026-12-03",
+   "resumo": "Os elementos do Secretariado Diocesano da Catequese (SDC) da Diocese de Mindelo, em Cabo Verde, começaram o tempo litúrgico do Advento com uma pausa para estarem com Deus. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Relatório Tutela de menores: um “exercício de verdade” em diálogo com as vítimas",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/tutela-menores-coletiva-imprensa-apresentacao-relatorio.html",
+   "iso": "2026-12-03",
+   "resumo": "Documento da Pontifícia Comissão para a Tutela dos Menores, sobre as políticas e os procedimentos da Igreja para a proteção, foi apresentado na Sala de Imprensa da Santa Sé. Verny: identificar as falhas e cobrar responsabilidades. De Boer-Buquicchio: a segurança das crianças nunc"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Centro comercial atingido em Kiev e em Kharkiv distrito industrial",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataques-russos-centro-comercial-kiev-kharkiv-industrias.html",
+   "iso": "2026-12-03",
+   "resumo": "Um centro comercial no distrito de Obolon, na capital ucraniana, foi atingido nesta quinta-feira, 3 de dezembro, causando a morte de quatro pessoas. Na região de Kharkiv, nove pessoas ficaram feridas durante um ataque no distrito industrial. Leia tudo"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Bispos do Regional Nordeste 4 divulgam orientações sobre uso de vestes litúrgicas",
+   "url": "https://www.cnbb.org.br/ne-4-orientacoes-sobre-uso-de-vestes-liturgicas/",
+   "iso": "2026-12-03",
+   "resumo": "As orientações apresentadas pelos bispos são fruto da síntese gerada no Encontro Regional de Liturgia, ocorrido em Oeiras, de 11 a 13 de setembro de 2026. O encontro foi promovido pela Comissão Regional da Pastoral Litúrgica, do Regional Nordeste 4 da Conferência Nacional dos Bis"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "CNBB Nordeste 2 capacita mais de 150 agentes de pastoral e lideranças para multiplicar a Campanha da Fraternidade 2027",
+   "url": "https://www.cnbb.org.br/cf-2027-cnbb-nordeste-2-capacita-agentes-campanha-da-fraternidade-2027/",
+   "iso": "2026-12-03",
+   "resumo": "Formação reuniu agentes de pastoral, educadores e conselheiros tutelares das 21 dioceses do Regional Nordeste 2 da CNBB. Em sua palestra durante o encontro, o segundo vice-presidente da CNBB reforçou a importância e os desafios da campanha ao retomar a temática da infância 40 ano"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "A infância não precisa de pais perfeitos, mas de adultos emocionalmente presentes",
+   "url": "https://pt.aleteia.org/2026/12/03/a-infancia-nao-precisa-de-pais-perfeitos-mas-de-adultos-emocionalmente-presentes/",
+   "iso": "2026-12-03",
+   "resumo": "Quando a gente olha para uma criança, é fácil achar que o desenvolvimento emocional só começa quando ela aprende a conversar direito ou a dar nome ao que sente. Na prática, o cérebro corre na frente. Nos primeiros mil dias de vida, que vão da gestação até os dois anos, acontece a"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "O peso invisível da batina: o desafio da saúde mental na vida religiosa",
+   "url": "https://pt.aleteia.org/2026/12/03/o-peso-invisivel-da-batina-o-desafio-da-saude-mental-na-vida-religiosa/",
+   "iso": "2026-12-03",
+   "resumo": "Quando um padre sobe ao altar ou abre as portas do confessionário, os fiéis costumam enxergar nele uma figura inabalável, quase blindada contra as angústias cotidianas. No imaginário popular, quem dedica a vida a Deus na vida religiosa estaria imune à tristeza profunda, ao esgota"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "Você sabia que nossos anjos da guarda vão nos consolar no purgatório?",
+   "url": "https://pt.aleteia.org/2026/12/03/voce-sabia-que-nossos-anjos-da-guarda-vao-nos-consolar-no-purgatorio/",
+   "iso": "2026-12-03",
+   "resumo": "Tanto por meio das Escrituras quanto da Tradição, a Igreja Católica ensina que Deus designou anjos para estarem ao nosso lado; eles são criaturas espirituais que nos auxiliam de todas as maneiras. Até o próprio Jesus falou sobre os anjos: “pois eu vos digo que os seus anjos nos c"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "400º aniversário da Basílica de São Pedro: O 1º de 5 episódios em uma viagem através dos séculos",
+   "url": "https://pt.aleteia.org/2026/12/03/400o-aniversario-da-basilica-de-sao-pedro-o-1o-de-5-episodios-em-uma-viagem-atraves-dos-seculos/",
+   "iso": "2026-12-03",
+   "resumo": "Cinco episódios para uma viagem através dos séculos, conhecendo de perto as pessoas e os eventos que fizeram a história de São Pedro. Hoje, voltemos a 29 de junho de 1633. Nesse dia, um jovem e brilhante escultor revelou uma obra monumental no coração de São Pedro, tão espetacula"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "A ciência tem boas notícias para os fiéis conforme envelhecem!",
+   "url": "https://pt.aleteia.org/2026/12/02/a-ciencia-tem-boas-noticias-para-os-fieis-conforme-envelhecem/",
+   "iso": "2026-12-02",
+   "resumo": "A sua avó típica que vai à igreja provavelmente poderia lhe dizer uma ou duas coisas sobre os benefícios da fé na velhice. Mas agora os cientistas decidiram investigar o assunto, e parece que a vovó já estava certa o tempo todo. A fé nos ajuda a desfrutar de uma velhice mais feli"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "A canonização da Irmã Zdenka está ligada à cura de um homem de Denver",
+   "url": "https://pt.aleteia.org/2026/12/02/a-canonizacao-da-irma-zdenka-esta-ligada-a-cura-de-um-homem-de-denver/",
+   "iso": "2026-12-02",
+   "resumo": "Além de levar uma vida de virtude heroica, os candidatos à beatificação e canonização na Igreja Católica devem ter pelo menos dois milagres confirmados por sua intercessão. Esses milagres podem ocorrer em qualquer lugar do mundo, pois os únicos requisitos são que o milagre seja v"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "Em dezembro, o Papa Leão XIV pede que rezemos “pelas famílias monoparentais”.",
+   "url": "https://pt.aleteia.org/2026/12/02/em-dezembro-o-papa-leao-xiv-pediu-que-rezassemos-pelas-familias-monoparentais/",
+   "iso": "2026-12-02",
+   "resumo": "Sustentar a vida com amor “mesmo quando falta uma presença essencial”, como o próprio Papa diz em sua oração, é a luta diária de milhões de famílias em todo o mundo. Por isso, o Papa Leão XIV dedica sua intenção de oração para o mês de dezembro às famílias monoparentais. Através "
+  },
+  {
+   "fonte": "Site da Diocese de Uberlândia",
+   "titulo": "Leão XIV: em dezembro, rezar pelas famílias monoparentais",
+   "url": "https://diocesedeuberlandia.org.br/blog/leao-xiv-em-dezembro-rezar-pelas-familias-monoparentais/",
+   "iso": "2026-12-01",
+   "resumo": "YouTube · só carrega ao clicarAssistir no YouTube A intenção de oração de Leão XIV para dezembro, divulgada pela Rede Mundial de Oração do Papa através de seu vídeo mensal, é dedicada às famílias monoparentais. O Pontífice convida a “ser presença onde há ausência”, a oferecer “mã"
+  }
+ ],
+ "instagram": {
+  "estado": "falha",
+  "perfisLidos": 0,
+  "perfisTentados": 37,
+  "erro": "Nenhum perfil devolveu posts. O Instagram pode ter bloqueado o servidor do GitHub.",
+  "posts": []
+ },
+ "pedidoPor": "Claude (teste)",
+ "execucao": "47738290786"
+}
