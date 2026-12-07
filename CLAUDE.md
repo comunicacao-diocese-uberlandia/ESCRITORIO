@@ -168,7 +168,8 @@ Ciclo de uma versão nova:
 - Novas pautas p40 a p43 e rascunhos r34 (Concerto com os Pobres) e r35 (Inter mirifica e Magnifica humanitas). Última pauta: **p43**. Último rascunho: **r35**.
 - Instagram **não** relido: o servidor do Claude não alcança o Instagram (bloqueio de rede). Fontes do Instagram marcadas como falha, com a data de 05/12 visível.
 - Ramo `dados` criado em 06/12 no `ESCRITORIO`, ainda sem `estado-joao.json` nem `estado-gaby.json`: ninguém gravou pela página.
-- GitHub Pages do `ESCRITORIO`: não configurado por este agente (depende de o repositório ser público ou de plano pago).
+- Repositório `ESCRITORIO` **público** desde 06/12/2026 (decisão do Padre JP). Quem tiver o link lê pautas e rascunhos.
+- GitHub Pages: o Padre JP liga em Settings > Pages (main, raiz). O proxy do Claude não permite ligar o Pages pela API. Endereço esperado: https://comunicacao-diocese-uberlandia.github.io/escritorio/
 - Sincronia: testada só com GitHub simulado (`testar.cjs sync`, 7 verificações). Teste real depende de João e Gaby colarem os tokens (ver SINCRONIA.md).
 
 ## 16. Identidade visual (decisão do Padre JP em 06/12/2026)
@@ -181,5 +182,5 @@ O Design System da Diocese de Uberlândia (DS 5.0.0) é o modelo de identidade v
 ## 17. Repositório principal (06/12/2026)
 O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local principal **só deste projeto** (o escritório). Tudo do escritório vai para lá: `index.html`, `CLAUDE.md`, `dados/`, `ferramentas/`, `referencia/`. O `ESCRITORIO-COMUNICACAO` fica como histórico e não recebe mais versões.
 - A página grava a sincronia nesse repositório (padrão do app em `GH.cfg.repo`) e no ramo `dados`.
-- Em 06/12 o repositório novo estava vazio e pedia login (privado). Repositório privado muda duas coisas: GitHub Pages em organização gratuita só publica repositório público; e `ler-estado.js` precisa de credencial para `git fetch`. Confirmar com o Padre JP se ele fica público ou privado.
+- Em 06/12 o repositório novo estava vazio e pedia login (privado). Repositório privado muda duas coisas: GitHub Pages em organização gratuita só publica repositório público; e `ler-estado.js` precisa de credencial para `git fetch`. Decidido em 06/12: público.
 - Em 06/12/2026 o repositório `ESCRITORIO` (o GitHub não diferencia maiúsculas: é o mesmo `comunicacao-diocese-uberlandia/escritorio`) estava vazio. Recebeu a versão 5 e as notas de `memoria/` (cópia do antigo repositório de memória, só o que é do escritório; Na Real, palestra e documentário ficaram de fora). O ramo `dados` foi criado a partir da `main`.
