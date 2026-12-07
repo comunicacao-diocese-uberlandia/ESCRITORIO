@@ -158,7 +158,7 @@ Ciclo de uma versão nova:
 3. Em `dados/versao.json`: subir `versao` e acertar `noticias` e `instagram`. Se o Instagram não foi relido, a data dele fica a antiga e o cabeçalho mostra as duas datas separadas.
 4. `node ferramentas/montar.js montar` (faz `index.backup.html`, confere ORDEM e confere a ida e volta do JSON).
 5. `node ferramentas/testar.cjs abas` e `node ferramentas/testar.cjs sync`.
-6. Commit e push na `main` só com autorização do Padre JP.
+6. Commit e push na `main` do `ESCRITORIO`. O Padre JP autorizou o Claude a enviar direto neste projeto (06/12/2026); pedir antes só para apagar ou sobrescrever o que outra pessoa colocou.
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
@@ -167,8 +167,8 @@ Ciclo de uma versão nova:
 - Notícias lidas em 06/12: Vatican News (cópia das 5h47 de Brasília, sem o Angelus de 06/12), CNBB, site da Diocese. Leste 2 bloqueia leitura automática (robots): marcado como falha.
 - Novas pautas p40 a p43 e rascunhos r34 (Concerto com os Pobres) e r35 (Inter mirifica e Magnifica humanitas). Última pauta: **p43**. Último rascunho: **r35**.
 - Instagram **não** relido: o servidor do Claude não alcança o Instagram (bloqueio de rede). Fontes do Instagram marcadas como falha, com a data de 05/12 visível.
-- Ramo `dados` no GitHub: **ainda não existe** (conferido em 06/12 com `git ls-remote`). Ninguém gravou pela página.
-- No ar no Pages em 06/12: um `index.html` antigo (tela de login do Supabase). A versão 4 nunca foi publicada.
+- Ramo `dados` criado em 06/12 no `ESCRITORIO`, ainda sem `estado-joao.json` nem `estado-gaby.json`: ninguém gravou pela página.
+- GitHub Pages do `ESCRITORIO`: não configurado por este agente (depende de o repositório ser público ou de plano pago).
 - Sincronia: testada só com GitHub simulado (`testar.cjs sync`, 7 verificações). Teste real depende de João e Gaby colarem os tokens (ver SINCRONIA.md).
 
 ## 16. Identidade visual (decisão do Padre JP em 06/12/2026)
