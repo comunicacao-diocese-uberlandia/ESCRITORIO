@@ -162,15 +162,14 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
-## 15. Estado em 06/12/2026 (versão 5)
-- Cabeçalho: "Notícias de 06/12/2026 · Instagram de 05/12/2026 · versão 5".
-- Notícias lidas em 06/12: Vatican News (cópia das 5h47 de Brasília, sem o Angelus de 06/12), CNBB, site da Diocese. Leste 2 bloqueia leitura automática (robots): marcado como falha.
-- Novas pautas p40 a p43 e rascunhos r34 (Concerto com os Pobres) e r35 (Inter mirifica e Magnifica humanitas). Última pauta: **p43**. Último rascunho: **r35**.
-- Instagram **não** relido: o servidor do Claude não alcança o Instagram (bloqueio de rede). Fontes do Instagram marcadas como falha, com a data de 05/12 visível.
-- Ramo `dados` criado em 06/12 no `ESCRITORIO`, ainda sem `estado-joao.json` nem `estado-gaby.json`: ninguém gravou pela página.
-- Repositório `ESCRITORIO` **público** desde 06/12/2026 (decisão do Padre JP). Quem tiver o link lê pautas e rascunhos.
-- GitHub Pages ligado em 06/12/2026 (main, raiz). Endereço: https://comunicacao-diocese-uberlandia.github.io/ESCRITORIO/ (com maiúsculas; em minúsculas dá 404). Conferido no ar: versão 5, tela de entrada, zero erro de script.
-- Sincronia: testada só com GitHub simulado (`testar.cjs sync`, 7 verificações). Teste real depende de João e Gaby colarem os tokens (ver SINCRONIA.md).
+## 15. Estado em 07/12/2026 (versão 6)
+- Cabeçalho: "Notícias de 07/12/2026 · Instagram de 05/12/2026 · versão 6". Gerada pela tarefa agendada das 9h47.
+- Notícias pela coleta de 07/12 (9h36 de Brasília, 84 manchetes). Funcionaram: Vatican News, CNBB, site da Diocese (nada novo desde 04/12), Canção Nova e Aleteia. Falharam: Leste 2 (HTTP 403), Agência Ecclesia (HTTP 403) e ACI Digital (feed sem matérias).
+- Novas pautas p44 a p48 (Angelus do 2º Domingo do Advento, presépio e árvore, viagem à Croácia e Eslovênia, homilia em Santo Elói, apelo pela Ucrânia e Gaza) e rascunhos r36 (Angelus) e r37 (presépio). Última pauta: **p48**. Último rascunho: **r37**.
+- Instagram **não** relido: `coleta/instagram.json` não existia no ramo `dados` (a leitura das 9h15 no Mac não gravou) e o GitHub continua bloqueado (0 de 37). Data do Instagram segue 05/12.
+- Ramo `dados` ainda sem `estado-joao.json` e `estado-gaby.json`: 0 marcações fundidas.
+- Testes: `testar.cjs abas` (João e Gaby, 17 abas) e `testar.cjs sync` (simulado) passaram. Não testado: sincronia real com tokens.
+- Repositório público; Pages em https://comunicacao-diocese-uberlandia.github.io/ESCRITORIO/.
 
 ## 16. Identidade visual (decisão do Padre JP em 06/12/2026)
 O Design System da Diocese de Uberlândia (DS 5.0.0) é o modelo de identidade visual de **todos** os projetos da Diocese. O pacote original está em `referencia/design-system-diocese-udi-5.0.0.zip`.

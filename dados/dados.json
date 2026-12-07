@@ -1,5 +1,5 @@
 {
- "dia": "06/12/2026",
+ "dia": "07/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,40 +16,128 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 06/12/2026, na cópia da página das 5h47 (Brasília). O Angelus de 06/12 ainda não estava publicado nela. Gerou as pautas p40 a p43."
+   "nota": "Lida em 07/12/2026 pela coleta das 9h36 (Brasília): 50 manchetes. Gerou as pautas p44 a p48 e os rascunhos r36 e r37. Repetidas de pautas antigas (Sínodo, famílias monoparentais, Concerto com os Pobres) ficaram de fora."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 06/12/2026. Nada novo para as nossas paróquias desde 04/12 (a única matéria nova é a reinstalação de uma paróquia em Alagoinhas, BA)."
+   "nota": "Lida em 07/12/2026 pela coleta: 10 matérias, quase todas artigos de bispos sobre o Advento e a Imaculada Conceição. Nada novo que mude a vida das paróquias."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lido em 06/12/2026. Nenhuma matéria nova desde 04/12. A matéria da intenção do Papa para dezembro (o site mostra “há 5 dias”, ou seja, por volta de 01/12) entrou em Publicado recentemente."
+   "nota": "Lido em 07/12/2026 pela coleta. Nenhuma matéria nova desde 04/12."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Não lido em 06/12/2026: o site bloqueia a leitura automática (robots). A busca na web não trouxe matéria nova do Regional. Conferir à mão."
+   "nota": "Não lido em 07/12/2026: o site devolve HTTP 403 à coleta automática. Conferir à mão."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
    "estado": "ok",
-   "nota": "Conferido em 06/12/2026. O Angelus de 06/12 (2º Domingo do Advento) ainda não estava publicado. Índices de 13 ocasiões conferidos em 23/11/2026."
+   "nota": "Não relido em 07/12/2026. O Angelus de 06/12 e a audiência de 07/12 foram lidos no Vatican News."
   },
   {
    "nome": "Perfis de Instagram das paróquias",
    "estado": "falha",
-   "nota": "NÃO relido em 06/12/2026. O Instagram bloqueia a leitura a partir do servidor e a varredura precisa rodar no computador do Padre JP. Última varredura: 05/12, 37 perfis, 444 posts lidos, 147 na janela de 28/11 a 05/12."
+   "nota": "NÃO relido em 07/12/2026: a leitura das 9h15 pelo navegador do Mac não gravou a coleta de hoje, e o GitHub continua bloqueado (0 de 37 perfis). O Instagram bloqueia a leitura a partir do servidor e a varredura precisa rodar no computador do Padre JP. Última varredura: 05/12, 37 perfis, 444 posts lidos, 147 na janela de 28/11 a 05/12."
   },
   {
    "nome": "Centro Sociocultural e Museu de Arte Sacra (Instagram @csd.uberlandia e @masudimg)",
    "estado": "falha",
-   "nota": "NÃO relido em 06/12/2026, pelo mesmo motivo dos perfis das paróquias. Última leitura: 05/12/2026."
+   "nota": "NÃO relido em 07/12/2026: a leitura das 9h15 pelo navegador do Mac não gravou a coleta de hoje, e o GitHub continua bloqueado (0 de 37 perfis), pelo mesmo motivo dos perfis das paróquias. Última leitura: 05/12/2026."
   }
  ],
  "pautas": [
+  {
+   "id": "p44",
+   "fonte": "Vatican News",
+   "data": "06/12/2026",
+   "urgencia": "media",
+   "prazo": "Até 08/12",
+   "rec": "sim",
+   "titulo": "Angelus do 2º Domingo do Advento: “o Advento nos recorda que somos desejo, expectativa, esperança”",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-advento-desejo-expectativa-esperanca-jesus.html",
+   "perguntas": [
+    1,
+    2
+   ],
+   "porque": "Mensagem do Papa para o tempo litúrgico que as paróquias estão vivendo. Fala de João Batista, de preparar o caminho e de reconhecer a própria necessidade de Deus. Serve para todas as comunidades no Advento.",
+   "formatos": [
+    "Instagram e Facebook"
+   ],
+   "rascunho": "r36"
+  },
+  {
+   "id": "p45",
+   "fonte": "Vatican News",
+   "data": "07/12/2026",
+   "urgencia": "alta",
+   "prazo": "Até 09/12",
+   "rec": "sim",
+   "titulo": "Papa encoraja a montar presépio e árvore de Natal: “não são meros elementos decorativos”",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-doadores-arvore-presepio-natal-2026.html",
+   "perguntas": [
+    1,
+    2,
+    4
+   ],
+   "porque": "O Papa pede que se montem presépios e árvores nas casas e nas praças. É convite direto às famílias e às paróquias nesta semana. Abre espaço para mostrar presépios das nossas comunidades, se o Padre JP quiser.",
+   "formatos": [
+    "Instagram e Facebook",
+    "Matéria do site"
+   ],
+   "rascunho": "r37"
+  },
+  {
+   "id": "p46",
+   "fonte": "Vatican News",
+   "data": "07/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Croácia e Eslovênia, de 15 a 17 de maio de 2027: a primeira viagem de Leão XIV no ano",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-anuncio-viagem-croacia-eslovenia-maio-2027.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Anúncio da Santa Sé. Não afeta as paróquias agora. Pode entrar como nota curta no Radar do Papa, junto com a JMJ de Seul em 2027.",
+   "formatos": [],
+   "rascunho": null
+  },
+  {
+   "id": "p47",
+   "fonte": "Vatican News",
+   "data": "06/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Homilia em Santo Elói: “caminhar juntos para fazer florescer os desertos da cidade”",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-santo-eloi-paroquia-advento-roma-periferia-desertos-cidade.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Complementa a p43. A visita em si não vira pauta (regra local), mas a mensagem sobre cuidar dos mais vulneráveis na periferia pode ser citada em material do Advento ou de ação social.",
+   "formatos": [],
+   "rascunho": null
+  },
+  {
+   "id": "p48",
+   "fonte": "Vatican News",
+   "data": "06/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "ressalva",
+   "titulo": "Apelo do Papa no Angelus: nenhuma razão justifica violência contra civis na Ucrânia; ajuda urgente a Gaza",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-apelo-angelus-guerra-ucrania-chuvas-palestinos-gaza.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Apelo do Papa pela paz. Pode entrar como uma linha no rascunho do Angelus (r36), sem post próprio, para não dar destaque político a um só conflito.",
+   "formatos": [],
+   "rascunho": null
+  },
   {
    "id": "p40",
    "fonte": "Vatican News",
@@ -2192,6 +2280,67 @@
     {
      "nome": "Instagram e Facebook",
      "html": "<p>Em 4 de dezembro de 1963, o Concílio Vaticano II aprovou o decreto Inter mirifica, sobre os meios de comunicação social. Foi dele que nasceu o Dia Mundial das Comunicações Sociais.</p>\n<p>Mais de 60 anos depois, o Papa Leão XIV retoma essas perguntas na encíclica Magnifica humanitas, sobre a inteligência artificial [A CONFIRMAR: data da encíclica]. Segundo o Vatican News, a pergunta agora é como manter a pessoa humana no centro: a verdade como bem comum, transparência, cuidado com os dados pessoais e apoio ao jornalismo sério.</p>\n<p>Para a Pascom das nossas paróquias, fica o convite: ler os dois textos e conhecer o Diretório de Comunicação da Igreja no Brasil (Documento 99 da CNBB).</p>\n<p>Com informações do Vatican News.</p>\n<p>#DioceseDeUberlândia #Pascom #ComunicaçãoNaIgreja</p>"
+    }
+   ]
+  },
+  {
+   "publicar": "08/12 (terça)",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "grupo": "Pauta do dia",
+   "id": "r36",
+   "pauta": "p44",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "06/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-advento-desejo-expectativa-esperanca-jesus.html"
+   },
+   "tipo": "Legenda para redes",
+   "prazo": "Publicar até 08/12",
+   "titulo": "Papa no Angelus: preparar o Natal é reconhecer que, ao acolher Jesus, o mundo muda",
+   "resumo": "Legenda curta sobre o Angelus do 2º Domingo do Advento, com o pedido de paz, justiça e amor.",
+   "pendencias": [
+    "Decidir se entra a linha sobre o apelo pela Ucrânia e por Gaza (pauta p48). Sem decisão, o parágrafo marcado sai.",
+    "Foto: imagem do Vatican Media com crédito, ou arte da Diocese."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>No domingo, 6 de dezembro, 2º Domingo do Advento, o Papa Leão XIV rezou o Angelus com os fiéis na Praça São Pedro.</p>\n<p>Ele lembrou que Jesus “é o princípio de uma história nova” e que preparar o Natal “significa reconhecer que, ao acolhê-Lo, o mundo muda”.</p>\n<p>O Papa pediu que, a partir do Natal, “a paz principie onde não existe” e que a justiça e o amor também comecem onde faltam. E disse que a primeira condição para acolher o Senhor é reconhecer que precisamos de Deus.</p>\n<p>[A CONFIRMAR: depois da oração, o Papa renovou o apelo pela paz na Ucrânia e pediu ajuda aos deslocados de Gaza. Manter esta linha só se o Padre JP aprovar.]</p>\n<p>Com informações do Vatican News.</p>\n<p>#DioceseDeUberlândia #PapaLeãoXIV #Advento</p>"
+    }
+   ]
+  },
+  {
+   "publicar": "08/12 (terça)",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "grupo": "Pauta do dia",
+   "id": "r37",
+   "pauta": "p45",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "07/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-doadores-arvore-presepio-natal-2026.html"
+   },
+   "tipo": "Legenda para redes e nota para o site",
+   "prazo": "Publicar até 09/12",
+   "titulo": "Papa: montar o presépio e a árvore ajuda a preservar a alma das comunidades",
+   "resumo": "Legenda e nota curta sobre o pedido do Papa para montar presépio e árvore de Natal nas casas e nas praças. Pode convidar as paróquias a mostrar os seus presépios.",
+   "pendencias": [
+    "Decidir se a Diocese convida as paróquias a enviar fotos dos presépios. Sem decisão, o parágrafo marcado sai.",
+    "Se houver fotos de presépios das paróquias: sem crianças identificáveis sem autorização dos pais.",
+    "Foto: imagem do Vatican Media com crédito, ou foto de presépio de uma paróquia nossa."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>Presépio e árvore de Natal: “não são meros elementos decorativos ou folclóricos”.</p>\n<p>Nesta segunda-feira, 7 de dezembro, o Papa Leão XIV recebeu os doadores da árvore e do presépio que enfeitam a Praça São Pedro neste Natal. Ele lembrou que esses símbolos remetem “ao cerne do mistério do Natal”: o nascimento de Jesus, Luz do mundo.</p>\n<p>E fez um convite: “Cuidar e montar esses símbolos natalinos nas casas e nas praças ajuda a preservar a alma de nossas comunidades”.</p>\n<p>Já montou o presépio na sua casa?</p>\n<p>[A CONFIRMAR: convite para as paróquias enviarem fotos dos seus presépios à Pascom da Diocese.]</p>\n<p>Com informações do Vatican News.</p>\n<p>#DioceseDeUberlândia #PapaLeãoXIV #Presépio #Natal</p>"
+    },
+    {
+     "nome": "Nota para o site",
+     "html": "<p>O Papa Leão XIV recebeu, nesta segunda-feira (7), na Sala Paulo VI, as delegações que doaram as decorações de Natal do Vaticano. No mesmo dia, o presépio e a árvore da Praça São Pedro foram inaugurados.</p>\n<p>O Papa disse que a árvore e o presépio “não são meros elementos decorativos ou folclóricos, mas sinais cristãos que remetem ao cerne do mistério do Natal”. A árvore lembra Cristo, a Árvore da Vida, e suas luzes falam de Jesus, a verdadeira luz. O presépio convida a contemplar a Encarnação e a reconhecer o rosto de Jesus nos pequenos e nos esquecidos.</p>\n<p>Ele agradeceu de modo especial aos detentos de um centro de educação carcerária e às crianças em tratamento de câncer que fizeram enfeites de argila para a árvore. E pediu que as famílias e as comunidades montem presépios e árvores nas casas e nas praças, porque isso “ajuda a preservar a alma de nossas comunidades”.</p>\n<p>[A CONFIRMAR: parágrafo sobre presépios das paróquias da Diocese, se houver.]</p>\n<p>Com informações do Vatican News.</p>"
     }
    ]
   }
@@ -25934,7 +26083,14 @@
   "r31": "2026-12-15",
   "r32": "2026-12-19",
   "p40": "2026-12-05",
-  "r34": "2026-12-05"
+  "r34": "2026-12-05",
+  "p44": "2026-12-06",
+  "r36": "2026-12-06",
+  "p45": "2026-12-07",
+  "r37": "2026-12-07",
+  "p46": "2027-05-15",
+  "p47": "2026-12-06",
+  "p48": "2026-12-06"
  },
  "eventoCal": [
   "r1",
