@@ -2,7 +2,8 @@
 // Textos de locução para a aba "Avisos na rádio" (programa NA REAL), escritos em 07/12/2026.
 // Uso único: node ferramentas/locucao-0712.js  -> grava DADOS.locucao em dados/dados.json.
 // Formato: locucao[id] = { t: texto que a Gaby lê, conv?: 1 (convite; sai do ar depois do evento), int?: [{q:'Gaby'|'Padre JotaPê', f:'...'}] (interação opcional) }.
-// Regras: só o que a fonte traz; datas com dia da semana e número (o aviso se repete em vários dias,
+// Regras: recado de paróquia sempre diz a paróquia (e a comunidade, quando for o caso: "Na Paróquia X, a Comunidade Y, no bairro Z");
+// só o que a fonte traz; datas com dia da semana e número (o aviso se repete em vários dias,
 // então nada de "amanhã" ou "hoje" no texto); sem telefone de pessoa física; sem nome de criança.
 const fs = require('fs'), path = require('path');
 const ARQ = path.join(__dirname, '..', 'dados', 'dados.json');
@@ -36,32 +37,32 @@ const L = {
   r29: { t: 'A Quase-Paróquia Imaculada Conceição, no bairro Shopping Park, completou cinco anos. Ela foi criada por Dom Paulo em 4 de dezembro de 2021. Parabéns a toda a comunidade.' },
 
   // ---- Recados paroquiais (último bloco) ----
-  r19: { t: 'Na Comunidade Santa Rosa de Lima, o tríduo em louvor à Imaculada Conceição vai até a terça-feira, dia 8. Participe.' },
-  DgkOcgbpXbo: { t: 'A Comunidade Imaculada Conceição, no bairro Pacaembu, da Paróquia Santa Rosa de Lima, faz o tríduo da padroeira, com barraquinhas. A festa da Imaculada é na terça-feira, dia 8.' },
+  r19: { t: 'Na Paróquia Santa Rosa de Lima, a Comunidade Imaculada Conceição, no bairro Pacaembu, faz o tríduo da padroeira até a terça-feira, dia 8, com missas às 19h, barraquinhas e bingo. O endereço é Rua Wilson Pantaleão de Oliveira, 38.' },
+  DgkOcgbpXbo: { t: 'Na Paróquia Santa Rosa de Lima, a Comunidade Imaculada Conceição, no bairro Pacaembu, faz o tríduo da padroeira até a terça-feira, dia 8, com missas às 19h, barraquinhas e bingo. O endereço é Rua Wilson Pantaleão de Oliveira, 38.' },
   DgbOkzyB6kB: { t: 'Na Paróquia Santa Edwiges, no Luizote de Freitas, a festa da Imaculada Conceição é na terça-feira, dia 8, com procissão às 19h e missa às 19h30. E no domingo, dia 13, tem a galinhada da Imaculada, das 10h30 às 14h, no sistema drive-thru.' },
   DgdY4iwn7t8: { t: 'A Paróquia Imaculada Conceição e São Gaspar Bertoni, no bairro Tocantins, está em novena da padroeira, com terço às 19h e missa às 19h30. A festa da Imaculada é na terça-feira, dia 8.' },
   DgZ6sqiyeoc: { t: 'Na Paróquia Nossa Senhora de Guadalupe, no bairro Laranjeiras, a novena segue até a sexta-feira, dia 11, com novena às 19h e missa às 19h30. A grande festa é no sábado, dia 12, com missas às 7h e às 19h30, na Matriz, na Avenida Iraque, 182. E tem venda de rosas na porta da igreja.' },
   DgnxQPjxzVC: { t: 'No Santuário São Judas Tadeu, no bairro Roosevelt, a Solenidade de Nossa Senhora Desatadora dos Nós é nesta segunda-feira, dia 7, às 19h. O Santuário reza toda segunda-feira a missa e o momento devocional a Nossa Senhora Desatadora dos Nós.' },
   DgoL0THpYNY: { t: 'Na Paróquia São Cristóvão, no bairro Brasil, a novena festiva de Nossa Senhora Desatadora dos Nós segue até a quarta-feira, dia 9, sempre às 19h.' },
-  Dgh3zb4kc0L: { t: 'E na segunda-feira, dia 7, durante e depois da novena, o Clube das Mães da Paróquia São Cristóvão vende artesanato feito pelas próprias integrantes.' },
+  Dgh3zb4kc0L: { t: 'E na segunda-feira, dia 7, durante e depois da novena, o Clube das Mães da Paróquia São Cristóvão, no bairro Brasil, vende artesanato feito pelas próprias integrantes.' },
   Dggt9o4SVOG: { t: 'A Paróquia São Geraldo Magela, no bairro Pampulha, está em novena de Santa Luzia, que vai até o domingo, dia 13, dia da festa. Tem quermesse de quinta-feira, dia 10, a domingo, dia 13. O convite é do pároco, Padre Ezimar.' },
   'DghnYitDA-Q': { t: 'Na Paróquia São Sebastião, no Tibery, nas missas do sábado, dia 12, e do domingo, dia 13, tem bênção das imagens do Menino Jesus. Leve a imagem do presépio da sua casa para ser abençoada.' },
-  DgiQdaKhR8J: { t: 'E no domingo, dia 13, a Paróquia São Sebastião faz a sua galinhada, das 11h às 13h30. Tem galinhada, tutu, macarronada e vinagrete, no marmitex ou para comer lá mesmo. O valor é de 20 reais, e criança a partir de 7 anos paga.' },
+  DgiQdaKhR8J: { t: 'E no domingo, dia 13, a Paróquia São Sebastião, no Tibery, faz a sua galinhada, das 11h às 13h30. Tem galinhada, tutu, macarronada e vinagrete, no marmitex ou para comer lá mesmo. O valor é de 20 reais, e criança a partir de 7 anos paga.' },
   DgduJFUpmbz: { t: 'A Paróquia Nossa Senhora das Dores, no Fundinho, convida para rezar o Rosário das Mil Ave-Marias no sábado, dia 12, às 11h30, na Matriz, na Rua Dom Barreto, 60.' },
-  Dgh7EX6BdKx: { t: 'Em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz Nossa Senhora da Abadia. A comunidade está convidada.' },
-  r31: { t: 'Em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz Nossa Senhora da Abadia. A comunidade está convidada.' },
+  Dgh7EX6BdKx: { t: 'Na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz. A comunidade está convidada.' },
+  r31: { t: 'Na Paróquia Nossa Senhora da Abadia, em Tupaciguara, o Padre Ernane celebra os 25 anos de sacerdócio na terça-feira, dia 15, às 19h, na Igreja Matriz. A comunidade está convidada.' },
   DgiTeNnhJ0P: { t: 'O Padre Ernane, da Paróquia Nossa Senhora da Abadia, em Tupaciguara, publicou uma carta de agradecimento pelo jubileu de prata. Ele agradece à Diocese de Uberlândia e a Dom Paulo. Parabéns, Padre Ernane!' },
   DgpTGZhycvH: { t: 'A Paróquia São Mateus, no Jardim Finotti, celebrou uma missa em ação de graças pelos 25 anos de sacerdócio do Padre Flávio e pelos 33 anos de sacerdócio do Padre Gilberto. Parabéns aos dois padres!' },
-  Dgn88g7gBHd: { t: 'A praça do Santuário Nossa Senhora Aparecida ganhou uma iluminação de Natal em forma do manto de Nossa Senhora. O Santuário convida todo mundo para ir lá ver de pertinho.',
+  Dgn88g7gBHd: { t: 'A praça do Santuário Diocesano Nossa Senhora Aparecida ganhou uma iluminação de Natal em forma do manto de Nossa Senhora. O Santuário convida todo mundo para ir lá ver de pertinho.',
     int: [{ q: G, f: 'Padre, já passou por lá? Dizem que está lindo à noite.' }, { q: P, f: '(resposta livre)' }] },
   DgijTdbgjx8: { t: 'A Pastoral Social do Santuário Nossa Senhora Aparecida prepara um café da manhã de Natal para as famílias assistidas, no sábado, dia 19, às 8h. Quem quiser ajudar pode doar bolos, pães de queijo, sucos e quitandas, ou ajudar a organizar e servir.' },
   r32: { t: 'A Pastoral Social do Santuário Nossa Senhora Aparecida prepara um café da manhã de Natal para as famílias assistidas, no sábado, dia 19, às 8h. Quem quiser ajudar pode doar bolos, pães de queijo, sucos e quitandas, ou ajudar a organizar e servir.' },
   Dgn5NBKToOc: { t: 'Os catequistas da Paróquia Nossa Senhora de Fátima, no bairro Martins, estiveram na missa de lançamento das novas Diretrizes Diocesanas para a Catequese, no Santuário Diocesano Nossa Senhora Aparecida.' },
-  DgmmApvmxUh: { t: 'E a Paróquia de Fátima tem 30 novos coroinhas! A paróquia celebrou a investidura das crianças e agradeceu às famílias.',
+  DgmmApvmxUh: { t: 'E a Paróquia Nossa Senhora de Fátima, no bairro Martins, tem 30 novos coroinhas! A paróquia celebrou a investidura das crianças e agradeceu às famílias.',
     int: [{ q: G, f: 'Trinta coroinhas, Padre! Que alegria ver tanta criança servindo no altar.' }, { q: P, f: '(resposta livre)' }] },
   r33: { t: 'A Paróquia São Francisco de Assis, no bairro Tubalina, faz uma campanha de Natal para arrecadar alimentos não perecíveis e panetones para famílias em situação de vulnerabilidade. As doações podem ser levadas à paróquia.' },
   DgiqL_hJwVx: { t: 'A Paróquia São Francisco de Assis, no bairro Tubalina, faz uma campanha de Natal para arrecadar alimentos não perecíveis e panetones para famílias em situação de vulnerabilidade. As doações podem ser levadas à paróquia.' },
-  DgiCgnnkapr: { t: 'A Paróquia São Francisco de Assis realizou a sua 6ª Assembleia Pastoral Paroquial, um momento de escuta, partilha e discernimento da caminhada da comunidade.' },
+  DgiCgnnkapr: { t: 'A Paróquia São Francisco de Assis, no bairro Tubalina, realizou a sua 6ª Assembleia Pastoral Paroquial, um momento de escuta, partilha e discernimento da caminhada da comunidade.' },
   DgmzwwEEaMR: { t: 'A Paróquia São João Batista, no Segismundo Pereira, também realizou a sua Assembleia Pastoral Paroquial, para escutar a comunidade e planejar a caminhada.' },
   DgaKg_ohXRM: { t: 'O grupo de jovens da Paróquia São Francisco de Assis e Santa Clara, no Umuarama, realizou o seu 12º Encontro, com missa e um almoço de partilha.' },
   DgdT33evsFw: { t: 'O Clube de Mães do Centro Sociocultural da Diocese está com o bazar de Natal até a quarta-feira, dia 9, das 14h às 18h, na Praça Doutor Duarte, 44, no Fundinho. Tem panos de prato, bonecas, chinelos e outras peças artesanais.' },

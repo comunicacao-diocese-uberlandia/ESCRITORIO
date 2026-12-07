@@ -65,6 +65,14 @@ function conferir(dados, versao, silencioso) {
   rasc.forEach(r => { if (r.pauta && /^p\d+$/.test(r.pauta) && !idsP.includes(r.pauta) && numero(r.pauta) > 32) avisos.push('Rascunho ' + r.id + ' aponta para pauta inexistente ' + r.pauta); });
   const ev = dados.eventoItem || {};
   Object.entries(ev).forEach(([k, v]) => { if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) avisos.push('eventoItem.' + k + ' fora do formato AAAA-MM-DD: ' + v); });
+  // Texto de rádio de post de paróquia precisa dizer qual é a paróquia (pedido do Padre JP, 07/12/2026):
+  // há comunidades com nome repetido (Santa Rosa de Lima, Santa Luzia...).
+  const loc = dados.locucao || {};
+  (dados.semana || []).forEach(par => (par.posts || []).forEach(x => {
+    const t = (loc[x.id] || {}).t; if (!t) return;
+    const nome = String(par.paroquia || '').replace(/^(Paróquia|Quase-Paróquia|Santuário Diocesano|Santuário)\s+/i, '');
+    if (nome && t.indexOf(nome) < 0) avisos.push('Texto de rádio de ' + x.id + ' não cita a paróquia (' + par.paroquia + ')');
+  }));
   if (!silencioso) avisos.forEach(a => console.log('Aviso: ' + a));
   return { ordemFinal, avisos };
 }
