@@ -236,3 +236,9 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 ## 24. Bloco do programa (07/12/2026, 17h05)
 - Cada aviso de rádio tem `radio.bloco`: `destaque` (meio do programa; padrão para Papa e notícias do Vatican News, CNBB e Santa Sé) ou `recados` (recados paroquiais no último bloco; padrão para o resto: paróquias, comunicados, site da Diocese, Centro e Museu). `radio.audio = true` marca "tocar o áudio do Vatican News" (padrão quando a fonte é Vatican News; conferir se a matéria tem áudio).
 - O resumão sai em dois blocos: "Meio do programa: destaques" e "Último bloco: recados paroquiais", cada um com as seções de tempo e o agrupamento por paróquia. No texto copiado, item com áudio vem com [ÁUDIO] e o link da matéria.
+
+## 25. Texto pronto para ler no NA REAL (07/12/2026, 17h26)
+- `DADOS.locucao[id] = {t, conv?, int?}`: `t` é o texto que a Gaby lê; `conv: 1` marca convite para algo com data (depois de `ev` não vai mais ao ar); `int` são falas opcionais com o Padre JotaPê, só em notícia diferente. 50 textos escritos em 07/12 por `ferramentas/locucao-0712.js` (uso único, serve de modelo).
+- Estilo: linguagem de rádio do NA REAL (humano, simples, direto, acolhedor), só o que a fonte traz, data com dia da semana e número (o aviso se repete, então nunca "hoje" ou "amanhã" no texto), sem telefone de pessoa física, sem nome de criança. Item sem dado essencial (ex.: inscrições sem dizer o evento) fica sem texto.
+- O resumão traz a abertura de cada bloco, os textos, o áudio do Vatican News marcado e, nos recados com 3 itens ou mais, um fechamento opcional com interação ("Que bom ver tantos eventos na nossa Diocese…"). Item sem texto aparece com aviso e o resumo. Textos iguais (rascunho e post de origem) saem uma vez.
+- A curadoria diária deve escrever `locucao` para todo item novo que possa ir para a rádio.

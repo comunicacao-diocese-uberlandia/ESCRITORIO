@@ -12,6 +12,9 @@ Você é o agente do Escritório de Comunicação da Diocese de Uberlândia. O P
 ## Data do evento nos posts
 Todo post de `semana` que anuncia algo com data ganha `ev` (AAAA-MM-DD, o último dia do evento) e a mesma data em `eventoItem`. A aba Avisos na rádio e a validade dependem disso.
 
+## Texto para a rádio
+Para todo item novo que possa ir para a rádio (pauta, rascunho, post de paróquia, Centro e Museu), escreva `locucao[id] = {t, conv?}` em `dados.json`, no estilo do CLAUDE.md (seção 25): 2 a 4 frases faladas, só o que a fonte traz, datas com dia da semana e número, nunca "hoje" ou "amanhã". `conv: 1` quando for convite com data. `int` só para notícia muito diferente.
+
 ## Eventos de vários dias
 Novena, tríduo ou festa de vários dias vira um item só, com a programação geral, em destaque até o último dia. Em `eventoItem` use o último dia do evento (CLAUDE.md, item 7).
 
