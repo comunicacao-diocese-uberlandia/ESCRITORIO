@@ -1,5 +1,5 @@
 {
- "dia": "07/12/2026",
+ "dia": "08/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,22 +16,22 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 07/12/2026 pela coleta das 9h36 (Brasília): 50 manchetes. Gerou as pautas p44 a p48 e os rascunhos r36 e r37. Repetidas de pautas antigas (Sínodo, famílias monoparentais, Concerto com os Pobres) ficaram de fora."
+   "nota": "Lida em 08/12/2026 pela coleta das 9h40 (Brasília). Gerou a pauta p50 (Angelus da Imaculada). Viagem à Croácia e Eslovênia e presépio do Vaticano já estavam em p45 e p46. A matéria do Angelus não pôde ser aberta (permissão de leitura não respondida)."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 07/12/2026 pela coleta: 10 matérias, quase todas artigos de bispos sobre o Advento e a Imaculada Conceição. Nada novo que mude a vida das paróquias."
+   "nota": "Lida em 08/12/2026: gerou a pauta p51 (refrão do Mês Vocacional 2027), opcional."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lido em 07/12/2026 pela coleta. Nenhuma matéria nova desde 04/12."
+   "nota": "Lido em 08/12/2026: matéria nova sobre as Diretrizes Bíblico-Catequéticas (07/12), ligada à pauta p49. Não pôde ser aberta."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Não lido em 07/12/2026: o site devolve HTTP 403 à coleta automática. Conferir à mão."
+   "nota": "Falhou em 08/12/2026 (HTTP 403). Não contornado."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
@@ -41,31 +41,40 @@
   {
    "nome": "Perfis de Instagram das paróquias",
    "estado": "ok",
-   "nota": "Lidos em 07/12/2026 pela conta do escritório no navegador do Mac do Padre JP: 37 perfis, 443 posts vistos, 153 na janela de 30/11 a 07/12. 29 posts curados. Stories e vídeos não são lidos."
+   "nota": "Lidos em 07/12/2026 pela conta do escritório no navegador do Mac do Padre JP: 37 perfis, 443 posts vistos, 153 na janela de 30/11 a 07/12. 29 posts curados. Stories e vídeos não são lidos. Em 08/12 o Instagram não foi relido (última leitura de 07/12); data antiga mantida."
   },
   {
    "nome": "Centro Sociocultural e Museu de Arte Sacra (Instagram @csd.uberlandia e @masudimg)",
    "estado": "falha",
    "nota": "NÃO relido em 07/12/2026: a leitura das 9h15 pelo navegador do Mac não gravou a coleta de hoje, e o GitHub continua bloqueado (0 de 37 perfis), pelo mesmo motivo dos perfis das paróquias. Última leitura: 05/12/2026."
+  },
+  {
+   "nome": "ACI Digital e Agência Ecclesia",
+   "estado": "falha",
+   "nota": "Falharam em 08/12/2026 (ACI sem matérias no feed; Ecclesia HTTP 403)."
+  },
+  {
+   "nome": "Canção Nova Notícias e Aleteia",
+   "estado": "ok",
+   "nota": "Lidas em 08/12/2026. Só a Canção Nova trouxe item avaliado (p52, nao)."
   }
  ],
  "pautas": [
   {
    "id": "p49",
-   "fonte": "Instagram das paróquias",
+   "fonte": "Site da Diocese",
    "data": "06/12/2026",
    "urgencia": "media",
    "prazo": "Esta semana",
    "rec": "ressalva",
    "titulo": "Diocese lançou as Diretrizes Diocesanas para a Animação Bíblico-Catequética (05/12, Santuário Aparecida)",
-   "url": "https://www.instagram.com/p/Dgn5NBKToOc/",
+   "url": "https://diocesedeuberlandia.org.br/blog/diocese-de-uberlandia-lanca-novas-diretrizes-para-a-animacao-biblico-catequetica/",
    "perguntas": [
     1,
     3
    ],
-   "porque": "A Paróquia Nossa Senhora de Fátima conta, no Instagram, que seus catequistas foram à Missa de lançamento em 05/12. Vale para a catequese de todas as paróquias. O site da Diocese não publicou nada sobre isso até 07/12. A matéria depende do texto das Diretrizes e de quem presidiu. [A CONFIRMAR] Pedir à coordenação diocesana de catequese.",
+   "porque": "O site da Diocese publicou em 07/12 a matéria \"Diocese de Uberlândia lança Novas Diretrizes para a Animação Bíblico-Catequética\" (Missa de lançamento em 05/12, às 16h). A matéria não pôde ser aberta nesta atualização. Como o site já publicou, falta só decidir se a Diocese faz um post ou carrossel. [A CONFIRMAR] Ler a matéria antes de escrever.",
    "formatos": [
-    "Matéria do site",
     "Carrossel com os pontos principais"
    ],
    "rascunho": null
@@ -787,6 +796,54 @@
    "porque": "Decretos da Causa dos Santos, sem santo ou beato brasileiro. Nenhuma das 4 perguntas é respondida.",
    "formatos": [],
    "rascunho": null
+  },
+  {
+   "formatos": [
+    "Instagram e Facebook"
+   ],
+   "rascunho": null,
+   "prazo": "08/12",
+   "id": "p50",
+   "fonte": "Vatican News",
+   "data": "08/12/2026",
+   "urgencia": "alta",
+   "rec": "ressalva",
+   "titulo": "Papa: com Maria, aprender a nos libertar daquilo que nos desumaniza (Angelus da Imaculada)",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-imaculada-conceicao-2026.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Mensagem do Papa na solenidade de hoje, ligada à Imaculada que as paróquias celebram. A matéria não pôde ser aberta nesta atualização (só título e chamada da coleta). [A CONFIRMAR] Ler o texto antes de escrever. A Diocese também pode usar a visita do Papa à Praça de Espanha (Vatican News, 08/12)."
+  },
+  {
+   "formatos": [],
+   "rascunho": null,
+   "prazo": "",
+   "id": "p51",
+   "fonte": "CNBB Nacional",
+   "data": "07/12/2026",
+   "urgencia": "baixa",
+   "rec": "opcional",
+   "titulo": "SAV-Brasil lança refrão orante para o Mês Vocacional 2027",
+   "url": "https://www.cnbb.org.br/servico-de-animacao-vocacional-do-brasil-sav-brasil-lanca-refrao-orante-para-a-celebracao-do-mes-vocacional-2027/",
+   "perguntas": [
+    3
+   ],
+   "porque": "Material para a pastoral vocacional (refrão com letra e música de Felipe Costa). A letra é texto de terceiros: citar só o título, com crédito. Sem rascunho; a matéria não foi lida."
+  },
+  {
+   "formatos": [],
+   "rascunho": null,
+   "prazo": "",
+   "id": "p52",
+   "fonte": "Canção Nova",
+   "data": "07/12/2026",
+   "urgencia": "baixa",
+   "rec": "nao",
+   "titulo": "Cardeal Scherer completa 50 anos de sacerdócio e recebe carta do Papa",
+   "url": "https://noticias.cancaonova.com/igreja/cardeal-scherer-completa-50-anos-de-sacerdocio-e-recebe-carta-do-papa/",
+   "perguntas": [],
+   "porque": "Fato de outra arquidiocese (regra 10: não é do nosso Regional). Nenhuma das 4 perguntas é respondida."
   }
  ],
  "rascunhos": [
@@ -3126,6 +3183,11 @@
   }
  ],
  "recentes": [
+  {
+   "t": "Diocese de Uberlândia lança Novas Diretrizes para a Animação Bíblico-Catequética",
+   "d": "07/12",
+   "u": "https://diocesedeuberlandia.org.br/blog/diocese-de-uberlandia-lanca-novas-diretrizes-para-a-animacao-biblico-catequetica/"
+  },
   {
    "t": "Quase-Paróquia Imaculada Conceição celebra cinco anos de sua criação",
    "d": "04/12",
@@ -26154,7 +26216,8 @@
   "DgiQdaKhR8J": "2026-12-13",
   "DgduJFUpmbz": "2026-12-12",
   "DgbQueUke2-": "2026-11-28",
-  "DgaKg_ohXRM": "2026-12-06"
+  "DgaKg_ohXRM": "2026-12-06",
+  "p50": "2026-12-08"
  },
  "eventoCal": [
   "r1",
@@ -26793,6 +26856,192 @@
    "r3": {
     "s": "descartado",
     "n": ""
+   },
+   "r19": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "todo",
+     "ini": "2026-12-07",
+     "fim": "2026-12-08"
+    }
+   },
+   "r37": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "site",
+     "igpost",
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-08",
+     "fim": "2026-12-07"
+    }
+   },
+   "r29": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-07",
+     "fim": "2026-12-07"
+    }
+   },
+   "r36": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio",
+     "site",
+     "igpost"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-10",
+     "fim": "2026-12-08",
+     "bloco": "destaque",
+     "audio": true
+    }
+   },
+   "r14": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "site",
+     "igvideo",
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-08",
+     "fim": "2026-12-08",
+     "bloco": "destaque",
+     "audio": true
+    }
+   },
+   "r10": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-08",
+     "fim": "2026-12-08",
+     "bloco": "recados",
+     "audio": false
+    }
+   },
+   "DgpTGZhycvH": {
+    "s": "aprovado",
+    "n": "",
+    "fm": []
+   },
+   "p48": {
+    "s": "descartado",
+    "n": "",
+    "fm": []
+   },
+   "Dgn88g7gBHd": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-08",
+     "fim": "2026-12-08",
+     "bloco": "destaque",
+     "audio": false
+    }
+   },
+   "r30": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-08",
+     "fim": "2026-12-08",
+     "bloco": "destaque",
+     "audio": true
+    }
+   },
+   "p47": {
+    "s": "descartado",
+    "n": "",
+    "fm": []
+   },
+   "DgdT33evsFw": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "todo",
+     "ini": "2026-12-08",
+     "fim": "2026-12-09",
+     "bloco": "recados",
+     "audio": false
+    }
+   },
+   "r31": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "todo",
+     "ini": "2026-12-11",
+     "fim": "2026-12-15",
+     "bloco": "recados",
+     "audio": false
+    }
+   },
+   "r32": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "site",
+     "radio"
+    ],
+    "radio": {
+     "freq": "alt",
+     "ini": "2026-12-08",
+     "fim": "2026-12-19",
+     "bloco": "recados",
+     "audio": false
+    }
+   },
+   "r8": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "site",
+     "igvideo",
+     "radio"
+    ],
+    "radio": {
+     "freq": "alt",
+     "ini": "2026-12-08",
+     "fim": "2026-12-13",
+     "bloco": "destaque",
+     "audio": false
+    }
    }
   },
   "ped": {},
@@ -27119,10 +27368,70 @@
    "Df8cg7KlsIx": {
     "s": "loc",
     "n": ""
+   },
+   "r19": {
+    "s": "rel",
+    "n": ""
+   },
+   "r37": {
+    "s": "rel",
+    "n": ""
+   },
+   "r29": {
+    "s": "rel",
+    "n": ""
+   },
+   "r36": {
+    "s": "rel",
+    "n": ""
+   },
+   "r14": {
+    "s": "rel",
+    "n": ""
+   },
+   "r10": {
+    "s": "rel",
+    "n": ""
+   },
+   "DgpTGZhycvH": {
+    "s": "rel",
+    "n": ""
+   },
+   "p48": {
+    "s": "no",
+    "n": ""
+   },
+   "Dgn88g7gBHd": {
+    "s": "rel",
+    "n": ""
+   },
+   "r30": {
+    "s": "rel",
+    "n": ""
+   },
+   "p47": {
+    "s": "no",
+    "n": ""
+   },
+   "DgdT33evsFw": {
+    "s": "rel",
+    "n": ""
+   },
+   "r31": {
+    "s": "rel",
+    "n": ""
+   },
+   "r32": {
+    "s": "rel",
+    "n": ""
+   },
+   "r8": {
+    "s": "rel",
+    "n": ""
    }
   },
   "v": 8,
-  "dia": "23/11/2026"
+  "dia": "08/12/2026"
  },
  "locucao": {
   "r37": {

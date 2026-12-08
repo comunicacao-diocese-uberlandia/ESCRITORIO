@@ -163,6 +163,13 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
+## 15a. Atualização de 08/12/2026 (versão 8)
+- Cabeçalho: "Notícias de 08/12/2026 · Instagram de 07/12/2026 · versão 8". Instagram não relido (leitura de 07/12 mantida).
+- Pautas novas: p50 (Angelus da Imaculada, `ressalva`), p51 (refrão do Mês Vocacional 2027, `opcional`), p52 (Scherer, `nao`). p49 agora aponta para a matéria do site. Última pauta: **p52**. Último rascunho: **r37**. Nenhum rascunho novo.
+- Falharam: Leste 2 e Agência Ecclesia (403) e ACI Digital. As matérias do Angelus e das Diretrizes não puderam ser abertas (permissão de leitura não respondida); as pautas usam só título e chamada, com [A CONFIRMAR].
+- Decisões lidas do banco do artefato: 30 marcações de João (Gaby ainda sem documento).
+- Não testado: sincronia real com duas contas.
+
 ## 15. Estado em 07/12/2026 (versão 7)
 - Economia (07/12): atualização **só em dias úteis** (segunda a sexta): os robôs do GitHub e as duas tarefas agendadas usam `1-5`. A de segunda cobre o fim de semana. Leitura do Instagram baixou de 12 para 6 posts por perfil (`LIMITE_POSTS`); perfil com 6 posts na janela sai com `teto: true`. A tarefa das 9h47 roda no Sonnet 5.5; a das 9h15 ainda está no Opus (trocar no app do Mac).
 - Cabeçalho: "Notícias e Instagram de 07/12/2026 · versão 7". Publicada à mão pelo Claude em 07/12, depois da versão 6 das 9h47.
