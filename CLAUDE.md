@@ -165,8 +165,8 @@ Ciclo de uma versão nova:
 
 ## 15a. Atualização de 08/12/2026 (versão 8)
 - Cabeçalho: "Notícias de 08/12/2026 · Instagram de 07/12/2026 · versão 8". Instagram não relido (leitura de 07/12 mantida).
-- Pautas novas: p50 (Angelus da Imaculada, `ressalva`), p51 (refrão do Mês Vocacional 2027, `opcional`), p52 (Scherer, `nao`). p49 agora aponta para a matéria do site. Última pauta: **p52**. Último rascunho: **r37**. Nenhum rascunho novo.
-- Falharam: Leste 2 e Agência Ecclesia (403) e ACI Digital. As matérias do Angelus e das Diretrizes não puderam ser abertas (permissão de leitura não respondida); as pautas usam só título e chamada, com [A CONFIRMAR].
+- Pautas novas: p50 (Angelus da Imaculada, `ressalva`), p51 (refrão do Mês Vocacional 2027, `opcional`), p52 (Scherer, `nao`). p49 agora aponta para a matéria do site. Última pauta: **p52**. Último rascunho: **r39**. Rascunhos r38 (Angelus) e r39 (Diretrizes), escritos em 09/12 depois de ler as matérias.
+- Falharam: Leste 2 e Agência Ecclesia (403) e ACI Digital. As matérias do Angelus e das Diretrizes não abriram na rodada automática (permissão de leitura sem resposta); foram lidas em 09/12 com o Padre JP presente.
 - Decisões lidas do banco do artefato: 30 marcações de João (Gaby ainda sem documento).
 - Não testado: sincronia real com duas contas.
 

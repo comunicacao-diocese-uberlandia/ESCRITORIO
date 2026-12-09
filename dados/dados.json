@@ -16,7 +16,7 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 08/12/2026 pela coleta das 9h40 (Brasília). Gerou a pauta p50 (Angelus da Imaculada). Viagem à Croácia e Eslovênia e presépio do Vaticano já estavam em p45 e p46. A matéria do Angelus não pôde ser aberta (permissão de leitura não respondida)."
+   "nota": "Lida em 08/12/2026 pela coleta das 9h40 (Brasília). Gerou a pauta p50 (Angelus da Imaculada). Viagem à Croácia e Eslovênia e presépio do Vaticano já estavam em p45 e p46. Matéria do Angelus lida em 09/12 (rascunho r38)."
   },
   {
    "nome": "CNBB Nacional",
@@ -26,7 +26,7 @@
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lido em 08/12/2026: matéria nova sobre as Diretrizes Bíblico-Catequéticas (07/12), ligada à pauta p49. Não pôde ser aberta."
+   "nota": "Lido em 08/12/2026: matéria nova sobre as Diretrizes Bíblico-Catequéticas (07/12), lida em 09/12 (rascunho r39)."
   },
   {
    "nome": "CNBB Regional Leste 2",
@@ -63,21 +63,21 @@
   {
    "id": "p49",
    "fonte": "Site da Diocese",
-   "data": "06/12/2026",
+   "data": "07/12/2026",
    "urgencia": "media",
-   "prazo": "Esta semana",
-   "rec": "ressalva",
+   "prazo": "Até 11/12",
+   "rec": "sim",
    "titulo": "Diocese lançou as Diretrizes Diocesanas para a Animação Bíblico-Catequética (05/12, Santuário Aparecida)",
    "url": "https://diocesedeuberlandia.org.br/blog/diocese-de-uberlandia-lanca-novas-diretrizes-para-a-animacao-biblico-catequetica/",
    "perguntas": [
     1,
     3
    ],
-   "porque": "O site da Diocese publicou em 07/12 a matéria \"Diocese de Uberlândia lança Novas Diretrizes para a Animação Bíblico-Catequética\" (Missa de lançamento em 05/12, às 16h). A matéria não pôde ser aberta nesta atualização. Como o site já publicou, falta só decidir se a Diocese faz um post ou carrossel. [A CONFIRMAR] Ler a matéria antes de escrever.",
+   "porque": "Matéria do site da Diocese (07/12) lida na íntegra: Missa de lançamento em 05/12, 16h, no Santuário Diocesano Nossa Senhora Aparecida, presidida pelo Padre Rafael, assessor eclesiástico da Catequese. Dom Paulo leu o texto e escreveu a carta de apresentação. Cada coordenadora de Forania recebeu uma cópia impressa. A matéria não diz onde baixar o documento, nem prazo, nem o que muda em relação às anteriores.",
    "formatos": [
     "Carrossel com os pontos principais"
    ],
-   "rascunho": null
+   "rascunho": "r39"
   },
   {
    "id": "p44",
@@ -801,19 +801,19 @@
    "formatos": [
     "Instagram e Facebook"
    ],
-   "rascunho": null,
+   "rascunho": "r38",
    "prazo": "08/12",
    "id": "p50",
    "fonte": "Vatican News",
    "data": "08/12/2026",
    "urgencia": "alta",
-   "rec": "ressalva",
+   "rec": "sim",
    "titulo": "Papa: com Maria, aprender a nos libertar daquilo que nos desumaniza (Angelus da Imaculada)",
    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-imaculada-conceicao-2026.html",
    "perguntas": [
     2
    ],
-   "porque": "Mensagem do Papa na solenidade de hoje, ligada à Imaculada que as paróquias celebram. A matéria não pôde ser aberta nesta atualização (só título e chamada da coleta). [A CONFIRMAR] Ler o texto antes de escrever. A Diocese também pode usar a visita do Papa à Praça de Espanha (Vatican News, 08/12)."
+   "porque": "Mensagem do Papa no Angelus da solenidade de hoje (08/12), ligada à festa que as paróquias celebram. Matéria lida na íntegra. Tema: Maria preservada do pecado e livre para aderir a Deus; o Papa pergunta o que torna bela a nossa humanidade e fala de libertação do que desumaniza. Tem áudio do Vatican News."
   },
   {
    "formatos": [],
@@ -2418,6 +2418,67 @@
     {
      "nome": "Nota para o site",
      "html": "<p>O Papa Leão XIV recebeu, nesta segunda-feira (7), na Sala Paulo VI, as delegações que doaram as decorações de Natal do Vaticano. No mesmo dia, o presépio e a árvore da Praça São Pedro foram inaugurados.</p>\n<p>O Papa disse que a árvore e o presépio “não são meros elementos decorativos ou folclóricos, mas sinais cristãos que remetem ao cerne do mistério do Natal”. A árvore lembra Cristo, a Árvore da Vida, e suas luzes falam de Jesus, a verdadeira luz. O presépio convida a contemplar a Encarnação e a reconhecer o rosto de Jesus nos pequenos e nos esquecidos.</p>\n<p>Ele agradeceu de modo especial aos detentos de um centro de educação carcerária e às crianças em tratamento de câncer que fizeram enfeites de argila para a árvore. E pediu que as famílias e as comunidades montem presépios e árvores nas casas e nas praças, porque isso “ajuda a preservar a alma de nossas comunidades”.</p>\n<p>[A CONFIRMAR: parágrafo sobre presépios das paróquias da Diocese, se houver.]</p>\n<p>Com informações do Vatican News.</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Pauta do dia",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "id": "r38",
+   "publicar": "09/12 (quarta)",
+   "pauta": "p50",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "08/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-imaculada-conceicao-2026.html"
+   },
+   "tipo": "Legenda para redes e nota para o site",
+   "prazo": "Publicar até 10/12",
+   "titulo": "Papa, na Imaculada: com Maria, libertar-se do que desumaniza",
+   "resumo": "Legenda e nota curta sobre o Angelus de 08/12. Liga a mensagem do Papa à festa que as paróquias celebraram.",
+   "pendencias": [
+    "Conferir o texto completo no vatican.va antes de publicar.",
+    "Foto: imagem do Vatican Media com crédito."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>Na Imaculada, o Papa Leão XIV falou da beleza de Maria: “a beleza da magnifica humanitas”.</p>\n<p>No Angelus de terça-feira, 8 de dezembro, ele lembrou que Maria foi preservada do pecado e, por isso, livre para dizer sim a Deus. E perguntou: o que torna bela a nossa humanidade? Estamos livres do que a desfigura?</p>\n<p>O Papa disse que Deus “não se cansa de oferecer a possibilidade de nos libertarmos do que desumaniza”. E pediu que, neste Advento, Maria nos ajude a abrir o coração a Cristo.</p>\n<p>Com informações do Vatican News.</p>\n<p>#DioceseDeUberlândia #PapaLeãoXIV #ImaculadaConceição #Advento</p>"
+    },
+    {
+     "nome": "Nota para o site",
+     "html": "<p>Na solenidade da Imaculada Conceição, na terça-feira, 8 de dezembro, o Papa Leão XIV rezou o Angelus com os fiéis na Praça São Pedro. Ele destacou que Maria, preservada do pecado original, foi livre para aderir à vontade de Deus.</p>\n<p>O Papa perguntou o que torna verdadeiramente bela a nossa humanidade e se estamos livres do que a desfigura. Segundo ele, Deus “não se cansa de oferecer a possibilidade de nos libertarmos do que desumaniza”. No Advento, pediu a ajuda de Maria para abrir o coração a Cristo Salvador.</p>\n<p>Com informações do Vatican News.</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Pauta do dia",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "id": "r39",
+   "publicar": "09/12 (quarta)",
+   "pauta": "p49",
+   "origem": {
+    "fonte": "Site da Diocese",
+    "data": "07/12/2026",
+    "url": "https://diocesedeuberlandia.org.br/blog/diocese-de-uberlandia-lanca-novas-diretrizes-para-a-animacao-biblico-catequetica/"
+   },
+   "tipo": "Legenda para redes",
+   "prazo": "Publicar até 11/12",
+   "titulo": "Diocese lança as Novas Diretrizes para a Animação Bíblico-Catequética",
+   "resumo": "Legenda curta sobre a Missa de lançamento de 05/12, a partir da matéria do site da Diocese.",
+   "pendencias": [
+    "[A CONFIRMAR] Onde as paróquias podem baixar ou pedir o documento. A matéria não diz.",
+    "[A CONFIRMAR] Prazo para as paróquias aplicarem as Diretrizes.",
+    "Foto: do arquivo da Diocese, sem catequizandos crianças identificáveis sem autorização dos pais."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>Diretrizes prontas! Mãos à obra!</p>\n<p>No sábado, 5 de dezembro, às 16h, a Diocese lançou as Novas Diretrizes Diocesanas para a Animação Bíblico-Catequética, na Missa no Santuário Diocesano Nossa Senhora Aparecida. A celebração foi presidida pelo Padre Rafael, assessor eclesiástico da Catequese.</p>\n<p>O texto foi reescrito com a participação das foranias e de catequistas, e propõe uma catequese de Iniciação à Vida Cristã, de inspiração catecumenal, voltada ao encontro pessoal com Jesus Cristo. Dom Paulo escreveu a carta de apresentação e pede que o documento seja lido, relido, refletido e posto em prática.</p>\n<p>Catequista, conversa com a coordenação da sua forania. [A CONFIRMAR: onde baixar o documento.]</p>\n<p>Com informações do site da Diocese.</p>\n<p>#DioceseDeUberlândia #Catequese #Diretrizes</p>"
     }
    ]
   }
@@ -26196,7 +26257,6 @@
   "p46": "2027-05-15",
   "p47": "2026-12-06",
   "p48": "2026-12-06",
-  "p49": "2026-12-05",
   "DgXpMjlBkRL": "2026-12-04",
   "DgijTdbgjx8": "2026-12-19",
   "Dgn5NBKToOc": "2026-12-05",
@@ -27699,6 +27759,12 @@
   "Dgh2w3Nx_sX": {
    "t": "A Revista Relicário, do Museu de Arte Sacra, abriu chamada de artigos para um dossiê sobre diálogo inter-religioso. Pesquisadores podem enviar textos até 31 de janeiro de 2027.",
    "conv": 1
+  },
+  "r38": {
+   "t": "Na terça-feira, dia 8 de dezembro, Solenidade da Imaculada Conceição, o Papa Leão XIV rezou o Angelus na Praça São Pedro. Ele falou da beleza de Maria e perguntou a cada um de nós o que torna bonita a nossa humanidade. O Papa lembrou que Deus não se cansa de nos oferecer a liberdade do que nos desumaniza. E pediu que, neste Advento, Maria nos ajude a abrir o coração a Cristo."
+  },
+  "r39": {
+   "t": "A Diocese de Uberlândia lançou as Novas Diretrizes para a Animação Bíblico-Catequética. A Missa de lançamento foi no sábado, dia 5 de dezembro, no Santuário Diocesano Nossa Senhora Aparecida. O texto foi reescrito com a participação das foranias e de catequistas, e Dom Paulo pede que seja lido, refletido e posto em prática. Catequista, procure a coordenação da sua forania."
   }
  },
  "temas": {
