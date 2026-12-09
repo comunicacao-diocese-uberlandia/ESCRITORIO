@@ -1,5 +1,5 @@
 {
- "dia": "08/12/2026",
+ "dia": "09/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,17 +16,17 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 08/12/2026 pela coleta das 9h40 (Brasília). Gerou a pauta p50 (Angelus da Imaculada). Viagem à Croácia e Eslovênia e presépio do Vaticano já estavam em p45 e p46. Matéria do Angelus lida em 09/12 (rascunho r38)."
+   "nota": "Lida em 09/12/2026 (coleta pedida pelo Claude às 9h55, porque o robô das 8h41 atrasou). Gerou p54, p55 e p56. Matérias não abertas: leitura de páginas sem permissão."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 08/12/2026: gerou a pauta p51 (refrão do Mês Vocacional 2027), opcional."
+   "nota": "Lida em 09/12/2026: gerou p53 (coleta da Campanha para a Evangelização, 12 e 13/12) e p57 (nao)."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lido em 08/12/2026: matéria nova sobre as Diretrizes Bíblico-Catequéticas (07/12), lida em 09/12 (rascunho r39)."
+   "nota": "Lido em 09/12/2026: matéria nova sobre as Diretrizes Bíblico-Catequéticas (07/12), lida em 09/12 (rascunho r39)."
   },
   {
    "nome": "CNBB Regional Leste 2",
@@ -56,7 +56,7 @@
   {
    "nome": "Canção Nova Notícias e Aleteia",
    "estado": "ok",
-   "nota": "Lidas em 08/12/2026. Só a Canção Nova trouxe item avaliado (p52, nao)."
+   "nota": "Lidas em 09/12/2026. Só a Canção Nova trouxe item avaliado (p52, nao)."
   }
  ],
  "pautas": [
@@ -844,6 +844,92 @@
    "url": "https://noticias.cancaonova.com/igreja/cardeal-scherer-completa-50-anos-de-sacerdocio-e-recebe-carta-do-papa/",
    "perguntas": [],
    "porque": "Fato de outra arquidiocese (regra 10: não é do nosso Regional). Nenhuma das 4 perguntas é respondida."
+  },
+  {
+   "formatos": [
+    "site",
+    "ig",
+    "radio"
+   ],
+   "rascunho": null,
+   "prazo": "11/12/2026",
+   "perguntas": [
+    1,
+    2
+   ],
+   "urgencia": "alta",
+   "id": "p53",
+   "fonte": "CNBB Nacional",
+   "data": "08/12/2026",
+   "rec": "sim",
+   "titulo": "Campanha para a Evangelização: coleta nos dias 12 e 13 de dezembro",
+   "url": "https://www.cnbb.org.br/campanha-para-a-evangelizacao-cinco-motivos-para-participar-da-coleta-dos-dias-12-e-13-de-dezembro/",
+   "porque": "A coleta acontece em todas as comunidades no fim de semana do 3º Domingo do Advento (12 e 13/12). Afeta todas as paróquias. Rascunho depois de ler a matéria (a leitura automática de páginas ficou sem permissão em 09/12)."
+  },
+  {
+   "formatos": [
+    "site",
+    "radio"
+   ],
+   "rascunho": null,
+   "prazo": "",
+   "perguntas": [
+    2
+   ],
+   "urgencia": "media",
+   "id": "p54",
+   "fonte": "Vatican News",
+   "data": "09/12/2026",
+   "rec": "sim",
+   "titulo": "Audiência Geral: Papa pede que se reze por bispos sábios e zelosos",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-geral-christus-dominus-decreto-conciliar.html",
+   "porque": "Catequese do Papa sobre os bispos, a partir do decreto conciliar Christus Dominus. Mensagem do Papa. Rascunho depois de ler a matéria (a leitura automática de páginas ficou sem permissão em 09/12)."
+  },
+  {
+   "formatos": [],
+   "rascunho": null,
+   "prazo": "",
+   "perguntas": [
+    2
+   ],
+   "urgencia": "baixa",
+   "id": "p55",
+   "fonte": "Vatican News",
+   "data": "08/12/2026",
+   "rec": "opcional",
+   "titulo": "Papa visita a 9ª Mostra Internacional 100 Presépios no Vaticano",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-visita-9-mostra-internacional-100-presepios-vaticano.html",
+   "porque": "Reforça o tema do presépio (p46 e p50). Pode entrar como nota curta."
+  },
+  {
+   "formatos": [],
+   "rascunho": null,
+   "prazo": "",
+   "perguntas": [
+    2
+   ],
+   "urgencia": "baixa",
+   "id": "p56",
+   "fonte": "Vatican News",
+   "data": "08/12/2026",
+   "rec": "opcional",
+   "titulo": "Na Praça de Espanha, a súplica de Leão XIV pelos povos que sofrem",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-praca-espanha-homenagem-imaculada-conceicao.html",
+   "porque": "Homenagem do Papa à Imaculada em Roma. Complementa o Angelus (p50)."
+  },
+  {
+   "formatos": [],
+   "rascunho": null,
+   "prazo": "",
+   "perguntas": [],
+   "urgencia": "baixa",
+   "id": "p57",
+   "fonte": "CNBB Nacional",
+   "data": "09/12/2026",
+   "rec": "nao",
+   "titulo": "Papa nomeia bispo auxiliar de Aparecida e novo arcebispo de Pelotas",
+   "url": "https://www.cnbb.org.br/papa-leao-xiv-nomeia-bispo-auxiliar-para-a-arquidiocese-de-aparecida/",
+   "porque": "Nomeações de outros regionais (regra 10). Nenhuma das 4 perguntas."
   }
  ],
  "rascunhos": [
@@ -26277,7 +26363,8 @@
   "DgduJFUpmbz": "2026-12-12",
   "DgbQueUke2-": "2026-11-28",
   "DgaKg_ohXRM": "2026-12-06",
-  "p50": "2026-12-08"
+  "p50": "2026-12-08",
+  "p53": "2026-12-13"
  },
  "eventoCal": [
   "r1",
@@ -27102,6 +27189,34 @@
      "bloco": "destaque",
      "audio": false
     }
+   },
+   "DgZ6sqiyeoc": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "todo",
+     "ini": "2026-12-08",
+     "fim": "2026-12-12",
+     "bloco": "recados",
+     "audio": false
+    }
+   },
+   "p51": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-09",
+     "fim": "2026-12-08",
+     "bloco": "destaque",
+     "audio": false
+    }
    }
   },
   "ped": {},
@@ -27488,10 +27603,18 @@
    "r8": {
     "s": "rel",
     "n": ""
+   },
+   "DgZ6sqiyeoc": {
+    "s": "rel",
+    "n": ""
+   },
+   "p51": {
+    "s": "rel",
+    "n": ""
    }
   },
   "v": 8,
-  "dia": "08/12/2026"
+  "dia": "09/12/2026"
  },
  "locucao": {
   "r37": {
@@ -27765,6 +27888,13 @@
   },
   "r39": {
    "t": "A Diocese de Uberlândia lançou as Novas Diretrizes para a Animação Bíblico-Catequética. A Missa de lançamento foi no sábado, dia 5 de dezembro, no Santuário Diocesano Nossa Senhora Aparecida. O texto foi reescrito com a participação das foranias e de catequistas, e Dom Paulo pede que seja lido, refletido e posto em prática. Catequista, procure a coordenação da sua forania."
+  },
+  "p53": {
+   "t": "Neste fim de semana, sábado, 12, e domingo, 13 de dezembro, terceiro Domingo do Advento, as comunidades católicas de todo o Brasil fazem a coleta da Campanha para a Evangelização. É a oferta que ajuda a Igreja a anunciar o Evangelho. Participe na sua comunidade.",
+   "conv": 1
+  },
+  "p54": {
+   "t": "Na Audiência Geral desta quarta-feira, 9 de dezembro, o Papa Leão XIV falou sobre os bispos e pediu que a gente reze ao Senhor por bispos sábios e zelosos. Uma boa intenção para rezar também pelo nosso bispo, Dom Paulo Francisco Machado."
   }
  },
  "temas": {

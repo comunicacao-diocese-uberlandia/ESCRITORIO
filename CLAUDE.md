@@ -163,6 +163,13 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
+## 15b. Atualização de 09/12/2026 (versão 9)
+- Cabeçalho: "Notícias de 09/12/2026 · Instagram de 07/12/2026 · versão 9". Instagram não relido (a tarefa das 9h15 no Mac não rodou: Mac sem conexão).
+- A coleta agendada do GitHub (8h41) atrasou mais de 1 hora em 08 e 09/12. Correção: `atualizar.yml` passou para 7h07 (10h07 UTC) e `prompt-atualizar.md` manda o Claude disparar a coleta (e o `instagram.yml`) e esperar, quando ela não for de hoje.
+- Pautas novas: p53 (coleta da Campanha para a Evangelização, 12 e 13/12, `sim`), p54 (Audiência Geral sobre os bispos, `sim`), p55 e p56 (`opcional`), p57 (`nao`). Sem rascunho novo: a leitura das matérias ficou sem permissão. Última pauta: **p57**. Último rascunho: **r39**.
+- Decisões: 4 marcações de João fundidas (Gaby ainda sem documento no banco).
+- Falharam: Leste 2 e Agência Ecclesia (403), ACI Digital (feed vazio). Não testado: sincronia real com duas contas.
+
 ## 15a. Atualização de 08/12/2026 (versão 8)
 - Cabeçalho: "Notícias de 08/12/2026 · Instagram de 07/12/2026 · versão 8". Instagram não relido (leitura de 07/12 mantida).
 - Pautas novas: p50 (Angelus da Imaculada, `ressalva`), p51 (refrão do Mês Vocacional 2027, `opcional`), p52 (Scherer, `nao`). p49 agora aponta para a matéria do site. Última pauta: **p52**. Último rascunho: **r39**. Rascunhos r38 (Angelus) e r39 (Diretrizes), escritos em 09/12 depois de ler as matérias.

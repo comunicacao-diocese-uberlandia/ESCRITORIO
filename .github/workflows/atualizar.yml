@@ -1,5 +1,5 @@
 # Coleta diária do escritório (pedido do Padre JP em 06/12/2026: atualizar sozinho todo dia antes das 10h).
-# Todo dia às 8h41 de Brasília (11h41 UTC) coleta manchetes e posts do Instagram e grava coleta/ultima.json no ramo dados.
+# Dias úteis às 7h07 de Brasília (10h07 UTC; antes era 8h41, mas o GitHub atrasou mais de 1 hora em 08 e 09/12) coleta manchetes e posts do Instagram e grava coleta/ultima.json no ramo dados.
 # Às 9h47 a tarefa agendada do Claude lê essa coleta, monta a versão nova e publica (ferramentas/prompt-atualizar.md).
 # O GitHub pode atrasar execuções agendadas em alguns minutos.
 name: Atualizar coleta
@@ -7,7 +7,7 @@ run-name: Coleta ${{ github.event_name == 'schedule' && 'automática' || format(
 
 on:
   schedule:
-    - cron: '41 11 * * 1-5'
+    - cron: '7 10 * * 1-5'
   workflow_dispatch:
     inputs:
       quem:
