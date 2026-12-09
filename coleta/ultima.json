@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T12:55:33.998Z",
+ "gerado": "2026-12-09T13:02:48.918Z",
  "janelaDias": 7,
  "fontes": [
   {
@@ -665,9 +665,13 @@
   }
  ],
  "instagram": {
-  "estado": "nao_rodou"
+  "estado": "falha",
+  "perfisLidos": 0,
+  "perfisTentados": 37,
+  "erro": "Nenhum perfil devolveu posts. O Instagram pode ter bloqueado o servidor do GitHub.",
+  "posts": []
  },
- "pedidoPor": "Claude",
- "execucao": "48306688109",
- "versaoNoAr": 8
+ "pedidoPor": "",
+ "execucao": "48307976781",
+ "versaoNoAr": 9
 }
