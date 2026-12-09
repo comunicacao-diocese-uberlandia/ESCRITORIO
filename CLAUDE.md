@@ -163,6 +163,11 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
+## 15c. Instagram relido à mão em 09/12/2026 (versão 10)
+- A tarefa das 9h15 disparou, mas terminou em 1 segundo: ela não está presa ao Mac (o app mostra "computador sem nome"), então roda na nuvem, onde não há navegador logado. O Padre JP precisa ligar "Exigir este computador" (Require this computer) na tarefa, no app do Mac.
+- Às 11h15 o Claude leu os 37 perfis pelo navegador do app no Mac, na conversa com o Padre JP: 108 posts na janela de 02/12 a 09/12, 0 erros. Seguiu 3 paróquias: amigosdaguadalupe, paroquiabomjesusuberlandia, capelaniajesusbompastor. Gravou no Supabase e disparou `instagram.yml`.
+- Curadoria por `ferramentas/curar-instagram-0912.js` (uso único): 6 posts novos (Concerto Natalino UFU no Santuário Aparecida 15/12; Natal Solidário da Paróquia N. S. do Carmo 20/12, na Comunidade São Francisco e Santa Clara, nome igual ao de outra paróquia; Festival de Prêmios da Santa Rita 18 a 20/12; 23 anos de sacerdócio do Pe. José Maria 13/12; 53 anos do Pe. Marcello; 26 anos do Pe. Clayton), com texto de rádio. Na escolha dos 2 posts por paróquia, evento futuro vem primeiro. Tema `jubileus` virou "Aniversários de sacerdócio".
+
 ## 15b. Atualização de 09/12/2026 (versão 9)
 - Cabeçalho: "Notícias de 09/12/2026 · Instagram de 07/12/2026 · versão 9". Instagram não relido (a tarefa das 9h15 no Mac não rodou: Mac sem conexão).
 - A coleta agendada do GitHub (8h41) atrasou mais de 1 hora em 08 e 09/12. Correção: `atualizar.yml` passou para 7h07 (10h07 UTC) e `prompt-atualizar.md` manda o Claude disparar a coleta (e o `instagram.yml`) e esperar, quando ela não for de hoje.

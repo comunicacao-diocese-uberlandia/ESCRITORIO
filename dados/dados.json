@@ -41,7 +41,7 @@
   {
    "nome": "Perfis de Instagram das paróquias",
    "estado": "ok",
-   "nota": "Lidos em 07/12/2026 pela conta do escritório no navegador do Mac do Padre JP: 37 perfis, 443 posts vistos, 153 na janela de 30/11 a 07/12. 29 posts curados. Stories e vídeos não são lidos. Em 08/12 o Instagram não foi relido (última leitura de 07/12); data antiga mantida."
+   "nota": "Lidos em 09/12/2026, às 11h, pela conta do escritório no navegador do Mac do Padre JP: 37 perfis, 222 posts vistos, 108 na janela de 02/12 a 09/12. 27 posts curados. Stories e vídeos não são lidos."
   },
   {
    "nome": "Centro Sociocultural e Museu de Arte Sacra (Instagram @csd.uberlandia e @masudimg)",
@@ -10650,12 +10650,86 @@
  ],
  "semana": [
   {
+   "slug": "nossa-senhora-do-carmo",
+   "paroquia": "Paróquia Nossa Senhora do Carmo",
+   "local": "São Jorge, Uberlândia",
+   "perfil": "padroeiradeuberlandia",
+   "seg": "8.480",
+   "lidos": 3,
+   "posts": [
+    {
+     "id": "DgsJXHvRPct",
+     "url": "https://www.instagram.com/p/DgsJXHvRPct/",
+     "tipo": "Post",
+     "data": "08/12",
+     "iso": "2026-12-08",
+     "ev": "2026-12-20",
+     "curtidas": 38,
+     "titulo": "Natal Solidário da Paróquia Nossa Senhora do Carmo para as crianças, em 20/12",
+     "resumo": "Domingo, 20/12, às 14h, na Comunidade São Francisco e Santa Clara (Rua Serra Geral, 36). Papai Noel, um brinquedo para cada criança, pipoca e algodão-doce, de graça. Ação do EAC, EJC e ECC.",
+     "site": {
+      "n": "rel",
+      "m": "Ação social que outras paróquias podem copiar. Atenção: a comunidade tem o mesmo nome de outra paróquia; dizer sempre \"da Paróquia Nossa Senhora do Carmo\"."
+     },
+     "materia": null,
+     "pend": [],
+     "ressalva": "Crianças: sem nome e sem foto sem autorização dos pais."
+    }
+   ]
+  },
+  {
+   "slug": "santa-monica",
+   "paroquia": "Paróquia Santa Mônica e Santa Elena Guerra",
+   "local": "Santa Mônica, Uberlândia",
+   "perfil": "paroquiasantamonicaudi",
+   "seg": "4.921",
+   "lidos": 4,
+   "posts": [
+    {
+     "id": "DgtShxuSh06",
+     "url": "https://www.instagram.com/p/DgtShxuSh06/",
+     "tipo": "Post",
+     "data": "08/12",
+     "iso": "2026-12-08",
+     "ev": "2026-12-13",
+     "curtidas": 115,
+     "titulo": "Missas em ação de graças pelos 23 anos de sacerdócio do Padre José Maria, em 13/12",
+     "resumo": "Domingo, 13/12: 7h na Matriz, 10h na Comunidade Nossa Senhora do Perpétuo Socorro e 18h na Comunidade Santo Agostinho.",
+     "site": {
+      "n": "rel",
+      "m": "Aniversário de sacerdócio de padre da Diocese."
+     },
+     "materia": null,
+     "pend": [],
+     "ressalva": ""
+    },
+    {
+     "id": "DgtSW5fFyOC",
+     "url": "https://www.instagram.com/p/DgtSW5fFyOC/",
+     "tipo": "Post",
+     "data": "08/12",
+     "iso": "2026-12-08",
+     "ev": "2026-12-08",
+     "curtidas": 303,
+     "titulo": "Paróquia Santa Mônica celebrou os 53 anos de vida sacerdotal do Padre Marcello",
+     "resumo": "Missa em ação de graças em 08/12, às 19h, pelos 53 anos de vida sacerdotal do Pe. Marcello Sebastiano Augello.",
+     "site": {
+      "n": "rel",
+      "m": "Aniversário de sacerdócio de padre da Diocese. Já passou: nota, sem rascunho."
+     },
+     "materia": null,
+     "pend": [],
+     "ressalva": ""
+    }
+   ]
+  },
+  {
    "slug": "sao-mateus",
    "paroquia": "Paróquia São Mateus",
    "local": "Jardim Finotti, Uberlândia",
    "perfil": "paroquiasaomateusuberlandia",
-   "seg": "4.851",
-   "lidos": 5,
+   "seg": "4.863",
+   "lidos": 4,
    "posts": [
     {
      "id": "DgpTGZhycvH",
@@ -10675,27 +10749,6 @@
       "Nome completo dos dois padres e data da Missa. [A CONFIRMAR]"
      ],
      "ressalva": ""
-    },
-    {
-     "id": "DgXpMjlBkRL",
-     "url": "https://www.instagram.com/p/DgXpMjlBkRL/",
-     "tipo": "Post",
-     "data": "30/11",
-     "iso": "2026-11-30",
-     "curtidas": 40,
-     "titulo": "Paróquia São Mateus celebra 25 anos de sacerdócio do Pe. Flávio e 33 do Pe. Gilberto",
-     "resumo": "A paróquia convida para a sexta-feira, 4 de dezembro, com o jubileu de prata do Pe. Flávio Henrique Barbosa (25 anos de sacerdócio) e os 33 anos do Pe. Gilberto. Os ingressos saem na secretaria e com a comissão de eventos, e o objetivo é ajudar a construir o futuro da Comunidade Santo Antônio. Um segundo post convida para a Santa Missa em ação de graças, sem data na legenda.",
-     "site": {
-      "n": "rel",
-      "m": "Jubileu de sacerdote da Diocese. Vale nota curta de parabéns e convite."
-     },
-     "materia": null,
-     "pend": [
-      "Tipo de evento, horário e local.",
-      "Dia e horário da Santa Missa em ação de graças."
-     ],
-     "ressalva": "O evento foi em 04/12 e já passou. Não copiar os telefones da comissão de eventos.",
-     "ev": "2026-12-04"
     }
    ]
   },
@@ -10705,25 +10758,24 @@
    "local": "Nossa Sra. Aparecida, Uberlândia",
    "perfil": "santuarioaparecida_udi",
    "seg": "32K",
-   "lidos": 3,
+   "lidos": 6,
    "posts": [
     {
-     "id": "Dgn88g7gBHd",
-     "url": "https://www.instagram.com/p/Dgn88g7gBHd/",
+     "id": "DgqSzzpAhuz",
+     "url": "https://www.instagram.com/p/DgqSzzpAhuz/",
      "tipo": "Post",
-     "data": "06/12",
-     "iso": "2026-12-06",
-     "curtidas": 1098,
-     "titulo": "Praça do Santuário Aparecida ganha iluminação de Natal em forma do manto de Nossa Senhora",
-     "resumo": "O Santuário mostra a escultura iluminada que forma o manto de Nossa Senhora na praça e convida a comunidade a visitar.",
+     "data": "07/12",
+     "iso": "2026-12-07",
+     "ev": "2026-12-15",
+     "curtidas": 206,
+     "titulo": "Concerto Natalino com o Coral da UFU no Santuário Aparecida, em 15/12",
+     "resumo": "Terça-feira, 15/12, das 20h às 21h, no Santuário. Canções natalinas e músicas variadas. Entrada gratuita.",
      "site": {
       "n": "rel",
-      "m": "Fato que a imprensa local cobriria. Post com mais curtidas da semana."
+      "m": "Evento aberto à cidade, que a imprensa local cobriria."
      },
      "materia": null,
-     "pend": [
-      "Horário em que a iluminação fica acesa e até quando. [A CONFIRMAR]"
-     ],
+     "pend": [],
      "ressalva": ""
     },
     {
@@ -10754,8 +10806,8 @@
    "paroquia": "Paróquia Nossa Senhora de Fátima",
    "local": "Martins, Uberlândia",
    "perfil": "paroquiadefatima.udi",
-   "seg": "3.708",
-   "lidos": 9,
+   "seg": "3.720",
+   "lidos": 5,
    "posts": [
     {
      "id": "Dgn5NBKToOc",
@@ -10802,7 +10854,7 @@
    "paroquia": "Paróquia Nossa Senhora da Abadia",
    "local": "Centro, Tupaciguara",
    "perfil": "paroquianossasenhoradaabadia",
-   "seg": "2.666",
+   "seg": "2.671",
    "lidos": 2,
    "posts": [
     {
@@ -10852,8 +10904,8 @@
    "paroquia": "Paróquia São Francisco de Assis",
    "local": "Tubalina, Uberlândia",
    "perfil": "paroquiasaofrancisco.udi",
-   "seg": "4.565",
-   "lidos": 8,
+   "seg": "4.577",
+   "lidos": 3,
    "posts": [
     {
      "id": "DgiqL_hJwVx",
@@ -10902,7 +10954,7 @@
    "local": "Luizote de Freitas, Uberlândia",
    "perfil": "paroquiasantaedwigesuberlandia",
    "seg": "7.262",
-   "lidos": 12,
+   "lidos": 6,
    "posts": [
     {
      "id": "Dgh4QMYKKIH",
@@ -10921,27 +10973,6 @@
      "pend": [],
      "ressalva": "",
      "ev": "2026-12-04"
-    },
-    {
-     "id": "DgbOkzyB6kB",
-     "url": "https://www.instagram.com/p/DgbOkzyB6kB/",
-     "tipo": "Post",
-     "data": "01/12",
-     "iso": "2026-12-01",
-     "curtidas": 49,
-     "titulo": "Santa Edwiges celebra o tríduo e a festa da Imaculada, com galinhada em 13/12",
-     "resumo": "Tríduo de 05 a 07/12: 05/12 missa às 18h com bênção das famílias; 06/12 missa às 18h com bênção dos trabalhadores e dos jovens, sem missas na Matriz às 18h e às 19h30; 07/12 missa às 19h30 com bênção das imagens, da água e dos objetos de devoção. Em 08/12, procissão às 19h e missa às 19h30. A galinhada da Imaculada é em 13/12, das 10h30 às 14h, em sistema drive-thru.",
-     "site": {
-      "n": "loc",
-      "m": "Festa de uma paróquia. Só local."
-     },
-     "materia": null,
-     "pend": [
-      "Local do tríduo: a legenda só cita a Matriz para avisar que não haverá missas nela em 06/12. [A CONFIRMAR]",
-      "Valor e retirada da galinhada. [A CONFIRMAR]"
-     ],
-     "ressalva": "",
-     "ev": "2026-12-13"
     }
    ]
   },
@@ -10950,8 +10981,8 @@
    "paroquia": "Paróquia Imaculada Conceição e São Gaspar Bertoni",
    "local": "Tocantins, Uberlândia",
    "perfil": "imaculada.saogasparbertoni",
-   "seg": "1.132",
-   "lidos": 11,
+   "seg": "1.147",
+   "lidos": 6,
    "posts": [
     {
      "id": "DgdY4iwn7t8",
@@ -10976,30 +11007,97 @@
    ]
   },
   {
-   "slug": "nossa-senhora-de-guadalupe",
-   "paroquia": "Paróquia Nossa Senhora de Guadalupe",
-   "local": "Laranjeiras, Uberlândia",
-   "perfil": "amigosdaguadalupe",
-   "seg": "12K",
-   "lidos": 12,
+   "slug": "nossa-senhora-das-dores",
+   "paroquia": "Paróquia Nossa Senhora das Dores",
+   "local": "Fundinho, Uberlândia",
+   "perfil": "paroquiansdasdoresudi",
+   "seg": "14K",
+   "lidos": 3,
    "posts": [
     {
-     "id": "DgZ6sqiyeoc",
-     "url": "https://www.instagram.com/p/DgZ6sqiyeoc/",
+     "id": "DgduJFUpmbz",
+     "url": "https://www.instagram.com/p/DgduJFUpmbz/",
      "tipo": "Post",
-     "data": "01/12",
-     "iso": "2026-12-01",
-     "curtidas": 248,
-     "titulo": "Novena e festa de Nossa Senhora de Guadalupe, de 03 a 12/12",
-     "resumo": "O post de 01/12 convida para a novena, que abre em 03/12, com novena às 19h e missa às 19h30. A programação geral está no post de 12/11: novena e missa de 03 a 11/12 e grande festa em 12/12, às 7h e às 19h30, na Matriz (Av. Iraque, 182, Laranjeiras). Há venda de rosas na porta da igreja.",
+     "data": "02/12",
+     "iso": "2026-12-02",
+     "curtidas": 20,
+     "titulo": "Nossa Senhora das Dores convida para o Rosário das Mil Ave-Marias, em 12/12",
+     "resumo": "Convite para rezar o Rosário das Mil Ave-Marias no dia 12/12/2026, às 11h30, na Matriz (R. Dom Barreto, 60, Fundinho).",
      "site": {
-      "n": "rel",
-      "m": "Festa de padroeira de paróquia da Diocese. Vale divulgar a programação geral."
+      "n": "loc",
+      "m": "Convite de uma paróquia. Só local."
      },
      "materia": null,
      "pend": [],
-     "ressalva": "O perfil @amigosdaguadalupe pode não ser o oficial da paróquia. [A CONFIRMAR]",
+     "ressalva": "",
      "ev": "2026-12-12"
+    },
+    {
+     "id": "Dgq4pImpQ2z",
+     "url": "https://www.instagram.com/p/Dgq4pImpQ2z/",
+     "tipo": "Post",
+     "data": "07/12",
+     "iso": "2026-12-07",
+     "ev": "2026-12-07",
+     "curtidas": 284,
+     "titulo": "Paróquia Nossa Senhora das Dores agradece os 26 anos de sacerdócio do Padre Clayton",
+     "resumo": "Mensagem da comunidade pelo aniversário sacerdotal do pároco, em 07/12.",
+     "site": {
+      "n": "rel",
+      "m": "Aniversário de sacerdócio de padre da Diocese. Já passou: nota, sem rascunho."
+     },
+     "materia": null,
+     "pend": [],
+     "ressalva": ""
+    }
+   ]
+  },
+  {
+   "slug": "santa-rita-de-cassia",
+   "paroquia": "Paróquia Santa Rita de Cássia",
+   "local": "Jardim Canaã, Uberlândia",
+   "perfil": "paroquiasantaritadecassiaudi",
+   "seg": "5.455",
+   "lidos": 5,
+   "posts": [
+    {
+     "id": "DgqWlsiS14k",
+     "url": "https://www.instagram.com/reel/DgqWlsiS14k/",
+     "tipo": "Reel",
+     "data": "07/12",
+     "iso": "2026-12-07",
+     "ev": "2026-12-20",
+     "curtidas": 52,
+     "titulo": "Festival de Prêmios da Paróquia Santa Rita de Cássia, de 18 a 20/12",
+     "resumo": "Três noites, a partir das 18h, com shows ao vivo, barracas, comidas típicas e sorteio de prêmios (1º prêmio de R$ 10.000).",
+     "site": {
+      "n": "loc",
+      "m": "Festa de uma paróquia."
+     },
+     "materia": null,
+     "pend": [
+      "Endereço do festival. [A CONFIRMAR]"
+     ],
+     "ressalva": ""
+    },
+    {
+     "id": "DgdG5_PhuoM",
+     "url": "https://www.instagram.com/reel/DgdG5_PhuoM/",
+     "tipo": "Reel",
+     "data": "02/12",
+     "iso": "2026-12-02",
+     "curtidas": 61,
+     "titulo": "Santa Rita de Cássia pede ajuda para divulgar o Festival de Prêmios",
+     "resumo": "O pároco pede que os paroquianos compartilhem a arte nos Stories e no WhatsApp para divulgar o Festival de Prêmios. A legenda não traz data nem local.",
+     "site": {
+      "n": "loc",
+      "m": "Pedido de divulgação de festa. Só local."
+     },
+     "materia": null,
+     "pend": [
+      "Data e local do festival. [A CONFIRMAR]"
+     ],
+     "ressalva": ""
     }
    ]
   },
@@ -11009,7 +11107,7 @@
    "local": "Roosevelt, Uberlândia",
    "perfil": "saojudasudi",
    "seg": "18K",
-   "lidos": 8,
+   "lidos": 4,
    "posts": [
     {
      "id": "DgnxQPjxzVC",
@@ -11030,24 +11128,6 @@
      ],
      "ressalva": "",
      "ev": "2026-12-07"
-    },
-    {
-     "id": "DgY33Y2BpX-",
-     "url": "https://www.instagram.com/reel/DgY33Y2BpX-/",
-     "tipo": "Reel",
-     "data": "30/11",
-     "iso": "2026-11-30",
-     "curtidas": 426,
-     "titulo": "Festa de Nossa Senhora Desatadora dos Nós será em 7 de dezembro, no Santuário São Judas Tadeu",
-     "resumo": "O Santuário reza toda segunda-feira a Missa e o Momento Devocional a Nossa Senhora Desatadora dos Nós e anuncia a festa para 7/12, às 19h.",
-     "site": {
-      "n": "loc",
-      "m": "Festa de um santuário. Só local."
-     },
-     "materia": null,
-     "pend": [],
-     "ressalva": "",
-     "ev": "2026-12-07"
     }
    ]
   },
@@ -11056,8 +11136,8 @@
    "paroquia": "Paróquia São Cristóvão",
    "local": "Brasil, Uberlândia",
    "perfil": "saocristovaoudi",
-   "seg": "5.316",
-   "lidos": 7,
+   "seg": "5.376",
+   "lidos": 3,
    "posts": [
     {
      "id": "DgoL0THpYNY",
@@ -11106,8 +11186,8 @@
    "paroquia": "Paróquia São João Batista",
    "local": "Segismundo Pereira, Uberlândia",
    "perfil": "psjb.udi",
-   "seg": "2.531",
-   "lidos": 3,
+   "seg": "2.539",
+   "lidos": 5,
    "posts": [
     {
      "id": "DgmzwwEEaMR",
@@ -11154,8 +11234,8 @@
    "paroquia": "Paróquia Santa Rosa de Lima",
    "local": "Santa Rosa, Uberlândia",
    "perfil": "santarosaudi",
-   "seg": "2.084",
-   "lidos": 7,
+   "seg": "2.089",
+   "lidos": 5,
    "posts": [
     {
      "id": "DgkOcgbpXbo",
@@ -11184,8 +11264,8 @@
    "paroquia": "Paróquia São Geraldo Magela",
    "local": "Pampulha, Uberlândia",
    "perfil": "paroquiasaogeraldoudi",
-   "seg": "1.827",
-   "lidos": 10,
+   "seg": "1.849",
+   "lidos": 4,
    "posts": [
     {
      "id": "Dggt9o4SVOG",
@@ -11206,24 +11286,6 @@
      ],
      "ressalva": "",
      "ev": "2026-12-13"
-    },
-    {
-     "id": "DgbK_LmJeTc",
-     "url": "https://www.instagram.com/p/DgbK_LmJeTc/",
-     "tipo": "Post",
-     "data": "01/12",
-     "iso": "2026-12-01",
-     "curtidas": 41,
-     "titulo": "São Geraldo Magela destaca o envio dos agentes da Pastoral Judiciária",
-     "resumo": "A paróquia lembra que seus agentes fizeram o curso de formação e foram enviados na missa de 17/11, na Matriz de São Francisco de Assis, presidida por Dom Paulo e concelebrada pelo Pe. Douglas da Costa Nunes, coordenador diocesano.",
-     "site": {
-      "n": "loc",
-      "m": "Já coberto pelo rascunho r3 (Pastoral Judiciária)."
-     },
-     "materia": null,
-     "pend": [],
-     "ressalva": "",
-     "ev": "2026-11-17"
     }
    ]
   },
@@ -11232,8 +11294,8 @@
    "paroquia": "Paróquia São Sebastião",
    "local": "Tibery, Uberlândia",
    "perfil": "paroquiasaosebastiaoudia",
-   "seg": "5.196",
-   "lidos": 7,
+   "seg": "5.212",
+   "lidos": 5,
    "posts": [
     {
      "id": "DghnYitDA-Q",
@@ -11274,111 +11336,6 @@
      "ev": "2026-12-13"
     }
    ]
-  },
-  {
-   "slug": "nossa-senhora-das-dores",
-   "paroquia": "Paróquia Nossa Senhora das Dores",
-   "local": "Fundinho, Uberlândia",
-   "perfil": "paroquiansdasdoresudi",
-   "seg": "14K",
-   "lidos": 9,
-   "posts": [
-    {
-     "id": "DgduJFUpmbz",
-     "url": "https://www.instagram.com/p/DgduJFUpmbz/",
-     "tipo": "Post",
-     "data": "02/12",
-     "iso": "2026-12-02",
-     "curtidas": 20,
-     "titulo": "Nossa Senhora das Dores convida para o Rosário das Mil Ave-Marias, em 12/12",
-     "resumo": "Convite para rezar o Rosário das Mil Ave-Marias no dia 12/12/2026, às 11h30, na Matriz (R. Dom Barreto, 60, Fundinho).",
-     "site": {
-      "n": "loc",
-      "m": "Convite de uma paróquia. Só local."
-     },
-     "materia": null,
-     "pend": [],
-     "ressalva": "",
-     "ev": "2026-12-12"
-    },
-    {
-     "id": "DgbQueUke2-",
-     "url": "https://www.instagram.com/p/DgbQueUke2-/",
-     "tipo": "Post",
-     "data": "01/12",
-     "iso": "2026-12-01",
-     "curtidas": 250,
-     "titulo": "Nossa Senhora das Dores apresenta as turmas da Primeira Eucaristia",
-     "resumo": "A paróquia apresenta as duas turmas que celebraram a Primeira Eucaristia em 28/11 e deseja que continuem próximas de Jesus em cada Missa.",
-     "site": {
-      "n": "loc",
-      "m": "Sacramento de uma paróquia. Só local."
-     },
-     "materia": null,
-     "pend": [],
-     "ressalva": "Crianças: sem nome nem foto sem autorização dos pais.",
-     "ev": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "slug": "santa-rita-de-cassia",
-   "paroquia": "Paróquia Santa Rita de Cássia",
-   "local": "Jardim Canaã, Uberlândia",
-   "perfil": "paroquiasantaritadecassiaudi",
-   "seg": "5.448",
-   "lidos": 7,
-   "posts": [
-    {
-     "id": "DgdG5_PhuoM",
-     "url": "https://www.instagram.com/reel/DgdG5_PhuoM/",
-     "tipo": "Reel",
-     "data": "02/12",
-     "iso": "2026-12-02",
-     "curtidas": 61,
-     "titulo": "Santa Rita de Cássia pede ajuda para divulgar o Festival de Prêmios",
-     "resumo": "O pároco pede que os paroquianos compartilhem a arte nos Stories e no WhatsApp para divulgar o Festival de Prêmios. A legenda não traz data nem local.",
-     "site": {
-      "n": "loc",
-      "m": "Pedido de divulgação de festa. Só local."
-     },
-     "materia": null,
-     "pend": [
-      "Data e local do festival. [A CONFIRMAR]"
-     ],
-     "ressalva": ""
-    }
-   ]
-  },
-  {
-   "slug": "sao-francisco-de-assis-e-santa-clara",
-   "paroquia": "Paróquia São Francisco de Assis e Santa Clara",
-   "local": "Umuarama, Uberlândia",
-   "perfil": "paroquiasfranciscoestaclara",
-   "seg": "1.364",
-   "lidos": 4,
-   "posts": [
-    {
-     "id": "DgaKg_ohXRM",
-     "url": "https://www.instagram.com/p/DgaKg_ohXRM/",
-     "tipo": "Post",
-     "data": "01/12",
-     "iso": "2026-12-01",
-     "curtidas": 13,
-     "titulo": "Jovens da Paróquia São Francisco de Assis e Santa Clara fazem o 12º Encontro",
-     "resumo": "O grupo de jovens convida para o 12º Encontro: missa com os jovens no sábado, 5/12, às 18h, e almoço e partilha no domingo, 6/12, depois da missa das 9h30. Local: comunidade matriz, Av. Levino de Souza, 2110, Umuarama.",
-     "site": {
-      "n": "loc",
-      "m": "Encontro de um grupo de jovens de uma paróquia. Cabe como aviso, sem matéria."
-     },
-     "materia": null,
-     "pend": [
-      "Se o almoço tem inscrição ou valor."
-     ],
-     "ressalva": "",
-     "ev": "2026-12-06"
-    }
-   ]
   }
  ],
  "semanaSem": [
@@ -11403,10 +11360,6 @@
    "perfil": "sagradafamiliaudi"
   },
   {
-   "paroquia": "Paróquia Nossa Senhora da Abadia",
-   "perfil": "abadiadopatrimonio"
-  },
-  {
    "paroquia": "Paróquia Nossa Senhora das Graças da Medalha Milagrosa",
    "perfil": "medalhamilagrosaudi"
   },
@@ -11415,16 +11368,12 @@
    "perfil": "paroquiasantanaindi"
   },
   {
-   "paroquia": "Paróquia Senhor Bom Jesus da Cana Verde",
-   "perfil": "senhorbomjesusmatriz"
-  },
-  {
-   "paroquia": "Paróquia Santa Mônica e Santa Elena Guerra",
-   "perfil": "paroquiasantamonicaudi"
-  },
-  {
    "paroquia": "Capelania Jesus Bom Pastor",
    "perfil": "capelaniajesusbompastor"
+  },
+  {
+   "paroquia": "Paróquia Nossa Senhora das Graças",
+   "perfil": "paroquiansragracasipanema"
   },
   {
    "paroquia": "Paróquia Bom Jesus",
@@ -11433,18 +11382,340 @@
  ],
  "semanaOutros": [
   {
-   "perfil": "amigosdaguadalupe",
-   "data": "07/12",
-   "url": "https://www.instagram.com/p/DgpVBO3yTMm/",
+   "perfil": "psjb.udi",
+   "data": "09/12",
+   "url": "https://www.instagram.com/p/DguYIJOEXZQ/",
    "tipo": "Post",
-   "texto": "🌹 Hoje é o quinto dia da nossa Novena em honra a Nossa Senhora de Guadalupe! Nesta noite, teremos a alegria d…"
+   "texto": "Dia 08/12 celebramos aquela que foi escolhida por Deus para ser a Mãe de Jesus. Maria, Imaculada desde sua con…"
   },
   {
    "perfil": "amigosdaguadalupe",
-   "data": "07/12",
-   "url": "https://www.instagram.com/reel/Dgo84V2BnAf/",
+   "data": "09/12",
+   "url": "https://www.instagram.com/reel/Dguqse4ydxY/",
    "tipo": "Reel",
-   "texto": "🌹5º dia da Novena de Nossa Senhora de Guadalupe! Hoje, 07 de dezembro, nossa comunidade se reuniu em mais uma…"
+   "texto": "🌹Entre o céu e a terra, o incenso se eleva como sinal da nossa oração. Cada fumaça que sobe recorda que nossa…"
+  },
+  {
+   "perfil": "amigosdaguadalupe",
+   "data": "09/12",
+   "url": "https://www.instagram.com/reel/DgubE9SBd6X/",
+   "tipo": "Reel",
+   "texto": "🌹 Esperamos por você e sua familia hoje às 19h para a Novena e às 19h30 para a Santa Missa. 📍Comunidade Matr…"
+  },
+  {
+   "perfil": "paroquiasaopedroudi",
+   "data": "09/12",
+   "url": "https://www.instagram.com/p/DgtkHOmFFFO/",
+   "tipo": "Post",
+   "texto": "09 de dezembro de 2026 Evangelho (Mt 11,28-30) Naquele tempo, tomou Jesus a palavra e disse: 28 \"Vinde a mim t…"
+  },
+  {
+   "perfil": "santuarioabadiaudia",
+   "data": "09/12",
+   "url": "https://www.instagram.com/p/DguaA-wm3cg/",
+   "tipo": "Post",
+   "texto": "Sem legenda lida"
+  },
+  {
+   "perfil": "paroquiadefatima.udi",
+   "data": "09/12",
+   "url": "https://www.instagram.com/p/DguLS7em5h-/",
+   "tipo": "Post",
+   "texto": "Ontem celebramos a Santa Missa em honra ao Imaculado Coração, presidida pelo Frei José Ricardo, OFM. Agradecem…"
+  },
+  {
+   "perfil": "paroquiansdasdoresudi",
+   "data": "09/12",
+   "url": "https://www.instagram.com/reel/Dgt_g1FJmSd/",
+   "tipo": "Reel",
+   "texto": "Meditação da palavra de Deus 🗓️ 09/12/2026 🎤 Por Padre Hudson ⛪ Paróquia Nossa Sra. Das Dores - Diocese de U…"
+  },
+  {
+   "perfil": "paroquiasaogeraldoudi",
+   "data": "09/12",
+   "url": "https://www.instagram.com/p/DgurDIUpVy3/",
+   "tipo": "Post",
+   "texto": "No dia 5 de dezembro aconteceu a Missa de Lançamento das Novas Diretrizes Diocesanas para a Animação Bíblico-C…"
+  },
+  {
+   "perfil": "paroquiasantamonicaudi",
+   "data": "09/12",
+   "url": "https://www.instagram.com/p/Dgutvq3yH8x/",
+   "tipo": "Post",
+   "texto": "A Paróquia Santa Mônica e Santa Elena Guerra convida você e sua família para celebrar essa data tão especial! …"
+  },
+  {
+   "perfil": "imaculada.saogasparbertoni",
+   "data": "09/12",
+   "url": "https://www.instagram.com/p/DgufWVYRc_T/",
+   "tipo": "Post",
+   "texto": "Solenidade da Imaculada Conceição e encerramento da nossa festa. Na noite de ontem, 8 de dezembro, celebramos …"
+  },
+  {
+   "perfil": "paroquiasantaedwigesuberlandia",
+   "data": "09/12",
+   "url": "https://www.instagram.com/reel/DguxAP0KJXc/",
+   "tipo": "Reel",
+   "texto": "Procissão Luminosa com Nossa Senhora Imaculada Conceição"
+  },
+  {
+   "perfil": "paroquiasantaedwigesuberlandia",
+   "data": "09/12",
+   "url": "https://www.instagram.com/p/DgtnlT8TMJB/",
+   "tipo": "Post",
+   "texto": "Bom dia, caros irmãos e irmãs. Paz de Cristo. Evangelho do Dia 09 de dezembro | Quarta-feira | 2° Semana do Ad…"
+  },
+  {
+   "perfil": "saojudasudi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/Dgtcfl2IjQv/",
+   "tipo": "Reel",
+   "texto": "🌽💛 ÚLTIMAS BROAS DE FUBÁ DO ANO! Atenção! Amanhã, dia 9 de dezembro, teremos as últimas broas de fubá do Pad…"
+  },
+  {
+   "perfil": "saojudasudi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgtQf3JCKpv/",
+   "tipo": "Post",
+   "texto": "Celebrar a Imaculada Conceição é contemplar a beleza da graça de Deus agindo desde o primeiro instante da exis…"
+  },
+  {
+   "perfil": "saojudasudi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/Dgrr4J3HK9b/",
+   "tipo": "Post",
+   "texto": "\"Toda bela és, ó Maria, e a mancha original não está em ti.\" (Cântico dos Cânticos 4, 7) Desde o primeiro inst…"
+  },
+  {
+   "perfil": "santarosaudi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/Dgr5X9KA0ir/",
+   "tipo": "Post",
+   "texto": "💙🌹 HOJE CELEBRAMOS O ENCERRAMENTO DA FESTA EM LOUVOR À IMACULADA CONCEIÇÃO! 🌹💙 Foram dias de fé, oração, d…"
+  },
+  {
+   "perfil": "amigosdaguadalupe",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgtGuKjy5X5/",
+   "tipo": "Post",
+   "texto": "🌹 7º DIA DA NOVENA Somos convidados a viver mais um momento de fé, oração e devoção à nossa Mãe Santíssima. \ud83d…"
+  },
+  {
+   "perfil": "amigosdaguadalupe",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/DgtVI_SS8jP/",
+   "tipo": "Reel",
+   "texto": "🌹Mais uma noite de fé, oração e devoção em nossa Novena em honra a Nossa Senhora de Guadalupe! Hoje, tivemos …"
+  },
+  {
+   "perfil": "amigosdaguadalupe",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/DgtDJJsysX9/",
+   "tipo": "Reel",
+   "texto": "🌹Quando uma mãe confia seus filhos aos cuidados de Nossa Senhora, a esperança se renova! Hoje, compartilhamos…"
+  },
+  {
+   "perfil": "amigosdaguadalupe",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgrzOmHyNpf/",
+   "tipo": "Post",
+   "texto": "🌹 6º DIA DA NOVENA Nesta terça-feira, 08 de dezembro, somos convidados a viver mais um momento de fé, oração …"
+  },
+  {
+   "perfil": "abadiadopatrimonio",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgtFEZnFW0s/",
+   "tipo": "Post",
+   "texto": "A Camerata Antiga de Uberlândia agradece a cada pessoa que esteve presente na noite de 12 de outubro e transfo…"
+  },
+  {
+   "perfil": "paroquiasaopedroudi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgsIaRKlhg9/",
+   "tipo": "Post",
+   "texto": "Hoje, Solenidade da Imaculada Conceição de Maria, esperamos por você para celebrarmos juntos este dia especial…"
+  },
+  {
+   "perfil": "paroquiasaopedroudi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/Dgq_UC6EldD/",
+   "tipo": "Post",
+   "texto": "08 de dezembro de 2026 Evangelho (Lc 1,26-38) Naquele tempo, 26 no sexto mês, o anjo Gabriel foi enviado por D…"
+  },
+  {
+   "perfil": "paroquiadefatima.udi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgrkrqJzH4B/",
+   "tipo": "Post",
+   "texto": "Hoje, 08 de dezembro, a Igreja celebra a Solenidade da Imaculada Conceição da Bem-Aventurada Virgem Maria. Cel…"
+  },
+  {
+   "perfil": "senhorbomjesusmatriz",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/Dgs2Jk7tLYv/",
+   "tipo": "Post",
+   "texto": "🤍 8 de dezembro | Nossa Senhora da Imaculada Conceição de Maria Hoje celebramos Maria, aquela que, por uma gr…"
+  },
+  {
+   "perfil": "paroquiasaogeraldoudi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/DgsRv43D-gj/",
+   "tipo": "Reel",
+   "texto": "Novembro também foi tempo de celebrar o amor e a aliança no Casamento Comunitário. Quão abençoado foi esse mom…"
+  },
+  {
+   "perfil": "santuarioaparecida_udi",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgsD93pAp6k/",
+   "tipo": "Post",
+   "texto": "IMACULADA CONCEIÇÃO 🙏🏼 A Igreja celebra hoje (8) a Imaculada Conceição da Bem-aventurada Virgem Maria. O dog…"
+  },
+  {
+   "perfil": "paroquiasantaisabeludia",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgsG0ogsglH/",
+   "tipo": "Post",
+   "texto": "🌹 08 de dezembro | Solenidade da Imaculada Conceição 🩵 Hoje celebramos Maria, concebida sem a mancha do peca…"
+  },
+  {
+   "perfil": "paroquiasaosebastiaoudia",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/Dgs0UMmlXB9/",
+   "tipo": "Post",
+   "texto": "COMUNICADO PAROQUIAL! Fraternalmente, Frei Lázaro de Freitas,OFMCap. (Pároco) Frei Jean Gregory, OFMCap. (Vigá…"
+  },
+  {
+   "perfil": "paroquiasaosebastiaoudia",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgsODVNlaxt/",
+   "tipo": "Post",
+   "texto": "8 de dezembro — Solenidade da Imaculada Conceição Você sabia que Maria foi concebida sem pecado — antes mesmo …"
+  },
+  {
+   "perfil": "imaculada.saogasparbertoni",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/DgsL97Hx4OA/",
+   "tipo": "Reel",
+   "texto": "Se você pudesse definir Nossa Senhora em uma palavra, qual seria? Neste dia 8 de dezembro, celebramos com aleg…"
+  },
+  {
+   "perfil": "imaculada.saogasparbertoni",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/DgsCP75xr9I/",
+   "tipo": "Reel",
+   "texto": "9º dia da Novena em Louvor à Nossa Senhora Imaculada Conceição. Ainda sobre a noite abençoada desta segunda-fe…"
+  },
+  {
+   "perfil": "imaculada.saogasparbertoni",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/Dgr1vuAxDQB/",
+   "tipo": "Post",
+   "texto": "9º Dia da Novena em Louvor à Nossa Senhora Imaculada Conceição Com o tema “Com Maria, em família, somos enviad…"
+  },
+  {
+   "perfil": "imaculada.saogasparbertoni",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/Dgr1i20lrM1/",
+   "tipo": "Post",
+   "texto": "Nono dia da Novena em Louvor à Imaculada Conceição! Com Maria, em família, somos enviados a evangelizar, fazen…"
+  },
+  {
+   "perfil": "imaculada.saogasparbertoni",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/DgrvI_JR21d/",
+   "tipo": "Reel",
+   "texto": "8º dia da Novena em Louvor à Nossa Senhora Imaculada Conceição. Ainda sobre a noite abençoada deste domingo, m…"
+  },
+  {
+   "perfil": "paroquiasenhoramaedoshomens",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/DgtVQvXhY4A/",
+   "tipo": "Reel",
+   "texto": "✨ FESTA EM LOUVOR A NOSSA SENHORA DA IMACULADA CONCEIÇÃO 💙🙏 No dia 08 de dezembro, o Bairro Bagaginha se une…"
+  },
+  {
+   "perfil": "paroquiasenhoramaedoshomens",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/Dgr1P3FxLbH/",
+   "tipo": "Post",
+   "texto": "🙏 08 de dezembro | Dia de Nossa Senhora da Imaculada Conceição 💙 Hoje celebramos aquela que, pela graça de D…"
+  },
+  {
+   "perfil": "paroquiadecristoreiuberlandia",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgsmNruBdnU/",
+   "tipo": "Post",
+   "texto": "SOLENIDADE DA IMACULADA CONCEIÇÃO DA BEM-AVENTURADA VIRGEM MARIA 💙 A Igreja celebra hoje um dos grandes privi…"
+  },
+  {
+   "perfil": "paroquiasantaedwigesuberlandia",
+   "data": "08/12",
+   "url": "https://www.instagram.com/reel/DgtOayFjrfP/",
+   "tipo": "Reel",
+   "texto": "Solenidade da Imaculada Conceição da Bem-aventurada Virgem Maria Preside a Celebração Padre Fabio Mendes"
+  },
+  {
+   "perfil": "paroquiasantaedwigesuberlandia",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgseE5UFWGU/",
+   "tipo": "Post",
+   "texto": "Sem legenda lida"
+  },
+  {
+   "perfil": "paroquiasantaedwigesuberlandia",
+   "data": "08/12",
+   "url": "https://www.instagram.com/p/DgrCw3zhvi1/",
+   "tipo": "Post",
+   "texto": "Bom dia, caros irmãos e irmãs. Paz de Cristo. Evangelho do Dia 08 de dezembro | Terça-feira | Solenidade da Im…"
+  },
+  {
+   "perfil": "psjb.udi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/Dgq3lefg7T-/",
+   "tipo": "Post",
+   "texto": "Sem legenda lida"
+  },
+  {
+   "perfil": "saojudasudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/Dgq1zuYiJgg/",
+   "tipo": "Post",
+   "texto": "Uma noite marcada pela fé, devoção e amor a nossa mãe ! Vivemos hoje mais um momento devocional em honra a Nos…"
+  },
+  {
+   "perfil": "santarosaudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/Dgpc4JagACT/",
+   "tipo": "Post",
+   "texto": "💙🌹 HOJE É O 3º DIA DA FESTA EM LOUVOR À IMACULADA CONCEIÇÃO! 🌹💙 Seguimos nossa caminhada de fé e devoção, …"
+  },
+  {
+   "perfil": "saocristovaoudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/Dgq_NmSo1N7/",
+   "tipo": "Post",
+   "texto": "O carinho que se transforma em arte! 💙 Durante nossa festa, o Clube das Mães esteve com uma linda exposição e…"
+  },
+  {
+   "perfil": "saocristovaoudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/Dgq-74Sozrx/",
+   "tipo": "Post",
+   "texto": "3º Dia do Tríduo em honra a Nossa Senhora Desatadora dos Nós ✨ Vivemos mais uma noite de oração, fé e esperanç…"
+  },
+  {
+   "perfil": "saocristovaoudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/DgqCpgSJtYe/",
+   "tipo": "Post",
+   "texto": "Hoje é dia de Novena! ✨ Convidamos você e sua família para mais um encontro da Novena de Nossa Senhora Desatad…"
+  },
+  {
+   "perfil": "paroquiasaopedroudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/DgqXJ-APYu8/",
+   "tipo": "Post",
+   "texto": "Ontem tivemos o sorteio da nossa moto e o sorteado e sortudo foi o Marcelo. 👏🏻 Parabéns, Marcelo! Você contr…"
   },
   {
    "perfil": "paroquiasaopedroudi",
@@ -11461,18 +11732,102 @@
    "texto": "Sem legenda lida"
   },
   {
+   "perfil": "padroeiradeuberlandia",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/DgqqWlgDWNn/",
+   "tipo": "Post",
+   "texto": "Um pouco dos momentos vividos em nossa comunidade no 2º Domingo do Advento! Em diferentes celebrações, estivem…"
+  },
+  {
    "perfil": "paroquiansdasdoresudi",
    "data": "07/12",
-   "url": "https://www.instagram.com/reel/Dgo17IcJccz/",
+   "url": "https://www.instagram.com/p/Dgq5GSmJ8bN/",
+   "tipo": "Post",
+   "texto": "Neste 8 de dezembro, celebramos a Solenidade da Imaculada Conceição de Nossa Senhora. Maria, preservada do pec…"
+  },
+  {
+   "perfil": "paroquiasaogeraldoudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/reel/DgpmBt8lPAY/",
    "tipo": "Reel",
-   "texto": "Meditação da palavra de Deus 🗓️ 07/12/2026 🎤 Por Padre Hudson ⛪ Paróquia Nossa Sra. Das Dores - Diocese de U…"
+   "texto": "No tempo do Advento, somos convidados a preparar o coração e a construir o Natal nos pequenos gestos de amor, …"
+  },
+  {
+   "perfil": "paroquiasantamonicaudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/Dgpob88SW2r/",
+   "tipo": "Post",
+   "texto": "🙏✨ 53 anos de uma vida dedicada a Deus e à missão de servir! Uma história marcada pela fé, pelo amor ao próxi…"
+  },
+  {
+   "perfil": "santuarioaparecida_udi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/reel/Dgq_F4PtZQ9/",
+   "tipo": "Reel",
+   "texto": "“Acaso não sabeis? Eu sou da Imaculada.” 🥹 Mais do que uma frase, essa é uma declaração de amor, confiança e …"
+  },
+  {
+   "perfil": "paroquiasantaisabeludia",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/DgqkA7-EV47/",
+   "tipo": "Post",
+   "texto": "2º Domingo do Advento: preparar o caminho para o Senhor 🕯️💜 Ontem, em nossa comunidade, acendemos a segunda …"
+  },
+  {
+   "perfil": "paroquiasaofrancisco.udi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/DgqepEFnbaw/",
+   "tipo": "Post",
+   "texto": "Convidamos você a participar conosco da Hora da Graça. Confira nossa programação e venha viver esse momento de…"
+  },
+  {
+   "perfil": "paroquiasaofrancisco.udi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/DgpRhN9RC_c/",
+   "tipo": "Post",
+   "texto": "Neste dia 08 de dezembro, celebramos a Solenidade da Imaculada Conceição da Bem-Aventurada Virgem Maria, um di…"
+  },
+  {
+   "perfil": "paroquiasaomateusuberlandia",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/Dgqi6HlyFHP/",
+   "tipo": "Post",
+   "texto": "Compromisso de terça feira, dia 08 de dezembro: Santa Missa ❤️‍🔥 SOLENIDADE DA IMACULADA CONCEIÇÃO DE NOSSA S…"
+  },
+  {
+   "perfil": "paroquiasaomateusuberlandia",
+   "data": "07/12",
+   "url": "https://www.instagram.com/reel/DgqBHGtMm_7/",
+   "tipo": "Reel",
+   "texto": "Que noite especial no Baile da Paróquia São Mateus, em prol da construção da Comunidade Santo Antônio! ⛪✨ Eu e…"
+  },
+  {
+   "perfil": "paroquiasenhoramaedoshomens",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/DgpyfkCxmg4/",
+   "tipo": "Post",
+   "texto": "✨ PROGRAMAÇÃO DA SEMANA | PARÓQUIA NOSSA SENHORA MÃE DOS HOMENS 🙏💜 Uma semana de fé, oração e devoção! Convi…"
+  },
+  {
+   "perfil": "paroquiasantaritadecassiaudi",
+   "data": "07/12",
+   "url": "https://www.instagram.com/reel/DgpbXQOR_oe/",
+   "tipo": "Reel",
+   "texto": "🎉 VEM AÍ O FESTIVAL DE PRÊMIOS DA PARÓQUIA SANTA RITA DE CÁSSIA! 🎉 Prepare a família e venha viver três dias…"
+  },
+  {
+   "perfil": "paroquiadecristoreiuberlandia",
+   "data": "07/12",
+   "url": "https://www.instagram.com/p/DgqtZANBt7N/",
+   "tipo": "Post",
+   "texto": "22 ANOS DE AMOR E TOTALIDADE ❤️🌹 Há vocações que se tornam presença marcante na vida de tantas pessoas. Uma v…"
   },
   {
    "perfil": "paroquiasantaedwigesuberlandia",
    "data": "07/12",
-   "url": "https://www.instagram.com/p/Dgod_nGByqV/",
+   "url": "https://www.instagram.com/p/Dgq3ysGBjib/",
    "tipo": "Post",
-   "texto": "Bom dia, caros irmãos e irmãs. Paz de Cristo. Evangelho do Dia 07 de dezembro | Segunda-feira| Memória de Sant…"
+   "texto": "💙 *Com Maria Imaculada, aprendemos a amar e servir! Hoje, 08 de dezembro, nossa Igreja se reveste de alegria …"
   },
   {
    "perfil": "psjb.udi",
@@ -11482,39 +11837,11 @@
    "texto": "Estamos celebrando o segundo Domingo do Advento, novo ano litúrgico tempo de preparação para o Natal. Queremos…"
   },
   {
-   "perfil": "saojudasudi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/Dgnx1sGkaf1/",
-   "tipo": "Post",
-   "texto": "Seguimos nossa caminhada rumo ao Natal do Senhor e hoje acendemos a segunda vela da nossa Coroa do Advento! A …"
-  },
-  {
-   "perfil": "saojudasudi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgnhByLstzY/",
-   "tipo": "Post",
-   "texto": "🎄✨ CONVITE ESPECIAL – NOVENA DE NATAL ✨🎄 O Natal está chegando, e queremos preparar nossos corações para aco…"
-  },
-  {
    "perfil": "santarosaudi",
    "data": "06/12",
    "url": "https://www.instagram.com/p/Dgmxm0kEQU0/",
    "tipo": "Post",
    "texto": ".💙🌹 HOJE É O 2º DIA DO TRÍDUO EM LOUVOR À IMACULADA CONCEIÇÃO! 🌹💙 Nossa caminhada de fé continua! Com o co…"
-  },
-  {
-   "perfil": "saocristovaoudi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgoFpPZJlDZ/",
-   "tipo": "Post",
-   "texto": "🕊️ PREPARAÇÃO PARA O BATISMO | PAIS E PADRINHOS O Batismo é o primeiro passo da vida cristã! Para ajudar pais…"
-  },
-  {
-   "perfil": "saocristovaoudi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/Dgm9id7Ebpp/",
-   "tipo": "Post",
-   "texto": "1º dia do tríduo em honra a Nossa Senhora Desatadora dos Nós. 🕊️ Entregamos cada nó da nossa vida à intercess…"
   },
   {
    "perfil": "psvicentedepaulo",
@@ -11529,27 +11856,6 @@
    "url": "https://www.instagram.com/p/DgnJPZTlnaJ/",
    "tipo": "Post",
    "texto": "💜🕯️ 2º DOMINGO DO ADVENTO | PREPARAI O CAMINHO DO SENHOR! Neste Segundo Domingo do Advento, somos convidados…"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "06/12",
-   "url": "https://www.instagram.com/reel/DgoKSn_y-iR/",
-   "tipo": "Reel",
-   "texto": "Uma palavra que toca o coração e renova a nossa fé! No encontro com Deus, somos convidados a refletir, fortale…"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "06/12",
-   "url": "https://www.instagram.com/reel/DgnJnDTyE4z/",
-   "tipo": "Reel",
-   "texto": "Cada testemunho é uma prova de que o amor e a intercessão de Nossa Senhora continuam presentes em nossas vidas…"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/Dgm9e8kyYs5/",
-   "tipo": "Post",
-   "texto": "🌹 Hoje é o sexto dia da nossa Novena em honra a Nossa Senhora de Guadalupe! Nesta noite, teremos a alegria de…"
   },
   {
    "perfil": "paroquiasaopedroudi",
@@ -11594,27 +11900,6 @@
    "texto": "Na próxima terça-feira, dia 8 de dezembro, celebramos a Solenidade da Imaculada Conceição de Nossa Senhora, um…"
   },
   {
-   "perfil": "paroquiadefatima.udi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgmnibAm0eg/",
-   "tipo": "Post",
-   "texto": "A alegria de servir a Deus começa nos pequenos gestos! Nossa paróquia se alegra em ver tantas crianças dizendo…"
-  },
-  {
-   "perfil": "paroquiadefatima.udi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgmnK9SmxoY/",
-   "tipo": "Post",
-   "texto": "Cada criança que se aproxima do altar traz consigo uma história, uma família e uma caminhada de fé que está ap…"
-  },
-  {
-   "perfil": "paroquiadefatima.udi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/reel/Dgmbf49B94V/",
-   "tipo": "Reel",
-   "texto": "Hoje nossa comunidade paroquial viveu uma grande bênção: 30 crianças foram investidas como coroinhas na Paróqu…"
-  },
-  {
    "perfil": "padroeiradeuberlandia",
    "data": "06/12",
    "url": "https://www.instagram.com/reel/Dgme7VNSOCK/",
@@ -11622,25 +11907,11 @@
    "texto": "2º DOMINGO DO ADVENTO | PREPARAI O CAMINHO DO SENHOR! Neste segundo domingo, somos convidados à conversão e a …"
   },
   {
-   "perfil": "paroquiansdasdoresudi",
+   "perfil": "santuarioaparecida_udi",
    "data": "06/12",
-   "url": "https://www.instagram.com/p/DgoSInnpKM2/",
+   "url": "https://www.instagram.com/p/Dgn88g7gBHd/",
    "tipo": "Post",
-   "texto": "O CSJ convida você e sua família para “Noite Feliz – o musical de Natal”! Às vésperas do Natal, vamos nos reun…"
-  },
-  {
-   "perfil": "paroquiansdasdoresudi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgnEE3lkU0U/",
-   "tipo": "Post",
-   "texto": "Que gesto de amor posso oferecer a Jesus hoje? Nesta segunda semana do Advento, seguimos juntos na preparação …"
-  },
-  {
-   "perfil": "paroquiasaogeraldoudi",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/Dgm4DzBSOBI/",
-   "tipo": "Post",
-   "texto": "A verdadeira Paz do Advento começa por dentro. ​Neste 2º Domingo do Advento, o convite de João Batista é simpl…"
+   "texto": "ILUMINAÇÃO ESPECIAL 😍 A praça de nosso Santuário ganhou uma iluminação pra lá de especial. Formando o manto d…"
   },
   {
    "perfil": "paroquiasantaisabeludia",
@@ -11671,13 +11942,6 @@
    "texto": "💜 2º DOMINGO DO ADVENTO — APLAINAI OS CAMINHOS DO SENHOR ‘Preparai o caminho do Senhor, endireitai suas estra…"
   },
   {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgoGt38H0f9/",
-   "tipo": "Post",
-   "texto": "Oitavo dia da Novena em Louvor à Imaculada Conceição! Com Maria, somos convidados a praticar a justiça social …"
-  },
-  {
    "perfil": "paroquiasfranciscoestaclara",
    "data": "06/12",
    "url": "https://www.instagram.com/p/DgoCHT4DVm4/",
@@ -11692,179 +11956,11 @@
    "texto": "1º Domingo do Advento No domingo último, foi dado início a um novo Ano Litúrgico e à nossa caminhada de prepar…"
   },
   {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "06/12",
-   "url": "https://www.instagram.com/reel/Dgn7RYOj-ns/",
-   "tipo": "Reel",
-   "texto": "2° Dia do Tríduo Preparatório para a Solenidade de Nossa Senhora Imaculada Conceição."
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgnspfsBws1/",
-   "tipo": "Post",
-   "texto": "💙 Maria, Mãe Imaculada, ensina-nos a caminhar sempre mais perto de Jesus! 🙏🏻 Nesta segunda-feira, 07 de dez…"
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "06/12",
-   "url": "https://www.instagram.com/reel/DgnlLNBvb5l/",
-   "tipo": "Reel",
-   "texto": "Missa com as crianças neste Tempo do Advento."
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgnibK6Fcfg/",
-   "tipo": "Post",
-   "texto": "🕯️💜 2º Domingo do Advento – Preparai o caminho do Senhor! Nossa comunidade se reuniu neste domingo para cele…"
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/Dgnc-xglbem/",
-   "tipo": "Post",
-   "texto": "Sem legenda lida"
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "06/12",
-   "url": "https://www.instagram.com/reel/DgmLGdRgsCN/",
-   "tipo": "Reel",
-   "texto": "Um momento especial de confraternização, marcado pela alegria, união e gratidão a Deus pelo dom da vida de nos…"
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "06/12",
-   "url": "https://www.instagram.com/p/DgmIjn7B7hN/",
-   "tipo": "Post",
-   "texto": "💙 Maria, Mãe Imaculada, ensina-nos a caminhar sempre mais perto de Jesus! 🙏🏻 Neste Domingo, 06 de dezembro,…"
-  },
-  {
-   "perfil": "saojudasudi",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DglMd1BpHm5/",
-   "tipo": "Post",
-   "texto": "Seguimos nossa caminhada rumo ao Natal do Senhor e hoje acendemos a segunda vela da nossa Coroa do Advento! A …"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "05/12",
-   "url": "https://www.instagram.com/reel/Dglqeh8S_pr/",
-   "tipo": "Reel",
-   "texto": "Uma palavra que toca o coração, fortalece a fé e nos aproxima ainda mais de Deus! 🌹 Hoje, durante nossa noven…"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "05/12",
-   "url": "https://www.instagram.com/reel/DgknBVhS3Ve/",
-   "tipo": "Reel",
-   "texto": "🌹Existem milagres que transformam a nossa vida e nos fazem enxergar o quanto Deus é bom! Hoje, a Letícia e o …"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "05/12",
-   "url": "https://www.instagram.com/reel/Dgj3z6ah_lp/",
-   "tipo": "Reel",
-   "texto": "🌹 Com o coração cheio de fé e devoção, hoje 5 de dezembro, estaremos juntos no 3° dia da nossa novena em honr…"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgkB16_Srcb/",
-   "tipo": "Post",
-   "texto": "🌹 Com o coração cheio de fé e devoção, hoje 5 de dezembro, estaremos juntos no 3° dia da nossa novena em honr…"
-  },
-  {
-   "perfil": "paroquiasaopedroudi",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgkT1-WiJ2R/",
-   "tipo": "Post",
-   "texto": "🌹 Salve, Regina, Mater misericordiae, vita, dulcedo, et spes nostra, salve. Ad te clamamus, exsules filii Eva…"
-  },
-  {
-   "perfil": "paroquiasaopedroudi",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgjQ45CiPUw/",
-   "tipo": "Post",
-   "texto": "05 de dezembro de 2026 Evangelho (Mt 9,35-10,1.6-8) Naquele tempo, 35 Jesus percorria todas as cidades e povoa…"
-  },
-  {
-   "perfil": "paroquiadefatima.udi",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/Dgl1OaEuhlh/",
-   "tipo": "Post",
-   "texto": "Hoje, 30 crianças deram um passo especial em sua caminhada de fé, assumindo com carinho o serviço ao altar com…"
-  },
-  {
-   "perfil": "paroquiadefatima.udi",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgkU5MrThxU/",
-   "tipo": "Post",
-   "texto": "Convidamos toda a comunidade paroquial para celebrar conosco a Solenidade da Imaculada Conceição de Nossa Senh…"
-  },
-  {
-   "perfil": "paroquiasaogeraldoudi",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgkPcnDSdJH/",
-   "tipo": "Post",
-   "texto": "Ei, você é nosso convidado especial! Até o dia 13 de dezembro, venha viver dias de fé, alegria e confraterniza…"
-  },
-  {
    "perfil": "santuarioaparecida_udi",
    "data": "05/12",
    "url": "https://www.instagram.com/p/DgkSWJXkShO/",
    "tipo": "Post",
    "texto": "PROGRAMAÇÃO DO ADVENTO, NATAL E ANO NOVO 🙏🏼 Nesse ano teremos uma programação especial para todo Tempo do Ad…"
-  },
-  {
-   "perfil": "paroquiasaofrancisco.udi",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgkS_6TxjOq/",
-   "tipo": "Post",
-   "texto": "Se liga na nossa programação! 🤩 Está imperdível né?! ❤️‍🔥 Traga sua família e participe conosco, vem viver e…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "05/12",
-   "url": "https://www.instagram.com/reel/DglqAFANjtC/",
-   "tipo": "Reel",
-   "texto": "7º dia da Novena em Louvor à Nossa Senhora Imaculada Conceição. Ainda sobre a noite abençoada deste sábado, ma…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/Dglkm_mtM1g/",
-   "tipo": "Post",
-   "texto": "7º Dia da Novena em Louvor à Nossa Senhora Imaculada Conceição Com o tema “Com Maria, somos convidados a viver…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgkTD4_Fsm-/",
-   "tipo": "Post",
-   "texto": "Sétimo dia da Novena em Louvor à Imaculada Conceição! Com Maria, somos convidados a viver como Igreja de irmão…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "05/12",
-   "url": "https://www.instagram.com/reel/Dgj5xHfxgAN/",
-   "tipo": "Reel",
-   "texto": "6º dia da Novena em Louvor à Nossa Senhora Imaculada Conceição. Ainda sobre a noite abençoada de sexta-feira, …"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/Dgj5bl2RBzW/",
-   "tipo": "Post",
-   "texto": "6º dia da Novena em Louvor à Nossa Senhora Imaculada Conceição. Com o tema “Com Maria, praticamos a piedade po…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/Dgj5CEelmZd/",
-   "tipo": "Post",
-   "texto": "Sexto dia da Novena em Louvor à Imaculada Conceição! Com Maria, somos convidados a vivenciar a piedade popular…"
   },
   {
    "perfil": "paroquiasaomateusuberlandia",
@@ -11888,34 +11984,6 @@
    "texto": "Solenidade da Imaculada Conceição da Bem-aventurada Virgem Maria 🌷 No próximo dia 08 de dezembro, em meio à e…"
   },
   {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/Dglp311lfGK/",
-   "tipo": "Post",
-   "texto": "Uma noite de fé, amor e gratidão! Registramos alguns momentos da Santa Missa em Louvor ao Sagrado Coração de J…"
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DglaX08BWMT/",
-   "tipo": "Post",
-   "texto": "Olá, irmãos e irmãs em Cristo! Como um pastor que apascenta seu rebanho e nos carrega em seu colo, o Senhor qu…"
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "05/12",
-   "url": "https://www.instagram.com/reel/DglXnjJD_SE/",
-   "tipo": "Reel",
-   "texto": "1° Dia do Tríduo Preparatório para a Solenidade de Nossa Senhora Imaculada Conceição."
-  },
-  {
-   "perfil": "paroquiasantaedwigesuberlandia",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgjUVroiudj/",
-   "tipo": "Post",
-   "texto": "Bom dia, caros irmãos e irmãs. Paz de Cristo. Evangelho do Dia 05 de dezembro | Sabado-feira| 1° Semana do Adv…"
-  },
-  {
    "perfil": "santarosaudi",
    "data": "04/12",
    "url": "https://www.instagram.com/p/DghlnrPAgdf/",
@@ -11923,144 +11991,11 @@
    "texto": "💙✨ É TEMPO DE FESTA E DE DEVOÇÃO À IMACULADA CONCEIÇÃO! ✨💙 Com muita alegria e fé, convidamos toda a comunid…"
   },
   {
-   "perfil": "amigosdaguadalupe",
-   "data": "04/12",
-   "url": "https://www.instagram.com/reel/Dgi_sdjSy5T/",
-   "tipo": "Reel",
-   "texto": "🌹A fé que nos une e a devoção que nos fortalece! Em mais um dia da nossa Novena em honra a Nossa Senhora de G…"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "04/12",
-   "url": "https://www.instagram.com/reel/DginqqBh4j0/",
-   "tipo": "Reel",
-   "texto": "🌹A presença de Maria que transforma vidas! Neste depoimento, uma paroquiana compartilha um pouco sobre a impo…"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "04/12",
-   "url": "https://www.instagram.com/reel/DghOZNkhhg-/",
-   "tipo": "Reel",
-   "texto": "🌹 Com o coração cheio de fé e devoção, hoje 4 de dezembro, estaremos juntos no 2° dia da nossa novena em honr…"
-  },
-  {
-   "perfil": "paroquiasaopedroudi",
-   "data": "04/12",
-   "url": "https://www.instagram.com/p/DghutCxobii/",
-   "tipo": "Post",
-   "texto": "04 de dezembro de 2026 Evangelho (Mt 9,27-31) Naquele tempo, 27 partindo Jesus, dois cegos o seguiram, gritand…"
-  },
-  {
-   "perfil": "paroquiasaogeraldoudi",
-   "data": "04/12",
-   "url": "https://www.instagram.com/p/Dghlm5ayqPK/",
-   "tipo": "Post",
-   "texto": "Com grande alegria iniciamos nossa Novena em honra Santa Luzia - 1° dia - 04/12 sexta-feira Começa com o terço…"
-  },
-  {
-   "perfil": "paroquiasaofrancisco.udi",
-   "data": "04/12",
-   "url": "https://www.instagram.com/reel/DgioIQgudTG/",
-   "tipo": "Reel",
-   "texto": "AMANHÃ é o nosso LOUVAI FEST e o nosso pároco @douglasc_nunes tem um convite especial para você! ❤️‍🔥 Prepare…"
-  },
-  {
-   "perfil": "paroquiasaofrancisco.udi",
-   "data": "04/12",
-   "url": "https://www.instagram.com/reel/DgiMetAO3J1/",
-   "tipo": "Reel",
-   "texto": "FALTA 1 diaaaa!!! ❤️‍🔥❤️‍🔥❤️‍🔥 É amanhã o nosso Louvai Fest! Participe conosco a partir das 14h na Paróquia…"
-  },
-  {
-   "perfil": "paroquiasaofrancisco.udi",
-   "data": "04/12",
-   "url": "https://www.instagram.com/p/DgiJyK4kTiZ/",
-   "tipo": "Post",
-   "texto": "Iniciamos um novo Ano Litúrgico com o coração cheio de esperança! No 1º Domingo do Advento, somos convidados a…"
-  },
-  {
-   "perfil": "paroquiasaofrancisco.udi",
-   "data": "04/12",
-   "url": "https://www.instagram.com/p/DgiJEHdEePF/",
-   "tipo": "Post",
-   "texto": "Um novo caminho de fé começa! ❤️ Na Santa Missa do 1º Domingo do Advento, acolhemos com alegria nossas criança…"
-  },
-  {
-   "perfil": "paroquiasaofrancisco.udi",
-   "data": "04/12",
-   "url": "https://www.instagram.com/p/DgiD90mEd1i/",
-   "tipo": "Post",
-   "texto": "Iniciamos um novo Ano Litúrgico com o coração cheio de esperança! No 1º Domingo do Advento, somos convidados a…"
-  },
-  {
    "perfil": "paroquiasaosebastiaoudia",
    "data": "04/12",
-   "url": "https://www.instagram.com/reel/Dghhm_DsGA6/",
-   "tipo": "Reel",
-   "texto": "Sem legenda lida"
-  },
-  {
-   "perfil": "paroquiasaosebastiaoudia",
-   "data": "04/12",
-   "url": "https://www.instagram.com/p/DghlxboDGdv/",
+   "url": "https://www.instagram.com/p/DghpGGEjEYO/",
    "tipo": "Post",
-   "texto": "⭐ SHOW DE PRÊMIOS — SÃO SEBASTIÃO ⭐ Dia 14/01, às 22h30, na Festa de São Sebastião! 🙏 Deslize e veja os prêmi…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "04/12",
-   "url": "https://www.instagram.com/reel/DgjLk-jtolU/",
-   "tipo": "Reel",
-   "texto": "5º dia da Novena em Louvor à Nossa Senhora Imaculada Conceição. Ainda sobre a noite abençoada de quinta feira,…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "04/12",
-   "url": "https://www.instagram.com/p/DghnkKqx-4D/",
-   "tipo": "Post",
-   "texto": "5º dia da Novena em Louvor à Nossa Senhora Imaculada Conceição. Com o tema “Com Maria, levamos o Terço e a Bíb…"
-  },
-  {
-   "perfil": "santarosaudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/p/DgfsWeTg4RL/",
-   "tipo": "Post",
-   "texto": "💙🌹 É AMANHÃ! FALTA APENAS 1 DIA! O nosso encontro de fé e devoção está chegando! 🙏✨ Amanhã estaremos reunid…"
-  },
-  {
-   "perfil": "paroquiasaopedroudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/p/DgeIiL3lZ1X/",
-   "tipo": "Post",
-   "texto": "03 de dezembro de 2026 Evangelho (Mt 7,21.24-27) Naquele tempo, disse Jesus aos seus discípulos: 21 \"Nem todo …"
-  },
-  {
-   "perfil": "paroquiansdasdoresudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/p/Dgf-7h-JW8p/",
-   "tipo": "Post",
-   "texto": "Convidamos toda a comunidade para celebrar conosco a Missa Votiva ao Sagrado Coração de Jesus. Vamos nos unir …"
-  },
-  {
-   "perfil": "paroquiansdasdoresudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/reel/Dge9VazB_4s/",
-   "tipo": "Reel",
-   "texto": "Meditação da palavra de Deus 🗓️ 03/12/2026 🎤 Por Padre Hudson ⛪ Paróquia Nossa Sra. Das Dores - Diocese de U…"
-  },
-  {
-   "perfil": "paroquiasaogeraldoudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/reel/DggE3AFPtWy/",
-   "tipo": "Reel",
-   "texto": "Um momento inesquecível de novembro: a Primeira Eucaristia das nossas crianças e jovens. A Primeira Eucaristia…"
-  },
-  {
-   "perfil": "paroquiasaogeraldoudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/p/Dge3W7JiME3/",
-   "tipo": "Post",
-   "texto": "Servir com amor é deixar que Deus fale através da vida. Hoje, 03 de dezembro, louvamos a Deus pelos 4 anos de …"
+   "texto": "⭐ Horários de Missa no Natal ⭐ Celebre o Natal, a memória da encarnação de Jesus com a gente! 🙏 📅 24/12 — 19…"
   },
   {
    "perfil": "paroquiasantaisabeludia",
@@ -12068,27 +12003,6 @@
    "url": "https://www.instagram.com/p/DgfWQOrMVgo/",
    "tipo": "Post",
    "texto": "Hoje celebramos com alegria e gratidão os 4 anos de Ordenação Diaconal do Diácono Alberto! 🙏 Louvamos a Deus …"
-  },
-  {
-   "perfil": "paroquiasaosebastiaoudia",
-   "data": "03/12",
-   "url": "https://www.instagram.com/reel/DggO69xhSZN/",
-   "tipo": "Reel",
-   "texto": "A cada 10.000 visualizações no VÍDEO OFICIAL, vamos sortear UMA CAMISA da festa de São Sebastião para vocês! C…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "03/12",
-   "url": "https://www.instagram.com/p/DgggRr-lsL9/",
-   "tipo": "Post",
-   "texto": "Quinto dia da Novena em Louvor à Imaculada Conceição! Com Maria, somos convidados a levar o Terço e a Bíblia n…"
-  },
-  {
-   "perfil": "imaculada.saogasparbertoni",
-   "data": "03/12",
-   "url": "https://www.instagram.com/reel/DgfiwUixjtl/",
-   "tipo": "Reel",
-   "texto": "4º dia da Novena em Louvor à Nossa Senhora Imaculada Conceição. Com Maria, Mãe e discípula, aprendemos a acolh…"
   },
   {
    "perfil": "paroquiasantaritadecassiaudi",
@@ -12112,501 +12026,284 @@
    "texto": "#paróquiasantarita #festivaldeprêmios #uberlândia #uberlândia #santaritadecassia"
   },
   {
-   "perfil": "paroquiasantaritadecassiaudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/reel/DgfnNmrhzDj/",
-   "tipo": "Reel",
-   "texto": "#uberlândia #paróquiasantarita #festivaldeprêmios #igrejacatólica #paróquiasantarita"
-  },
-  {
-   "perfil": "paroquiasantaritadecassiaudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/reel/Dgfm9uNBwPC/",
-   "tipo": "Reel",
-   "texto": "#festivaldeprêmios #paróquiasantarita #igrejacatólica #uberlândia #santaritadecassia"
-  },
-  {
-   "perfil": "paroquiasantaritadecassiaudi",
-   "data": "03/12",
-   "url": "https://www.instagram.com/reel/Dgfmt3PRTdS/",
-   "tipo": "Reel",
-   "texto": "#festivaldeprêmios #paróquiasantarita #igrejacatólica #uberlândia #santaritadecassia"
-  },
-  {
-   "perfil": "santarosaudi",
-   "data": "02/12",
-   "url": "https://www.instagram.com/p/DgcacDhR3EC/",
-   "tipo": "Post",
-   "texto": "💙🌹 FALTAM APENAS 2 DIAS! Em apenas 2 dias, estaremos reunidos para celebrar o Tríduo em Louvor à Imaculada C…"
-  },
-  {
-   "perfil": "saocristovaoudi",
-   "data": "02/12",
-   "url": "https://www.instagram.com/p/Dgdpa3oJHTL/",
-   "tipo": "Post",
-   "texto": "Hoje, na Novena de Nossa Senhora Desatadora dos Nós, unimos nossas orações por todas as mulheres e famílias qu…"
-  },
-  {
-   "perfil": "saocristovaoudi",
-   "data": "02/12",
-   "url": "https://www.instagram.com/reel/Dgdf1Frp-Jf/",
-   "tipo": "Reel",
-   "texto": "Adquira sua cartela e participe! 🙏🏽"
-  },
-  {
-   "perfil": "paroquiasaopedroudi",
-   "data": "02/12",
-   "url": "https://www.instagram.com/p/DgbifH5lBpd/",
-   "tipo": "Post",
-   "texto": "02 de dezembro de 2026 Evangelho (Mt 15,29-37) Naquele tempo, 29 Jesus foi para as margens do mar da Galileia,…"
-  },
-  {
-   "perfil": "paroquiansdasdoresudi",
-   "data": "02/12",
-   "url": "https://www.instagram.com/p/DgdtzLxJ2rb/",
-   "tipo": "Post",
-   "texto": "Convidamos toda a comunidade a se juntar a nós para rezar o Rosário das Mil Ave Marias. Vamos unir nossos cora…"
-  },
-  {
-   "perfil": "paroquiansdasdoresudi",
-   "data": "02/12",
-   "url": "https://www.instagram.com/p/Dgdtf8hpygI/",
-   "tipo": "Post",
-   "texto": "“Antes que o sol nasça, elevamos nossa voz aos céus em oração…” Com fé e alegria, convidamos você e sua famíli…"
-  },
-  {
-   "perfil": "paroquiasaogeraldoudi",
-   "data": "02/12",
-   "url": "https://www.instagram.com/p/Dgdy8Ifpa70/",
-   "tipo": "Post",
-   "texto": "CATEQUESE COM INSPIRAÇÃO CATECUMENAL- RECITAÇÃO DO PAI NOSSAO Novembro foi um mês especial para nossa cateques…"
-  },
-  {
    "perfil": "paroquiasfranciscoestaclara",
    "data": "02/12",
    "url": "https://www.instagram.com/p/Dgdzg6aor9M/",
    "tipo": "Post",
    "texto": "Sem legenda lida"
-  },
-  {
-   "perfil": "saojudasudi",
-   "data": "01/12",
-   "url": "https://www.instagram.com/p/DgaExfdsWlW/",
-   "tipo": "Post",
-   "texto": "🍗 GALINHADA NA COMUNIDADE NOSSA SENHORA DE LOURDES! ❤️ A Comunidade Nossa Senhora de Lourdes convida você e s…"
-  },
-  {
-   "perfil": "santarosaudi",
-   "data": "01/12",
-   "url": "https://www.instagram.com/p/DgZvofERpCY/",
-   "tipo": "Post",
-   "texto": "💙✨ FALTAM 3 DIAS! O grande momento está se aproximando! 🌹 Daqui a apenas 3 dias, estaremos reunidos para cel…"
-  },
-  {
-   "perfil": "paroquiasaopedroudi",
-   "data": "01/12",
-   "url": "https://www.instagram.com/p/DgY9vBigdSt/",
-   "tipo": "Post",
-   "texto": "1° de dezembro de 2026 Evangelho (Lc 10,21-24) 21 Naquele momento, Jesus exultou no Espírito Santo e disse: \"E…"
-  },
-  {
-   "perfil": "padroeiradeuberlandia",
-   "data": "01/12",
-   "url": "https://www.instagram.com/p/DgaosAcnejk/",
-   "tipo": "Post",
-   "texto": "Um pouquinho de como vivemos o nosso primeiro domingo do Advento em comunidade! Começamos juntos essa caminhad…"
-  },
-  {
-   "perfil": "paroquiasaogeraldoudi",
-   "data": "01/12",
-   "url": "https://www.instagram.com/reel/DgZ0spUiR9F/",
-   "tipo": "Reel",
-   "texto": "Cada gesto de carinho faz a diferença, e uma comunidade se torna ainda mais bonita quando aprende a caminhar u…"
-  },
-  {
-   "perfil": "paroquiansragracasipanema",
-   "data": "01/12",
-   "url": "https://www.instagram.com/p/DgbOtmkxOeM/",
-   "tipo": "Post",
-   "texto": "LEGIÃO DE MARIA | VENHA FAZER PARTE! Você sente no coração o desejo de se aproximar ainda mais de Nossa Senhor…"
-  },
-  {
-   "perfil": "paroquiasenhoramaedoshomens",
-   "data": "01/12",
-   "url": "https://www.instagram.com/p/DgafqnWM5Jj/",
-   "tipo": "Post",
-   "texto": "2º Domingo do Advento – Ano A Preparai o caminho do Senhor! (Mt 3,1-12) Neste segundo domingo do Advento, a Pa…"
-  },
-  {
-   "perfil": "paroquiasenhoramaedoshomens",
-   "data": "01/12",
-   "url": "https://www.instagram.com/p/Dgae3Z_hNpU/",
-   "tipo": "Post",
-   "texto": "Confira a programação da nossa comunidade! Uma semana de fé, oração e devoção, marcada pelos encontros de noss…"
-  },
-  {
-   "perfil": "saojudasudi",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgY2PiblO1o/",
-   "tipo": "Post",
-   "texto": "Vivemos o 3º dia da Novena em honra a Nossa Senhora Desatadora dos Nós! 🙏💙 Foi mais um momento especial de f…"
-  },
-  {
-   "perfil": "saojudasudi",
-   "data": "30/11",
-   "url": "https://www.instagram.com/reel/DgY1Hvfhd2f/",
-   "tipo": "Reel",
-   "texto": "Nesta última segunda-feira do mês, tivemos em nosso Santuário o Momento Devocional a Nossa Senhora Desatadora …"
-  },
-  {
-   "perfil": "santarosaudi",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgYHbI_AIVR/",
-   "tipo": "Post",
-   "texto": "💙✨ FALTAM 4 DIAS! Estamos nos aproximando o nosso encontro de fé e devoção em louvor à Imaculada Conceição! \ud83d…"
-  },
-  {
-   "perfil": "saocristovaoudi",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgWZIZzDlTK/",
-   "tipo": "Post",
-   "texto": "O tempo do Advento começou, e com ele renovamos nossa esperança na vinda do Senhor. ✨💜 Na Capela Dom Bosco, o…"
-  },
-  {
-   "perfil": "paroquiasaopedroudi",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgX63pplmel/",
-   "tipo": "Post",
-   "texto": "A partir de hoje, 30 de novembro, até o dia 8 de dezembro, rezaremos em honra à Imaculada Conceição, iniciando…"
-  },
-  {
-   "perfil": "paroquiasaopedroudi",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgWY7HiD1E-/",
-   "tipo": "Post",
-   "texto": "30 de novembro de 2026 Evangelho (Mt 4,18-22) Naquele tempo, 18 quando Jesus andava à beira do mar da Galileia…"
-  },
-  {
-   "perfil": "santuarioabadiaudia",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgXRUFolmGp/",
-   "tipo": "Post",
-   "texto": "Santa Missa 1° Domingo do Advendo Celebrante: Padre Anchieta Diácono: Alex"
-  },
-  {
-   "perfil": "santuarioabadiaudia",
-   "data": "30/11",
-   "url": "https://www.instagram.com/reel/DgWcWB5hS9H/",
-   "tipo": "Reel",
-   "texto": "Sem legenda lida"
-  },
-  {
-   "perfil": "paroquiasaogeraldoudi",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgYwD4eJS_k/",
-   "tipo": "Post",
-   "texto": "CATEQUESE COM INSPIRAÇÃO CATECUMENAL - RECITAÇÃO DO CREIO Na missa do segundo domingo do Advento, vivemos a Ce…"
-  },
-  {
-   "perfil": "paroquiasantaisabeludia",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgYltmwEaL0/",
-   "tipo": "Post",
-   "texto": "⛪️ Missa do 1º Domingo do Advento Estar atento é escolher amar hoje. 💜🕯️ No Evangelho deste 1º Domingo do Ad…"
-  },
-  {
-   "perfil": "paroquiasantaisabeludia",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgXqQuSR2O0/",
-   "tipo": "Post",
-   "texto": "✨ Um novo Ano Litúrgico começa e com ele um convite! 💜✝️ Com o coração cheio de esperança, iniciamos o Tempo …"
-  },
-  {
-   "perfil": "paroquiasaomateusuberlandia",
-   "data": "30/11",
-   "url": "https://www.instagram.com/reel/DgYcb3MOdWp/",
-   "tipo": "Reel",
-   "texto": "Neste final de semana 70 adolescentes chegaram para alegrar ainda mais a nossa família EAC SÃO MATEUS 💚🎉✨🥹 …"
-  },
-  {
-   "perfil": "paroquiasaomateusuberlandia",
-   "data": "30/11",
-   "url": "https://www.instagram.com/p/DgYHgL1h2f4/",
-   "tipo": "Post",
-   "texto": "Venha celebrar com nossos Sacerdotes ✨❤️‍🔥 . Santa Missa em Ação de Graças pelo jubileu de prata do Pe. Flavi…"
   }
  ],
  "semanaDiv": [],
  "semanaPerfis": [
   {
    "perfil": "psjb.udi",
-   "seg": "2.531",
-   "vistos": 12,
-   "janela": 3,
+   "seg": "2.539",
+   "vistos": 6,
+   "janela": 5,
    "teto": false
   },
   {
    "perfil": "saojudasudi",
    "seg": "18K",
-   "vistos": 12,
-   "janela": 8,
+   "vistos": 6,
+   "janela": 4,
    "teto": false
   },
   {
    "perfil": "psaojoseudia",
-   "seg": "4.464",
-   "vistos": 12,
+   "seg": "4.477",
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "santarosaudi",
-   "seg": "2.084",
-   "vistos": 12,
-   "janela": 7,
+   "seg": "2.089",
+   "vistos": 6,
+   "janela": 5,
    "teto": false
   },
   {
    "perfil": "santoantonioudi",
-   "seg": "2.006",
-   "vistos": 12,
+   "seg": "2.008",
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "saocristovaoudi",
-   "seg": "5.316",
-   "vistos": 12,
-   "janela": 7,
+   "seg": "5.376",
+   "vistos": 6,
+   "janela": 3,
    "teto": false
   },
   {
    "perfil": "psaofranciscomam",
-   "seg": "3.239",
-   "vistos": 12,
+   "seg": "3.240",
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "psvicentedepaulo",
-   "seg": "5.089",
-   "vistos": 12,
+   "seg": "5.093",
+   "vistos": 6,
    "janela": 2,
    "teto": false
   },
   {
    "perfil": "amigosdaguadalupe",
    "seg": "12K",
-   "vistos": 12,
-   "janela": 12,
+   "vistos": 6,
+   "janela": 6,
    "teto": true
   },
   {
    "perfil": "paroquianscaminho",
-   "seg": "6.247",
-   "vistos": 12,
+   "seg": "6.253",
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "sagradafamiliaudi",
-   "seg": "3.694",
-   "vistos": 12,
+   "seg": "3.692",
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "abadiadopatrimonio",
-   "seg": "5.965",
-   "vistos": 12,
-   "janela": 0,
+   "seg": "5.967",
+   "vistos": 6,
+   "janela": 1,
    "teto": false
   },
   {
    "perfil": "medalhamilagrosaudi",
-   "seg": "3.653",
-   "vistos": 12,
+   "seg": "3.646",
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "paroquiasantanaindi",
-   "seg": "1.290",
-   "vistos": 12,
+   "seg": "1.291",
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "paroquiasaopedroudi",
-   "seg": "3.574",
-   "vistos": 12,
-   "janela": 10,
-   "teto": false
+   "seg": "3.570",
+   "vistos": 6,
+   "janela": 6,
+   "teto": true
   },
   {
    "perfil": "santuarioabadiaudia",
    "seg": "10K",
-   "vistos": 12,
-   "janela": 6,
+   "vistos": 6,
+   "janela": 5,
    "teto": false
   },
   {
    "perfil": "paroquiadefatima.udi",
-   "seg": "3.708",
-   "vistos": 12,
-   "janela": 9,
+   "seg": "3.720",
+   "vistos": 6,
+   "janela": 5,
    "teto": false
   },
   {
    "perfil": "senhorbomjesusmatriz",
-   "seg": "5.369",
-   "vistos": 12,
-   "janela": 0,
+   "seg": "5.375",
+   "vistos": 6,
+   "janela": 1,
    "teto": false
   },
   {
    "perfil": "padroeiradeuberlandia",
-   "seg": "8.471",
-   "vistos": 12,
-   "janela": 2,
+   "seg": "8.480",
+   "vistos": 6,
+   "janela": 3,
    "teto": false
   },
   {
    "perfil": "paroquiansdasdoresudi",
    "seg": "14K",
-   "vistos": 12,
-   "janela": 9,
+   "vistos": 6,
+   "janela": 3,
    "teto": false
   },
   {
    "perfil": "paroquiasaogeraldoudi",
-   "seg": "1.827",
-   "vistos": 12,
-   "janela": 10,
+   "seg": "1.849",
+   "vistos": 6,
+   "janela": 4,
    "teto": false
   },
   {
    "perfil": "paroquiasantamonicaudi",
-   "seg": "4.917",
-   "vistos": 12,
-   "janela": 0,
+   "seg": "4.921",
+   "vistos": 6,
+   "janela": 4,
    "teto": false
   },
   {
    "perfil": "santuarioaparecida_udi",
    "seg": "32K",
-   "vistos": 12,
-   "janela": 3,
-   "teto": false
+   "vistos": 6,
+   "janela": 6,
+   "teto": true
   },
   {
    "perfil": "capelaniajesusbompastor",
-   "seg": "2.905",
-   "vistos": 12,
+   "seg": "2.902",
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "paroquiasantaisabeludia",
-   "seg": "2.901",
-   "vistos": 12,
+   "seg": "2.900",
+   "vistos": 6,
    "janela": 4,
    "teto": false
   },
   {
    "perfil": "paroquiasaofrancisco.udi",
-   "seg": "4.565",
-   "vistos": 12,
-   "janela": 8,
+   "seg": "4.577",
+   "vistos": 6,
+   "janela": 3,
    "teto": false
   },
   {
    "perfil": "paroquiasaosebastiaoudia",
-   "seg": "5.196",
-   "vistos": 12,
-   "janela": 7,
+   "seg": "5.212",
+   "vistos": 6,
+   "janela": 5,
    "teto": false
   },
   {
    "perfil": "paroquiansragracasipanema",
-   "seg": "2.797",
-   "vistos": 12,
-   "janela": 1,
+   "seg": "2.801",
+   "vistos": 6,
+   "janela": 0,
    "teto": false
   },
   {
    "perfil": "imaculada.saogasparbertoni",
-   "seg": "1.132",
-   "vistos": 11,
-   "janela": 11,
+   "seg": "1.147",
+   "vistos": 6,
+   "janela": 6,
    "teto": true
   },
   {
    "perfil": "paroquiabomjesusuberlandia",
    "seg": "3.293",
-   "vistos": 12,
+   "vistos": 6,
    "janela": 0,
    "teto": false
   },
   {
    "perfil": "paroquiasaomateusuberlandia",
-   "seg": "4.851",
-   "vistos": 12,
-   "janela": 5,
-   "teto": false
-  },
-  {
-   "perfil": "paroquiasenhoramaedoshomens",
-   "seg": "1.329",
-   "vistos": 12,
-   "janela": 2,
-   "teto": false
-  },
-  {
-   "perfil": "paroquiasfranciscoestaclara",
-   "seg": "1.364",
-   "vistos": 12,
+   "seg": "4.863",
+   "vistos": 6,
    "janela": 4,
    "teto": false
   },
   {
+   "perfil": "paroquiasenhoramaedoshomens",
+   "seg": "1.330",
+   "vistos": 6,
+   "janela": 3,
+   "teto": false
+  },
+  {
+   "perfil": "paroquiasfranciscoestaclara",
+   "seg": "1.367",
+   "vistos": 6,
+   "janela": 3,
+   "teto": false
+  },
+  {
    "perfil": "paroquianossasenhoradaabadia",
-   "seg": "2.666",
-   "vistos": 12,
+   "seg": "2.671",
+   "vistos": 6,
    "janela": 2,
    "teto": false
   },
   {
    "perfil": "paroquiasantaritadecassiaudi",
-   "seg": "5.448",
-   "vistos": 12,
-   "janela": 7,
+   "seg": "5.455",
+   "vistos": 6,
+   "janela": 5,
    "teto": false
   },
   {
    "perfil": "paroquiadecristoreiuberlandia",
-   "seg": "1.401",
-   "vistos": 12,
-   "janela": 2,
+   "seg": "1.409",
+   "vistos": 6,
+   "janela": 4,
    "teto": false
   },
   {
    "perfil": "paroquiasantaedwigesuberlandia",
    "seg": "7.262",
-   "vistos": 12,
-   "janela": 12,
+   "vistos": 6,
+   "janela": 6,
    "teto": true
   }
  ],
  "semanaMeta": {
   "janela": [
-   "30/11/2026",
-   "07/12/2026"
+   "02/12/2026",
+   "09/12/2026"
   ],
-  "gerado": "07/12/2026",
+  "gerado": "09/12/2026",
   "perfis": 37,
-  "lidos": 153,
-  "curados": 29
+  "lidos": 108,
+  "curados": 27
  },
  "clero": [
   {
@@ -26364,7 +26061,13 @@
   "DgbQueUke2-": "2026-11-28",
   "DgaKg_ohXRM": "2026-12-06",
   "p50": "2026-12-08",
-  "p53": "2026-12-13"
+  "p53": "2026-12-13",
+  "DgsJXHvRPct": "2026-12-20",
+  "Dgq4pImpQ2z": "2026-12-07",
+  "DgtShxuSh06": "2026-12-13",
+  "DgtSW5fFyOC": "2026-12-08",
+  "DgqSzzpAhuz": "2026-12-15",
+  "DgqWlsiS14k": "2026-12-20"
  },
  "eventoCal": [
   "r1",
@@ -27895,6 +27598,38 @@
   },
   "p54": {
    "t": "Na Audiência Geral desta quarta-feira, 9 de dezembro, o Papa Leão XIV falou sobre os bispos e pediu que a gente reze ao Senhor por bispos sábios e zelosos. Uma boa intenção para rezar também pelo nosso bispo, Dom Paulo Francisco Machado."
+  },
+  "DgqSzzpAhuz": {
+   "conv": 1,
+   "tema": "natalcomunidades",
+   "t": "No Santuário Diocesano Nossa Senhora Aparecida, na terça-feira, dia 15, das 20h às 21h, tem Concerto Natalino com o Coral da Universidade Federal de Uberlândia, a UFU. São canções de Natal e também músicas variadas, até dos Beatles. A entrada é gratuita.",
+   "tc": "No Santuário Diocesano Nossa Senhora Aparecida, tem Concerto Natalino com o Coral da UFU na terça-feira, dia 15, das 20h às 21h. Entrada gratuita."
+  },
+  "DgsJXHvRPct": {
+   "conv": 1,
+   "tema": "natalsolidario",
+   "t": "Na Paróquia Nossa Senhora do Carmo, no São Jorge, os movimentos EAC, EJC e ECC preparam o Natal Solidário para as crianças no domingo, dia 20, às 14h, na Comunidade São Francisco e Santa Clara, na Rua Serra Geral, 36. Tem Papai Noel e Mamãe Noel, um brinquedo para cada criança, pipoca e algodão-doce, tudo de graça.",
+   "tc": "Na Paróquia Nossa Senhora do Carmo, no São Jorge, o Natal Solidário das crianças é no domingo, dia 20, às 14h, na Comunidade São Francisco e Santa Clara, na Rua Serra Geral, 36, com Papai Noel e brinquedo para cada criança."
+  },
+  "DgqWlsiS14k": {
+   "conv": 1,
+   "t": "Na Paróquia Santa Rita de Cássia, no Jardim Canaã, tem Festival de Prêmios na sexta, no sábado e no domingo, dias 18, 19 e 20, sempre a partir das 18h, com shows ao vivo, barracas e comidas típicas. O primeiro prêmio do sorteio é de 10 mil reais."
+  },
+  "DgtShxuSh06": {
+   "conv": 1,
+   "tema": "jubileus",
+   "t": "Na Paróquia Santa Mônica e Santa Elena Guerra, o Padre José Maria celebra 23 anos de vida sacerdotal no domingo, dia 13, com missas em ação de graças às 7h na Matriz, às 10h na Comunidade Nossa Senhora do Perpétuo Socorro e às 18h na Comunidade Santo Agostinho.",
+   "tc": "Na Paróquia Santa Mônica e Santa Elena Guerra, o Padre José Maria celebra 23 anos de vida sacerdotal no domingo, dia 13, com missas às 7h na Matriz, às 10h na Comunidade Nossa Senhora do Perpétuo Socorro e às 18h na Comunidade Santo Agostinho."
+  },
+  "DgtSW5fFyOC": {
+   "tema": "jubileus",
+   "t": "A Paróquia Santa Mônica e Santa Elena Guerra celebrou, na terça-feira, dia 8, a missa em ação de graças pelos 53 anos de vida sacerdotal do Padre Marcello Sebastiano Augello. Parabéns, Padre Marcello!",
+   "tc": "Na Paróquia Santa Mônica e Santa Elena Guerra, foi celebrada a missa pelos 53 anos de vida sacerdotal do Padre Marcello Sebastiano Augello."
+  },
+  "Dgq4pImpQ2z": {
+   "tema": "jubileus",
+   "t": "A Paróquia Nossa Senhora das Dores, no Fundinho, celebrou os 26 anos de sacerdócio do Padre Clayton. Parabéns, Padre Clayton!",
+   "tc": "Na Paróquia Nossa Senhora das Dores, no Fundinho, a comunidade celebrou os 26 anos de sacerdócio do Padre Clayton."
   }
  },
  "temas": {
@@ -27907,8 +27642,8 @@
    "abre": "A devoção a Nossa Senhora Desatadora dos Nós também está movimentando as nossas paróquias:"
   },
   "jubileus": {
-   "nome": "Jubileus de sacerdócio",
-   "abre": "E tem padre da nossa Diocese celebrando jubileu de sacerdócio:"
+   "nome": "Aniversários de sacerdócio",
+   "abre": "E tem padre da nossa Diocese celebrando aniversário de sacerdócio:"
   },
   "natalsolidario": {
    "nome": "Natal solidário",
