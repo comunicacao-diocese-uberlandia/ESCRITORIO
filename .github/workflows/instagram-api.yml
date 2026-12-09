@@ -1,0 +1,46 @@
+# Leitura do Instagram pela API oficial da Meta, sem depender do Mac (pedido do Padre JP em 09/12/2026).
+# Dias úteis às 7h17 de Brasília (10h17 UTC). Grava coleta/instagram.json no ramo dados.
+# Precisa dos segredos IG_TOKEN e IG_USER_ID (Settings > Secrets and variables > Actions). Sem eles, não faz nada.
+name: Instagram pela API oficial
+on:
+  schedule:
+    - cron: '17 10 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Ler os perfis
+        run: node ferramentas/instagram-api.cjs ferramentas/perfis.json /tmp/instagram.json 12
+      - name: Gravar no ramo dados
+        run: |
+          [ -f /tmp/instagram.json ] || { echo "Sem leitura (faltam os segredos)."; exit 0; }
+          git config user.name "Coleta do escritório"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin dados
+          git worktree add /tmp/dados origin/dados
+          mkdir -p /tmp/dados/coleta
+          cp /tmp/instagram.json /tmp/dados/coleta/instagram.json
+          cd /tmp/dados
+          git add coleta/instagram.json
+          git commit -m "Instagram pela API oficial" || exit 0
+          for i in 1 2 3; do
+            git push origin HEAD:dados && exit 0
+            git fetch origin dados && git rebase origin/dados
+          done
+          exit 1

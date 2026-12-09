@@ -220,6 +220,12 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - Tarefa agendada "Escritório: leitura do Instagram", todo dia às 9h15, no Mac (precisa do Mac ligado e do app aberto). Se não rodar, a versão das 9h47 sai sem Instagram novo e diz isso.
 - A pasta `Documentos/Escritorio` foi criada no Mac em 07/12 a pedido do Padre JP, mas a máquina de comandos do app não tem internet; a leitura é feita pelo navegador do app.
 
+## 19b. Instagram sem o Mac (09/12/2026)
+- Pedido do Padre JP: a leitura não pode depender do computador dele. Caminho novo: API oficial da Meta (Business Discovery) em `.github/workflows/instagram-api.yml` (dias úteis, 7h17) com `ferramentas/instagram-api.cjs`. Grava `coleta/instagram.json` no ramo `dados`, no mesmo formato da leitura pelo navegador.
+- Precisa dos segredos `IG_TOKEN` e `IG_USER_ID` no repositório (configuração única na Meta, feita pelo Padre JP). Sem eles, o robô não faz nada e não dá erro.
+- Limite: só lê contas profissionais (empresa ou criador). Contas pessoais aparecem em `erros` como "conta pessoal ou inexistente"; para elas, pedir à paróquia que mude para conta profissional (é grátis).
+- Testado com API simulada (conta profissional, conta pessoal, token inválido, sem segredo). Não testado com a Meta de verdade.
+
 ## 20. Redesenho da Início e do menu (07/12/2026)
 - Pedido do Padre JP (07/12, 16h15): uma lista só, sem abas repetidas. Menu: Início, Calendário, Festas, Novo pedido, Fontes, Perfis, Conexão. Saíram do menu: Para aprovar, Pautas do dia, Radar do Papa, Instagram, Centro e Museu, Diocese (clero e paróquias), Equipe e Crise. Os dados do clero e das paróquias continuam em `DADOS` para consulta; o código das telas antigas ficou (inativo). `#coleta` abre a leitura da coleta (sem aba).
 - Início = agenda dos próximos 7 dias + lista única (`feedItens()`), ordenada por seção (Hoje e factuais, Próximos dias, Mais adiante, Ainda valem) e por importância. Cada cartão tem relevância, aprovar/ajuste/descartar e "O que fazer com isto" (destinos). Seções mostram 8/5 itens e "Ver mais".
