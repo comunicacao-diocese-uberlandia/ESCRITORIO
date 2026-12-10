@@ -25,7 +25,7 @@ A rádio Na Real foi **removida** do escopo por decisão do Padre JP. Não recri
 9. Estilo de escrita: português do Brasil, frases curtas, sem frases de chatbot, sem cadeia de travessões. Para posts de Instagram usar o crédito `<p class="esc-cred">Com informações da [paróquia], no Instagram.</p>`.
 10. Regra local do Radar: o que vale de uma matéria de outra diocese ou regional é o conteúdo (tema, lema, norma, mensagem), nunca o relato do evento. Exceção: o Regional Leste 2 (Minas Gerais) é o nosso. Matéria de outros regionais que repete tema já coberto vira `nao`.
 11. As 4 perguntas de relevância de uma pauta: (1) afeta a vida litúrgica ou administrativa das paróquias; (2) é decisão ou mensagem importante do Papa ou dos bispos de Minas; (3) conecta-se aos quatro caminhos do Plano Pastoral 2026–2032; (4) valoriza uma iniciativa de paróquia ou pastoral nossa.
-12. Pauta de data envelhece: até 1 dia depois do acontecimento é normal; 2 dias fica discreta; 3 dias ou mais sai da lista, de "Para aprovar" e dos contadores, mas continua no calendário. O app aplica isso pelo mapa `DADOS.eventoItem` (id do item para a data do evento, formato AAAA-MM-DD). Todo item novo com data precisa entrar nesse mapa.
+12. Pauta de data envelhece (regra nova de 10/12/2026, pedido do Padre JP): notícia do que já aconteceu fica na lista no dia e no dia seguinte e depois sai (vai para "vencidas", continua no calendário). Papa, Vatican News/Santa Sé com rec `sim`, ou rec `sim` com urgência alta: até 3 dias. Campanha ou convite sem data (`locucao.conv`): 7 dias a partir da publicação. Evento futuro fica até a data. A mesma regra tira a notícia velha dos avisos na rádio. Cada cartão mostra: publicado/postado em, no Radar desde (`visto`), evento e "fica na lista até". O app aplica isso pelo mapa `DADOS.eventoItem` (id do item para a data do evento, formato AAAA-MM-DD). Todo item novo com data precisa entrar nesse mapa.
 
 ## 3. Regra das 24 horas (pedido do Padre JP em 05/12/2026)
 A cada nova versão, conferir `DADOS.semanaMeta.gerado`. Se passaram mais de 24 horas:
@@ -280,3 +280,8 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 ## 27. Frequência da sincronia (07/12/2026, 18h59)
 - A página não gasta tokens do Claude ao sincronizar: é o navegador falando com o banco do artefato (ou com o GitHub). O Claude só roda nas duas tarefas agendadas de dias úteis (9h15 Instagram no Mac, 9h47 atualização) e quando alguém conversa com ele.
 - Mesmo assim, a pedido do Padre JP: no artefato, as marcações chegam em tempo real e a consulta de segurança passou de 20 s para 5 min. Sem o banco (GitHub Pages com token), continua a cada 20 s.
+
+## 28. Datas nos cartões e validade curta (10/12/2026)
+- Pedido do Padre JP: ver em cada item a data do post, o dia em que o Radar o identificou e até quando ele vale. Cada post de `semana` tem `visto` (AAAA-MM-DD, dia da curadoria). A curadoria diária deve sempre gravar `visto` = hoje e `ev` (último dia do evento) nos posts novos, e o resumo deve trazer a data.
+- Validade: ver regra 12. Código em `index.html`: `VALID_NOT`, `VALID_ALTA`, `VALID_CONV`, `ehAlta`, `validoAte`, `datasHtml`.
+- Leitura do Instagram passou de 6 para 10 posts por perfil (`LIMITE_POSTS` em `ler-instagram-navegador.js`): em 09/12, 5 perfis bateram no teto de 6 e ficaram posts de fora.

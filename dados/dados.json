@@ -10673,7 +10673,8 @@
      },
      "materia": null,
      "pend": [],
-     "ressalva": "Crianças: sem nome e sem foto sem autorização dos pais."
+     "ressalva": "Crianças: sem nome e sem foto sem autorização dos pais.",
+     "visto": "2026-12-09"
     }
    ]
   },
@@ -10701,7 +10702,8 @@
      },
      "materia": null,
      "pend": [],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-09"
     },
     {
      "id": "DgtSW5fFyOC",
@@ -10719,7 +10721,8 @@
      },
      "materia": null,
      "pend": [],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-09"
     }
    ]
   },
@@ -10748,7 +10751,8 @@
      "pend": [
       "Nome completo dos dois padres e data da Missa. [A CONFIRMAR]"
      ],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -10776,7 +10780,8 @@
      },
      "materia": null,
      "pend": [],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-09"
     },
     {
      "id": "DgijTdbgjx8",
@@ -10797,7 +10802,8 @@
       "Onde e quando entregar as doações. [A CONFIRMAR]"
      ],
      "ressalva": "",
-     "ev": "2026-12-19"
+     "ev": "2026-12-19",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -10828,7 +10834,8 @@
       "Texto ou resumo oficial das Diretrizes. [A CONFIRMAR]"
      ],
      "ressalva": "",
-     "ev": "2026-12-05"
+     "ev": "2026-12-05",
+     "visto": "2026-12-07"
     },
     {
      "id": "DgmmApvmxUh",
@@ -10845,7 +10852,8 @@
      },
      "materia": null,
      "pend": [],
-     "ressalva": "Crianças: não usar nome nem foto sem autorização dos pais."
+     "ressalva": "Crianças: não usar nome nem foto sem autorização dos pais.",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -10876,7 +10884,8 @@
       "Se Dom Paulo preside a celebração. [A CONFIRMAR]"
      ],
      "ressalva": "",
-     "ev": "2026-12-15"
+     "ev": "2026-12-15",
+     "visto": "2026-12-07"
     },
     {
      "id": "DgiTeNnhJ0P",
@@ -10895,7 +10904,8 @@
      "pend": [
       "A carta é texto do próprio padre. Citar um trecho com crédito, sem copiar inteira."
      ],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -10925,7 +10935,8 @@
       "O que é a Fly High e o endereço dela. [A CONFIRMAR]",
       "Até quando vai a campanha e em que horário recebem. [A CONFIRMAR]"
      ],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-07"
     },
     {
      "id": "DgiCgnnkapr",
@@ -10944,7 +10955,8 @@
      "pend": [
       "Data, número de participantes e conclusões da assembleia. [A CONFIRMAR]"
      ],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -10972,7 +10984,8 @@
      "materia": null,
      "pend": [],
      "ressalva": "",
-     "ev": "2026-12-04"
+     "ev": "2026-12-04",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -11002,7 +11015,8 @@
       "Programação geral da novena e da festa. [A CONFIRMAR]"
      ],
      "ressalva": "Os posts lidos divulgam um dia de cada vez. A programação geral da novena e da festa não apareceu neles. Pedir à paróquia.",
-     "ev": "2026-12-08"
+     "ev": "2026-12-08",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -11030,7 +11044,8 @@
      "materia": null,
      "pend": [],
      "ressalva": "",
-     "ev": "2026-12-12"
+     "ev": "2026-12-12",
+     "visto": "2026-12-07"
     },
     {
      "id": "Dgq4pImpQ2z",
@@ -11048,7 +11063,8 @@
      },
      "materia": null,
      "pend": [],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-09"
     }
    ]
   },
@@ -11078,7 +11094,8 @@
      "pend": [
       "Endereço do festival. [A CONFIRMAR]"
      ],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-09"
     },
     {
      "id": "DgdG5_PhuoM",
@@ -11097,7 +11114,8 @@
      "pend": [
       "Data e local do festival. [A CONFIRMAR]"
      ],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -11127,7 +11145,8 @@
       "Data, horário e local da solenidade: a legenda lida foi cortada. [A CONFIRMAR]"
      ],
      "ressalva": "",
-     "ev": "2026-12-07"
+     "ev": "2026-12-07",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -11157,7 +11176,8 @@
       "Data e horário da festa principal. [A CONFIRMAR]"
      ],
      "ressalva": "A programação geral da novena não apareceu. Este post traz só os últimos dias.",
-     "ev": "2026-12-09"
+     "ev": "2026-12-09",
+     "visto": "2026-12-07"
     },
     {
      "id": "Dgh3zb4kc0L",
@@ -11177,7 +11197,8 @@
       "Horário da novena e endereço. [A CONFIRMAR]"
      ],
      "ressalva": "",
-     "ev": "2026-12-07"
+     "ev": "2026-12-07",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -11206,7 +11227,8 @@
      "pend": [
       "Data da assembleia e o que foi decidido. [A CONFIRMAR]"
      ],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-07"
     },
     {
      "id": "DgfdSfqRhIA",
@@ -11225,7 +11247,8 @@
      "pend": [
       "Qual é o evento, a data e o público. [A CONFIRMAR]"
      ],
-     "ressalva": ""
+     "ressalva": "",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -11255,7 +11278,8 @@
       "Horário do tríduo e da festa de 08/12. [A CONFIRMAR]"
      ],
      "ressalva": "Tríduo dia a dia: a programação geral não apareceu.",
-     "ev": "2026-12-08"
+     "ev": "2026-12-08",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -11285,7 +11309,8 @@
       "Local, horários da novena e das missas. [A CONFIRMAR]"
      ],
      "ressalva": "",
-     "ev": "2026-12-13"
+     "ev": "2026-12-13",
+     "visto": "2026-12-07"
     }
    ]
   },
@@ -11315,7 +11340,8 @@
       "Horários das missas. [A CONFIRMAR]"
      ],
      "ressalva": "",
-     "ev": "2026-12-13"
+     "ev": "2026-12-13",
+     "visto": "2026-12-07"
     },
     {
      "id": "DgiQdaKhR8J",
@@ -11333,7 +11359,8 @@
      "materia": null,
      "pend": [],
      "ressalva": "",
-     "ev": "2026-12-13"
+     "ev": "2026-12-13",
+     "visto": "2026-12-07"
     }
    ]
   }
