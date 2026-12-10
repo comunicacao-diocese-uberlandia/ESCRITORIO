@@ -11,7 +11,9 @@ const fs = require('fs');
 
 const [perfisArq, saida, limArg] = process.argv.slice(2);
 const LIM = Number(limArg) || 12;
-const TOKEN = process.env.IG_TOKEN, ID = process.env.IG_USER_ID;
+// Tira espaços, aspas e vírgula que vêm junto quando se copia da resposta da Meta.
+const limpa = v => String(v || '').trim().replace(/^"+|[",]+$/g, '').trim();
+const TOKEN = limpa(process.env.IG_TOKEN), ID = limpa(process.env.IG_USER_ID);
 const BASE = process.env.IG_API_BASE || 'https://graph.facebook.com/v21.0';
 if (!perfisArq || !saida) { console.log('Uso: node ferramentas/instagram-api.cjs perfis.json saida.json [limite]'); process.exit(1); }
 if (!TOKEN || !ID) { console.log('Faltam os segredos IG_TOKEN e IG_USER_ID. Nada foi lido.'); process.exit(0); }
