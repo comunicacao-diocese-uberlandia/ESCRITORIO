@@ -291,3 +291,7 @@ O Padre JP definiu `comunicacao-diocese-uberlandia/ESCRITORIO` como o local prin
 - Pedido do Padre JP: ver em cada item a data do post, o dia em que o Radar o identificou e até quando ele vale. Cada post de `semana` tem `visto` (AAAA-MM-DD, dia da curadoria). A curadoria diária deve sempre gravar `visto` = hoje e `ev` (último dia do evento) nos posts novos, e o resumo deve trazer a data.
 - Validade: ver regra 12. Código em `index.html`: `VALID_NOT`, `VALID_ALTA`, `VALID_CONV`, `ehAlta`, `validoAte`, `datasHtml`.
 - Leitura do Instagram passou de 6 para 10 posts por perfil (`LIMITE_POSTS` em `ler-instagram-navegador.js`): em 09/12, 5 perfis bateram no teto de 6 e ficaram posts de fora.
+
+## 29. Portão de economia da tarefa diária (10/12/2026)
+- Decisão do Padre JP: a tarefa das 9h47 só gera versão quando há novidade. Passo 0 de `prompt-atualizar.md`: `resumo-coleta.js` termina com `DECISÃO: SEGUIR` ou `DECISÃO: PARAR`. Com PARAR (nada novo, ou versão de hoje já publicada), a tarefa encerra em 1 linha, sem ler o banco, montar ou publicar. Marcações de João e Gaby não exigem versão: chegam pelo banco do artefato.
+- Instagram: até 3 posts por paróquia (seção 7). Versão 13 publicada à mão em 10/12 com 3 posts a mais da leitura de 09/12 (Pe. Joéds 22 anos em 11/12, novena de Guadalupe, programação do Santuário Aparecida).

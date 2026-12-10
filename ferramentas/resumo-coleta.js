@@ -30,13 +30,19 @@ const novas = U.noticias.filter(n => !vistas.has(n.url));
 console.log('\nNOTÍCIAS NOVAS (' + novas.length + ' de ' + U.noticias.length + ')');
 for (const n of novas) console.log('- [' + n.fonte.split(' ')[0] + ' ' + n.iso + '] ' + n.titulo + ' | ' + n.url + (n.resumo ? '\n    ' + corta(n.resumo, 90) : ''));
 
+let igNovos = 0;
 if (process.argv[3] && !process.argv[3].startsWith('--')) {
   const I = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
   const conhecidos = new Set([...D.semana.flatMap(s => s.posts.map(p => p.id)), ...D.semanaOutros.map(o => o.url.split('/')[4])]);
   const novos = [];
   for (const [h, p] of Object.entries(I.perfis || {})) for (const x of p.posts) if (x.criado >= (D.semanaMeta ? '2026-01-01' : '') && !conhecidos.has(x.sc) && x.exibido) novos.push({ h, ...x });
   const dentro = novos.filter(x => x.criado >= new Date(Date.now() - 10 * 864e5).toISOString().slice(0, 10));
+  igNovos = dentro.filter(x => x.legenda && x.legenda.length > 40).length;
   console.log('\nINSTAGRAM dia', I.dia, '| erros', (I.erros || []).length, '| posts novos recentes', dentro.length);
   for (const x of dentro.sort((a, b) => b.criado.localeCompare(a.criado)))
     if (x.legenda && x.legenda.length > 40) console.log('- ' + x.h + ' ' + x.sc + ' ' + x.tipo + ' ' + x.criado + ' ♥' + (x.curtidas || '?') + ' ' + corta(x.legenda, 160));
 }
+
+// Portão de economia (decisão do Padre JP, 10/12/2026): sem nada novo, a tarefa não gera versão.
+const jaHoje = `${aa}-${mm}-${dd}` === hoje;
+console.log('\nDECISÃO:', jaHoje ? 'PARAR (versão de hoje já publicada)' : (novas.length || igNovos) ? 'SEGUIR (' + novas.length + ' notícias novas, ' + igNovos + ' posts novos)' : 'PARAR (nada novo na coleta)');
