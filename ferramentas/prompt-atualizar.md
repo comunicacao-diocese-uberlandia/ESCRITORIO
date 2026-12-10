@@ -16,6 +16,8 @@ Todo post de `semana` que anuncia algo com data ganha `ev` (AAAA-MM-DD, o últim
 ## Datas e validade (10/12/2026)
 Todo post novo de `semana` leva `visto` (hoje, AAAA-MM-DD) e `ev` quando houver evento. Todo resumo diz a data do fato ou do evento. Notícia do que já aconteceu fica só no dia e no dia seguinte (Papa e destaques: 3 dias); não escreva rascunho para fato que já passou de 1 dia, salvo Papa. Veja a regra 12 do `CLAUDE.md`.
 
+Limite: **3 posts por paróquia** (decisão de 10/12/2026), evento futuro primeiro. Modelo de script: `ferramentas/curar-instagram-1012.js`.
+
 ## Texto para a rádio
 Para todo item novo que possa ir para a rádio (pauta, rascunho, post de paróquia, Centro e Museu), escreva `locucao[id] = {t, conv?}` em `dados.json`, no estilo do CLAUDE.md (seção 25): 2 a 4 frases faladas, só o que a fonte traz, datas com dia da semana e número, nunca "hoje" ou "amanhã". `conv: 1` quando for convite com data. Recado de paróquia sempre diz a paróquia, e a comunidade quando for o caso ("Na Paróquia X, a Comunidade Y, no bairro Z"); `montar.js` avisa se faltar. `int` só para notícia muito diferente. Itens parecidos (mesma festa ou devoção em várias paróquias, campanhas de Natal, jubileus) ganham o mesmo `tema` (crie em `temas` com `nome` e `abre`, se não existir) e um `tc` curto com a paróquia.
 

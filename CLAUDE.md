@@ -63,7 +63,7 @@ Trabalhar com a lista de posts da janela de 7 dias (hoje menos 7 até hoje).
 - `dia`: `'DD/MM/AAAA'` de hoje.
 - `semanaMeta`: `{janela:[ini,fim], gerado, perfis:37, lidos, curados}`. `lidos` = posts na janela dos 37 perfis. `curados` = posts em `semana`.
 - `semanaPerfis`: para cada um dos 37 handles, `{perfil, seg, vistos, janela, teto}`. `seg` com ponto de milhar ("2.793"); manter "12K" quando o Instagram só dá abreviado. `vistos` = posts lidos. `janela` = posts com `criado` na janela. `teto` só é `true` quando `janela == vistos` (a janela pode ter mais posts do que o limite lido).
-- `semana`: um item por paróquia com post escolhido, **no máximo 2 posts por paróquia**. Item: `{slug, paroquia, local, perfil, seg, lidos, posts}`. Post: `{id, url, tipo, data:'dd/mm', iso, curtidas, titulo, resumo, site:{n:'rel'|'loc'|'no', m}, materia:null, pend:[], ressalva:''}`. URL: `/reel/ID/` para Reel e `/p/ID/` para Post. Título e resumo só com o que está na legenda. Posts com `criado` antes da janela saem.
+- `semana`: um item por paróquia com post escolhido, **no máximo 3 posts por paróquia** (era 2 até 10/12/2026; evento futuro vem primeiro). Item: `{slug, paroquia, local, perfil, seg, lidos, posts}`. Post: `{id, url, tipo, data:'dd/mm', iso, curtidas, titulo, resumo, site:{n:'rel'|'loc'|'no', m}, materia:null, pend:[], ressalva:''}`. URL: `/reel/ID/` para Reel e `/p/ID/` para Post. Título e resumo só com o que está na legenda. Posts com `criado` antes da janela saem.
 - `semanaOutros`: `{perfil, data, url, tipo, texto}` dos demais posts da janela. Texto = primeiros 110 caracteres + "…", ou "Sem legenda lida".
 - `semanaDiv`: `{perfil, url, criado, exibido}` (dd/mm) dos posts divergentes.
 - `semanaSem`: `{paroquia, perfil}` dos perfis com 0 posts na janela.
@@ -85,7 +85,7 @@ Trabalhar com a lista de posts da janela de 7 dias (hoje menos 7 até hoje).
 - Evento de vários dias (novena, tríduo, festa de padroeiro): o item fica em **destaque durante todo o evento**, como um item só para o programa geral. Em `eventoItem` vai o **último dia** do evento, não o primeiro, para a regra 12 não tirar o item da lista no meio da novena. Posts de dias soltos da mesma novena não viram itens novos. (Pedido do Padre JP em 07/12/2026; a frase dele veio cortada, confirmar se era isto.)
 - Rascunho de post já nasce com ideia de entrevista quando o tema pedir.
 - Parabéns de aniversário e evento que já passou não geram rascunho.
-- Máximo de 2 posts por paróquia.
+- Máximo de 3 posts por paróquia (decisão do Padre JP, 10/12/2026). Modelo: `ferramentas/curar-instagram-1012.js`.
 
 ## 8. Publicação e tempo real (o que o Padre JP quer)
 Meta: o Padre JP e a Gaby usam a mesma página ao mesmo tempo, sem copiar decisões, e as decisões chegam à próxima versão automaticamente.

@@ -10898,6 +10898,27 @@
      "ressalva": "",
      "ev": "2026-12-19",
      "visto": "2026-12-07"
+    },
+    {
+     "id": "DgkSWJXkShO",
+     "url": "https://www.instagram.com/p/DgkSWJXkShO/",
+     "tipo": "Post",
+     "data": "05/12",
+     "iso": "2026-12-05",
+     "ev": "2027-01-01",
+     "visto": "2026-12-10",
+     "curtidas": 97,
+     "titulo": "Santuário Aparecida divulga a programação do Advento, Natal e Ano Novo",
+     "resumo": "Post de 05/12 do Santuário Nossa Senhora Aparecida anuncia programação especial para o Advento, o Natal e o Ano Novo. As datas e horários estão só na imagem do post.",
+     "site": {
+      "n": "loc",
+      "m": "Programação de uma paróquia. Vale conferir a imagem: pode render aviso de Natal."
+     },
+     "materia": null,
+     "pend": [
+      "Datas e horários estão na imagem: abrir o post e copiar [A CONFIRMAR]."
+     ],
+     "ressalva": ""
     }
    ]
   },
@@ -11457,6 +11478,66 @@
      "visto": "2026-12-07"
     }
    ]
+  },
+  {
+   "slug": "cristo-rei",
+   "paroquia": "Paróquia Cristo Rei",
+   "local": "Alvorada, Uberlândia",
+   "perfil": "paroquiadecristoreiuberlandia",
+   "seg": "1.409",
+   "lidos": 4,
+   "posts": [
+    {
+     "id": "DgqtZANBt7N",
+     "url": "https://www.instagram.com/p/DgqtZANBt7N/",
+     "tipo": "Post",
+     "data": "07/12",
+     "iso": "2026-12-07",
+     "ev": "2026-12-11",
+     "visto": "2026-12-10",
+     "curtidas": 133,
+     "titulo": "Padre Joéds, pároco da Paróquia Cristo Rei, completa 22 anos de sacerdócio em 11/12",
+     "resumo": "Post de 07/12 da Paróquia Cristo Rei (Alvorada) homenageia os 22 anos de vida sacerdotal do Pe. Joéds Andrade Castro. O cadastro do clero no site da Diocese traz a ordenação em 11/12/2004.",
+     "site": {
+      "n": "rel",
+      "m": "Aniversário de sacerdócio de pároco (jubileu), item 7 dos critérios."
+     },
+     "materia": null,
+     "pend": [],
+     "ressalva": "A legenda não diz a data. A data vem do cadastro do clero no site da Diocese."
+    }
+   ]
+  },
+  {
+   "slug": "nossa-senhora-de-guadalupe",
+   "paroquia": "Paróquia Nossa Senhora de Guadalupe",
+   "local": "Laranjeiras, Uberlândia",
+   "perfil": "amigosdaguadalupe",
+   "seg": "12K",
+   "lidos": 6,
+   "posts": [
+    {
+     "id": "DgtGuKjy5X5",
+     "url": "https://www.instagram.com/p/DgtGuKjy5X5/",
+     "tipo": "Post",
+     "data": "08/12",
+     "iso": "2026-12-08",
+     "ev": "2026-12-12",
+     "visto": "2026-12-10",
+     "curtidas": 48,
+     "titulo": "Novena de Nossa Senhora de Guadalupe na Comunidade Matriz (Laranjeiras), rumo à festa de 12/12",
+     "resumo": "Post de 08/12 (7º dia da novena): novena às 19h e Missa às 19h30, celebrante Pe. Rodrigo, na Comunidade Matriz, Av. Iraque, 182, Laranjeiras. A festa de Nossa Senhora de Guadalupe é em 12/12 (calendário litúrgico).",
+     "site": {
+      "n": "rel",
+      "m": "Festa de padroeira de paróquia, item 7 dos critérios."
+     },
+     "materia": null,
+     "pend": [
+      "Até quando vai a novena e a programação do dia 12 [A CONFIRMAR]: o post não diz."
+     ],
+     "ressalva": "O perfil @amigosdaguadalupe pode não ser o oficial da paróquia (pendência 8)."
+    }
+   ]
   }
  ],
  "semanaSem": [
@@ -11613,13 +11694,6 @@
    "url": "https://www.instagram.com/p/Dgr5X9KA0ir/",
    "tipo": "Post",
    "texto": "💙🌹 HOJE CELEBRAMOS O ENCERRAMENTO DA FESTA EM LOUVOR À IMACULADA CONCEIÇÃO! 🌹💙 Foram dias de fé, oração, d…"
-  },
-  {
-   "perfil": "amigosdaguadalupe",
-   "data": "08/12",
-   "url": "https://www.instagram.com/p/DgtGuKjy5X5/",
-   "tipo": "Post",
-   "texto": "🌹 7º DIA DA NOVENA Somos convidados a viver mais um momento de fé, oração e devoção à nossa Mãe Santíssima. \ud83d…"
   },
   {
    "perfil": "amigosdaguadalupe",
@@ -11937,13 +12011,6 @@
    "texto": "🎉 VEM AÍ O FESTIVAL DE PRÊMIOS DA PARÓQUIA SANTA RITA DE CÁSSIA! 🎉 Prepare a família e venha viver três dias…"
   },
   {
-   "perfil": "paroquiadecristoreiuberlandia",
-   "data": "07/12",
-   "url": "https://www.instagram.com/p/DgqtZANBt7N/",
-   "tipo": "Post",
-   "texto": "22 ANOS DE AMOR E TOTALIDADE ❤️🌹 Há vocações que se tornam presença marcante na vida de tantas pessoas. Uma v…"
-  },
-  {
    "perfil": "paroquiasantaedwigesuberlandia",
    "data": "07/12",
    "url": "https://www.instagram.com/p/Dgq3ysGBjib/",
@@ -12075,13 +12142,6 @@
    "url": "https://www.instagram.com/p/DgnSKhtpR-y/",
    "tipo": "Post",
    "texto": "1º Domingo do Advento No domingo último, foi dado início a um novo Ano Litúrgico e à nossa caminhada de prepar…"
-  },
-  {
-   "perfil": "santuarioaparecida_udi",
-   "data": "05/12",
-   "url": "https://www.instagram.com/p/DgkSWJXkShO/",
-   "tipo": "Post",
-   "texto": "PROGRAMAÇÃO DO ADVENTO, NATAL E ANO NOVO 🙏🏼 Nesse ano teremos uma programação especial para todo Tempo do Ad…"
   },
   {
    "perfil": "paroquiasaomateusuberlandia",
@@ -12424,7 +12484,7 @@
   "gerado": "09/12/2026",
   "perfis": 37,
   "lidos": 108,
-  "curados": 27
+  "curados": 30
  },
  "clero": [
   {
@@ -26188,7 +26248,10 @@
   "DgtShxuSh06": "2026-12-13",
   "DgtSW5fFyOC": "2026-12-08",
   "DgqSzzpAhuz": "2026-12-15",
-  "DgqWlsiS14k": "2026-12-20"
+  "DgqWlsiS14k": "2026-12-20",
+  "DgqtZANBt7N": "2026-12-11",
+  "DgtGuKjy5X5": "2026-12-12",
+  "DgkSWJXkShO": "2027-01-01"
  },
  "eventoCal": [
   "r1",
@@ -28000,6 +28063,15 @@
   },
   "p58": {
    "t": "O Papa Leão XIV enviou uma carta aos líderes das Igrejas locais e convoca a Igreja a relançar a pastoral familiar e a combater a violência doméstica. Vale rezar pelas famílias da nossa Diocese."
+  },
+  "DgqtZANBt7N": {
+   "t": "Na Paróquia Cristo Rei, no bairro Alvorada, o pároco, Padre Joéds Andrade Castro, completa 22 anos de sacerdócio na sexta-feira, dia 11. A comunidade agradece a Deus por essa caminhada de serviço. Parabéns, Padre Joéds!",
+   "tc": "Na Paróquia Cristo Rei, no Alvorada, o Padre Joéds Andrade Castro completa 22 anos de sacerdócio na sexta-feira, dia 11.",
+   "tema": "jubileus"
+  },
+  "DgtGuKjy5X5": {
+   "t": "Na Paróquia Nossa Senhora de Guadalupe, no bairro Laranjeiras, a comunidade está em novena à padroeira. É na Comunidade Matriz, na Avenida Iraque, 182, com novena às 19h e Santa Missa às 19h30. A festa de Nossa Senhora de Guadalupe é no sábado, dia 12.",
+   "conv": 1
   }
  },
  "temas": {
