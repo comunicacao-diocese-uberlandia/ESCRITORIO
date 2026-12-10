@@ -163,6 +163,12 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
+## 15d. Atualização de 10/12/2026 (versão 12)
+- Cabeçalho: "Notícias de 10/12/2026 · Instagram de 09/12/2026 · versão 12". Instagram não relido: a API oficial foi disparada e não trouxe dados novos; vale a leitura de 09/12.
+- Pautas novas: p58 (Papa convoca a relançar a pastoral familiar, `sim`, sem rascunho porque a leitura da matéria foi negada), p59 (`opcional`), p60 (nota de falecimento da Ir. Mazzarello, `ressalva`), p61 e p62 (`nao`). Última pauta: **p62**. Último rascunho: **r39**.
+- Decisões lidas do banco do artefato: 36 marcações de João (Gaby ainda sem documento).
+- Falharam: Leste 2 e Agência Ecclesia (403), ACI Digital (feed vazio). Não testado: sincronia real com duas contas.
+
 ## 15c. Instagram relido à mão em 09/12/2026 (versão 10)
 - A tarefa das 9h15 disparou, mas terminou em 1 segundo: ela não está presa ao Mac (o app mostra "computador sem nome"), então roda na nuvem, onde não há navegador logado. O Padre JP precisa ligar "Exigir este computador" (Require this computer) na tarefa, no app do Mac.
 - Às 11h15 o Claude leu os 37 perfis pelo navegador do app no Mac, na conversa com o Padre JP: 108 posts na janela de 02/12 a 09/12, 0 erros. Seguiu 3 paróquias: amigosdaguadalupe, paroquiabomjesusuberlandia, capelaniajesusbompastor. Gravou no Supabase e disparou `instagram.yml`.
