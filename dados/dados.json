@@ -1,5 +1,5 @@
 {
- "dia": "10/12/2026",
+ "dia": "11/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,22 +16,22 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 10/12/2026 (coleta das 8h48). Gerou p58 (sim, sem rascunho: a leitura da matéria foi negada), p59 e p62. Matérias não abertas."
+   "nota": "Lida em 11/12/2026 (coleta das 8h38). Gerou p63 (sim, sem rascunho: leitura da matéria sem permissão), p64 e p65. Matérias não abertas."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 10/12/2026: nada novo que mereça pauta (reflexões do Advento e relato de missa em Campina Grande)."
+   "nota": "Lida em 11/12/2026: p66 (opcional)."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
-   "estado": "ok",
-   "nota": "Lido em 10/12/2026: gerou p60 (nota de falecimento, ressalva)."
+   "estado": "falha",
+   "nota": "Falhou em 11/12/2026 na coleta. Sem notícia nova lida."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Falhou em 10/12/2026 (HTTP 403). Não contornado."
+   "nota": "Falhou em 11/12/2026 (HTTP 403). Não contornado."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
@@ -51,12 +51,12 @@
   {
    "nome": "ACI Digital e Agência Ecclesia",
    "estado": "falha",
-   "nota": "Falharam em 10/12/2026 (ACI sem matérias no feed; Ecclesia HTTP 403)."
+   "nota": "Falharam em 11/12/2026 na coleta (sem matérias). Não contornado."
   },
   {
    "nome": "Canção Nova Notícias e Aleteia",
    "estado": "ok",
-   "nota": "Lidas em 10/12/2026. Só a Canção Nova trouxe item avaliado (p61, nao)."
+   "nota": "Lidas em 11/12/2026: p67 (nao, Aleteia). Canção Nova sem pauta nova além do que vem do Vatican News."
   }
  ],
  "pautas": [
@@ -1012,6 +1012,93 @@
    "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igreja-celebra-a-padroeira-da-aviacao.html",
    "perguntas": [],
    "porque": "Festa universal sem relação com as paróquias. Sem pauta.",
+   "formatos": [],
+   "rascunho": null
+  },
+  {
+   "id": "p63",
+   "fonte": "Vatican News",
+   "data": "11/12/2026",
+   "urgencia": "media",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Papa: \"Quem denuncia abuso não trai, mas procura o bem do próprio instituto\"",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-discurso-encontro-prevencao-abusos-vida-consagrada.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Discurso de Leão XIV no encontro sobre prevenção de abusos na vida consagrada (Compromissos Compartilhados da Pontifícia Comissão para a Tutela dos Menores). Mensagem do Papa. Sem rascunho: a leitura da matéria ficou sem permissão em 11/12; escrever depois de ler. Matéria relacionada: vaticannews .../vaticano-compromisso-historico-prevencao-abusos-vida-consagrada.html.",
+   "formatos": [
+    "site",
+    "radio"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p64",
+   "fonte": "Vatican News",
+   "data": "11/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Papa: a paz requer educação, para depor as armas da palavra agressiva",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-artistas-concerto-natal-2026.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Leão XIV recebe artistas e organizadores do Concerto de Natal do Vaticano, que levanta fundos para educação. Mensagem do Papa, sem ligação direta com a vida das paróquias. Matéria não aberta.",
+   "formatos": [
+    "radio"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p65",
+   "fonte": "Vatican News",
+   "data": "11/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "II Pregação do Advento do Pe. Roberto Pasolini, OFMCap",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/segunda-pregacao-advento-2026-pe-roberto-pasolini-vaticano.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Segunda pregação do Advento ao Papa e à Cúria (Judite e Maria, não se resignar). Serve de reflexão de Advento. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p66",
+   "fonte": "CNBB Nacional",
+   "data": "11/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Brasil sediará, pela primeira vez fora de Roma, o III Encontro Internacional sobre Vida Consagrada e Proteção, em 2027",
+   "url": "https://www.cnbb.org.br/brasil-sediara-pela-primeira-vez-fora-de-roma-o-iii-encontro-internacional-sobre-vida-consagrada-e-protecao-em-2027-edicao-atual-reune-300-liderancas-na-italia/",
+   "perguntas": [
+    2
+   ],
+   "porque": "Evento de 23 a 26/11/2027, no Mosteiro de Itaici, em Indaiatuba (SP), segundo o resumo da CNBB. Liga-se à p63. Matéria não aberta; o que importa é o tema e a norma, não o relato.",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p67",
+   "fonte": "Aleteia",
+   "data": "11/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "nao",
+   "titulo": "Futebol: o Papa conseguirá desarmar um clássico que promete ser explosivo?",
+   "url": "https://pt.aleteia.org/2026/12/11/futebol-o-papa-conseguira-desarmar-um-classico-que-promete-ser-explosivo/",
+   "perguntas": [],
+   "porque": "Assunto do futebol italiano, sem relação com a Diocese. Canção Nova cobre o mesmo encontro do Papa com Roma e Lazio.",
    "formatos": [],
    "rascunho": null
   }
@@ -26251,7 +26338,8 @@
   "DgqWlsiS14k": "2026-12-20",
   "DgqtZANBt7N": "2026-12-11",
   "DgtGuKjy5X5": "2026-12-12",
-  "DgkSWJXkShO": "2027-01-01"
+  "DgkSWJXkShO": "2027-01-01",
+  "p66": "2027-11-26"
  },
  "eventoCal": [
   "r1",
@@ -27282,6 +27370,58 @@
     "s": "aprovado",
     "n": "",
     "fm": []
+   },
+   "p60": {
+    "s": "descartado",
+    "n": "",
+    "fm": []
+   },
+   "p58": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-10",
+     "fim": "2026-12-10",
+     "bloco": "destaque",
+     "audio": true
+    }
+   },
+   "p59": {
+    "s": "descartado",
+    "n": "",
+    "fm": []
+   },
+   "DgqtZANBt7N": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "uma",
+     "ini": "2026-12-10",
+     "fim": "2026-12-11",
+     "bloco": "recados",
+     "audio": false
+    }
+   },
+   "DgtGuKjy5X5": {
+    "s": "aprovado",
+    "n": "",
+    "fm": [
+     "radio"
+    ],
+    "radio": {
+     "freq": "todo",
+     "ini": "2026-12-10",
+     "fim": "2026-12-12",
+     "bloco": "recados",
+     "audio": false
+    }
    }
   },
   "ped": {},
@@ -27744,10 +27884,26 @@
    "DgiqL_hJwVx": {
     "s": "rel",
     "n": ""
+   },
+   "p58": {
+    "s": "rel",
+    "n": ""
+   },
+   "p59": {
+    "s": "loc",
+    "n": ""
+   },
+   "DgqtZANBt7N": {
+    "s": "rel",
+    "n": ""
+   },
+   "DgtGuKjy5X5": {
+    "s": "rel",
+    "n": ""
    }
   },
   "v": 8,
-  "dia": "10/12/2026"
+  "dia": "11/12/2026"
  },
  "locucao": {
   "r37": {
