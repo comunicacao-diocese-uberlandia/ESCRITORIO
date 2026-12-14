@@ -1,5 +1,5 @@
 {
- "dia": "11/12/2026",
+ "dia": "14/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,22 +16,22 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 11/12/2026 (coleta das 8h38). Gerou p63 (sim, sem rascunho: leitura da matéria sem permissão), p64 e p65. Matérias não abertas."
+   "nota": "Lida em 14/12/2026 (coleta das 8h58). Gerou p68 e p69 (sim, com rascunho feito só com o resumo; matérias não abertas)."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 11/12/2026: p66 (opcional)."
+   "nota": "Lida em 14/12/2026: p70 (ressalva) e p71 (opcional). Coleta Nacional já estava na p53."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
-   "estado": "falha",
-   "nota": "Falhou em 11/12/2026 na coleta. Sem notícia nova lida."
+   "estado": "ok",
+   "nota": "Lida em 14/12/2026: p72 (nao). Textos de blog de filosofia ignorados."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Falhou em 11/12/2026 (HTTP 403). Não contornado."
+   "nota": "Falhou em 14/12/2026 (HTTP 403). Não contornado."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
@@ -1099,6 +1099,95 @@
    "url": "https://pt.aleteia.org/2026/12/11/futebol-o-papa-conseguira-desarmar-um-classico-que-promete-ser-explosivo/",
    "perguntas": [],
    "porque": "Assunto do futebol italiano, sem relação com a Diocese. Canção Nova cobre o mesmo encontro do Papa com Roma e Lazio.",
+   "formatos": [],
+   "rascunho": null
+  },
+  {
+   "id": "p68",
+   "fonte": "Vatican News",
+   "data": "13/12/2026",
+   "urgencia": "alta",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Leão XIV anuncia a criação de sete novos cardeais em 22 de fevereiro",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-anuncia-nomes-cardeais-consistorio-fevereiro-2027.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Anúncio do Papa após o Angelus de 13/12: Consistório em 22/02/2027. Matéria não aberta; nomes e países [A CONFIRMAR] (vimos só os títulos de Paris e de Angola).",
+   "formatos": [
+    "site",
+    "ig",
+    "radio"
+   ],
+   "rascunho": "r40"
+  },
+  {
+   "id": "p69",
+   "fonte": "Vatican News",
+   "data": "13/12/2026",
+   "urgencia": "media",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Leão XIV: a alegria cristã é uma luz que nenhuma escuridão pode apagar",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-iii-domingo-advento-2026.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Angelus do III Domingo do Advento (Gaudete), 13/12. Mensagem do Papa para a semana do Natal. Matéria não aberta; só o resumo da fonte.",
+   "formatos": [
+    "ig",
+    "radio"
+   ],
+   "rascunho": "r41"
+  },
+  {
+   "id": "p70",
+   "fonte": "CNBB Nacional",
+   "data": "11/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "ressalva",
+   "titulo": "Comissão para a Liturgia e Edições CNBB lançam livro com melodias para o canto da presidência da Eucaristia",
+   "url": "https://www.cnbb.org.br/comissao-episcopal-para-a-liturgia-e-edicoes-cnbb-lancam-livro-com-melodias-para-o-canto-da-presidencia-da-eucaristia/",
+   "perguntas": [
+    1
+   ],
+   "porque": "Subsídio litúrgico para as comunidades. Pode interessar a padres e equipes de liturgia. Matéria não aberta; preço e onde comprar [A CONFIRMAR].",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p71",
+   "fonte": "CNBB Nacional",
+   "data": "11/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Dioceses que precisam de apoio para formar seminaristas e padres podem se inscrever no Comunhão e Partilha",
+   "url": "https://www.cnbb.org.br/dioceses-que-necessitam-apoio-financeiro-para-formacao-de-seminaristas-e-padres-podem-se-inscrever-no-comunhao-e-partilha-da-cnbb/",
+   "perguntas": [
+    2
+   ],
+   "porque": "Projeto aprovado na 50ª Assembleia da CNBB. Prazo e critérios [A CONFIRMAR]. Pode valer para a Diocese, se ela se enquadrar.",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p72",
+   "fonte": "Site da Diocese",
+   "data": "10/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "nao",
+   "titulo": "Tribunal Eclesiástico Diocesano realiza reunião de planejamento institucional para 2027",
+   "url": "https://diocesedeuberlandia.org.br/blog/tribunal-eclesiastico-diocesano-de-uberlandia-realiza-reuniao-de-planejamento-institucional-para-2027/",
+   "perguntas": [],
+   "porque": "Reunião interna de 10/12, já passou. Nota institucional sem efeito para as paróquias.",
    "formatos": [],
    "rascunho": null
   }
@@ -2736,6 +2825,62 @@
     {
      "nome": "Instagram e Facebook",
      "html": "<p>Diretrizes prontas! Mãos à obra!</p>\n<p>No sábado, 5 de dezembro, às 16h, a Diocese lançou as Novas Diretrizes Diocesanas para a Animação Bíblico-Catequética, na Missa no Santuário Diocesano Nossa Senhora Aparecida. A celebração foi presidida pelo Padre Rafael, assessor eclesiástico da Catequese.</p>\n<p>O texto foi reescrito com a participação das foranias e de catequistas, e propõe uma catequese de Iniciação à Vida Cristã, de inspiração catecumenal, voltada ao encontro pessoal com Jesus Cristo. Dom Paulo escreveu a carta de apresentação e pede que o documento seja lido, relido, refletido e posto em prática.</p>\n<p>Catequista, conversa com a coordenação da sua forania. [A CONFIRMAR: onde baixar o documento.]</p>\n<p>Com informações do site da Diocese.</p>\n<p>#DioceseDeUberlândia #Catequese #Diretrizes</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Legenda para redes",
+   "id": "r40",
+   "publicar": "14/12 a 16/12",
+   "pauta": "p68",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "13/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-anuncia-nomes-cardeais-consistorio-fevereiro-2027.html"
+   },
+   "prazo": "Publicar até 16/12",
+   "titulo": "Papa Leão XIV vai criar sete novos cardeais em 22 de fevereiro",
+   "resumo": "Legenda curta sobre o anúncio feito após o Angelus de 13/12.",
+   "pendencias": [
+    "[A CONFIRMAR] Nomes e países dos sete novos cardeais. Só vimos os títulos de Paris e de Angola.",
+    "[A CONFIRMAR] Se há brasileiro na lista.",
+    "Matéria não aberta: texto feito só com o resumo da fonte."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>O Papa Leão XIV anunciou que vai criar sete novos cardeais. O Consistório será no dia 22 de fevereiro de 2027.</p>\n<p>O anúncio foi feito no domingo, 13 de dezembro, ao fim do Angelus, no terceiro domingo do Advento. [A CONFIRMAR: nomes e países.]</p>\n<p>Vamos rezar pelo Papa e por quem receberá essa missão na Igreja.</p>\n<p>Com informações do Vatican News.</p>\n<p>#PapaLeãoXIV #Cardeais #DioceseDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Legenda para redes",
+   "id": "r41",
+   "publicar": "14/12 a 16/12",
+   "pauta": "p69",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "13/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-angelus-iii-domingo-advento-2026.html"
+   },
+   "prazo": "Publicar até 16/12",
+   "titulo": "Angelus do III Domingo do Advento: a alegria que vem de Deus",
+   "resumo": "Legenda curta com a mensagem do Papa no Domingo Gaudete.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. Conferir se há trecho curto para citar."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>\"A alegria cristã é uma luz que nenhuma escuridão pode apagar.\"</p>\n<p>No Angelus de domingo, 13 de dezembro, terceiro do Advento, o Papa Leão XIV convidou a cultivar a alegria que nasce de Deus.</p>\n<p>Que a semana do Natal nos encontre de coração aberto e em paz.</p>\n<p>Com informações do Vatican News.</p>\n<p>#Advento #PapaLeãoXIV #DioceseDeUberlândia</p>"
     }
    ]
   }
@@ -26339,7 +26484,11 @@
   "DgqtZANBt7N": "2026-12-11",
   "DgtGuKjy5X5": "2026-12-12",
   "DgkSWJXkShO": "2027-01-01",
-  "p66": "2027-11-26"
+  "p66": "2027-11-26",
+  "p68": "2027-02-22",
+  "r40": "2027-02-22",
+  "p69": "2026-12-13",
+  "r41": "2026-12-13"
  },
  "eventoCal": [
   "r1",
@@ -28228,6 +28377,12 @@
   "DgtGuKjy5X5": {
    "t": "Na Paróquia Nossa Senhora de Guadalupe, no bairro Laranjeiras, a comunidade está em novena à padroeira. É na Comunidade Matriz, na Avenida Iraque, 182, com novena às 19h e Santa Missa às 19h30. A festa de Nossa Senhora de Guadalupe é no sábado, dia 12.",
    "conv": 1
+  },
+  "p68": {
+   "t": "O Papa Leão XIV anunciou que vai criar sete novos cardeais. O Consistório será na segunda-feira, 22 de fevereiro de 2027. O anúncio foi feito no domingo, 13 de dezembro, depois do Angelus. Vamos rezar pelo Papa e por quem vai receber essa missão."
+  },
+  "p69": {
+   "t": "No Angelus do terceiro domingo do Advento, 13 de dezembro, o Papa Leão XIV lembrou que a alegria cristã é uma luz que nenhuma escuridão pode apagar. Ele convidou todos a cultivar a alegria que nasce de Deus, já pertinho do Natal."
   }
  },
  "temas": {

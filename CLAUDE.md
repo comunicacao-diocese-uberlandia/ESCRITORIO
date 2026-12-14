@@ -163,6 +163,12 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
+## 15f. Atualização de 14/12/2026 (versão 15)
+- Cabeçalho: "Notícias de 14/12/2026 · Instagram de 09/12/2026 · versão 15". Instagram não relido (a coleta mais recente é de 10/12, não de hoje; mantida a leitura de 09/12).
+- Pautas novas: p68 (Papa anuncia 7 cardeais em 22/02/2027, `sim`, r40), p69 (Angelus do Gaudete, `sim`, r41), p70 (livro de melodias da CNBB, `ressalva`), p71 (`opcional`), p72 (`nao`). Última pauta: **p72**. Último rascunho: **r41**. Rascunhos feitos só com o resumo da fonte (matérias não abertas).
+- Decisões lidas do banco do artefato: João e Gaby (já fundidas, 0 novas).
+- Falharam: Leste 2 (403), ACI Digital e Agência Ecclesia. Não testado: sincronia real com duas contas.
+
 ## 15e. Atualização de 11/12/2026 (versão 14)
 - Cabeçalho: "Notícias de 11/12/2026 · Instagram de 09/12/2026 · versão 14". Instagram não relido (API oficial sem dados novos; vale a leitura de 09/12).
 - Pautas novas: p63 (Papa sobre denúncia de abuso na vida consagrada, `sim`, sem rascunho: leitura da matéria sem permissão), p64 e p65 (`opcional`), p66 (`opcional`, evento 2027), p67 (`nao`). Última pauta: **p67**. Último rascunho: **r39**.
