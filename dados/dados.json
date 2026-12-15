@@ -1,5 +1,5 @@
 {
- "dia": "14/12/2026",
+ "dia": "15/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,22 +16,22 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 14/12/2026 (coleta das 8h58). Gerou p68 e p69 (sim, com rascunho feito só com o resumo; matérias não abertas)."
+   "nota": "Lida em 15/12/2026 (coleta das 8h45). Gerou p73 (sim, com r42 feito só com o resumo), p74 e p75. Matérias não abertas."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 14/12/2026: p70 (ressalva) e p71 (opcional). Coleta Nacional já estava na p53."
+   "nota": "Lida em 15/12/2026: p76 e p77 (opcional). Cardeais e Coleta já estavam em p68 e p53."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lida em 14/12/2026: p72 (nao). Textos de blog de filosofia ignorados."
+   "nota": "Lida em 15/12/2026: sem matéria nova desde p72 (só textos de blog de filosofia, ignorados)."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Falhou em 14/12/2026 (HTTP 403). Não contornado."
+   "nota": "Falhou em 15/12/2026 (HTTP 403). Não contornado."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
@@ -51,12 +51,12 @@
   {
    "nome": "ACI Digital e Agência Ecclesia",
    "estado": "falha",
-   "nota": "Falharam em 11/12/2026 na coleta (sem matérias). Não contornado."
+   "nota": "Falharam em 15/12/2026 na coleta (sem matérias). Não contornado."
   },
   {
    "nome": "Canção Nova Notícias e Aleteia",
    "estado": "ok",
-   "nota": "Lidas em 11/12/2026: p67 (nao, Aleteia). Canção Nova sem pauta nova além do que vem do Vatican News."
+   "nota": "Lidas em 15/12/2026: sem pauta além do que vem do Vatican News e da CNBB."
   }
  ],
  "pautas": [
@@ -1189,6 +1189,97 @@
    "perguntas": [],
    "porque": "Reunião interna de 10/12, já passou. Nota institucional sem efeito para as paróquias.",
    "formatos": [],
+   "rascunho": null
+  },
+  {
+   "id": "p73",
+   "fonte": "Vatican News",
+   "data": "15/12/2026",
+   "urgencia": "alta",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Papa divulga a mensagem para o 60º Dia Mundial da Paz: \"Desarmar a tecnologia, servir a paz\"",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-mensagem-dia-mundial-paz-2027-desarmar-ia.html",
+   "perguntas": [
+    2,
+    3
+   ],
+   "porque": "Mensagem do Papa para o Dia Mundial da Paz (1º de janeiro de 2027). Tema: \"Desarmar a tecnologia, servir a paz. A política como responsabilidade preventiva\". Alerta para o uso da inteligência artificial no setor militar. Matéria não aberta; só o resumo da fonte. Trechos e pontos do texto [A CONFIRMAR].",
+   "formatos": [
+    "site",
+    "ig",
+    "radio"
+   ],
+   "rascunho": "r42"
+  },
+  {
+   "id": "p74",
+   "fonte": "Vatican News e CNBB",
+   "data": "14/12/2026",
+   "urgencia": "media",
+   "prazo": "",
+   "rec": "ressalva",
+   "titulo": "Morte do cacique Raoni Metuktire, aos 94 anos; CNBB envia nota de pesar",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/amazonia-despede-cacique-raoni-metuktire.html",
+   "perguntas": [],
+   "porque": "Morreu em 14/12, em Mato Grosso. A CNBB enviou nota de pesar (https://www.cnbb.org.br/cnbb-envia-nota-de-pesar-pelo-falecimento-do-cacique-raoni-metuktire/). Nota de falecimento só sai com aprovação do Padre JP. Se a Diocese quiser se manifestar, usar só o que a nota da CNBB traz. Matéria não aberta.",
+   "formatos": [
+    "ig"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p75",
+   "fonte": "Vatican News",
+   "data": "14/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Leão XIV ao clero italiano: não gastar energia apenas para conservar estruturas",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-ao-clero-nao-gastar-energia-apenas-para-conservar.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Discurso ao clero da Itália sobre abandonar estruturas que já não favorecem a transmissão da fé. Pode inspirar conversa com os padres, mas é endereçado ao clero italiano. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p76",
+   "fonte": "CNBB Nacional",
+   "data": "14/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "A preocupação e a proximidade do Papa com os afetados por eventos climáticos na América Latina",
+   "url": "https://www.cnbb.org.br/preocupacao-proximidade-papa-afetados-eventos-climaticos-na-america-latina/",
+   "perguntas": [
+    2
+   ],
+   "porque": "O Papa reza pelas populações atingidas e pediu a proteção de Nossa Senhora de Guadalupe. A matéria cita também situações no Brasil. Pode virar intenção de oração. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p77",
+   "fonte": "CNBB Nacional",
+   "data": "14/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "\"O Emanuel\", reflexão de Dom Paulo Mendes Peixoto, Arcebispo de Uberaba (MG)",
+   "url": "https://www.cnbb.org.br/dom-paulo-mendes-o-emanuel/",
+   "perguntas": [
+    2
+   ],
+   "porque": "Artigo de um bispo de Minas sobre o Advento (Is 7,14). Texto de terceiros: se usar, só trecho curto com crédito. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
    "rascunho": null
   }
  ],
@@ -2881,6 +2972,34 @@
     {
      "nome": "Instagram e Facebook",
      "html": "<p>\"A alegria cristã é uma luz que nenhuma escuridão pode apagar.\"</p>\n<p>No Angelus de domingo, 13 de dezembro, terceiro do Advento, o Papa Leão XIV convidou a cultivar a alegria que nasce de Deus.</p>\n<p>Que a semana do Natal nos encontre de coração aberto e em paz.</p>\n<p>Com informações do Vatican News.</p>\n<p>#Advento #PapaLeãoXIV #DioceseDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Legenda para redes",
+   "id": "r42",
+   "publicar": "15/12 a 17/12",
+   "pauta": "p73",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "15/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-mensagem-dia-mundial-paz-2027-desarmar-ia.html"
+   },
+   "prazo": "Publicar até 17/12",
+   "titulo": "Mensagem do Papa para o Dia Mundial da Paz de 2027",
+   "resumo": "Legenda curta com o tema da mensagem do Papa para o 60º Dia Mundial da Paz.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] trecho curto para citar.",
+    "Conferir o dia da publicação: o Dia Mundial da Paz é 1º de janeiro de 2027."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>O Papa Leão XIV divulgou a mensagem para o 60º Dia Mundial da Paz.</p>\n<p>O tema é \"Desarmar a tecnologia, servir a paz. A política como responsabilidade preventiva\".</p>\n<p>O Papa alerta para o risco de o uso da inteligência artificial no campo militar levar a máquina a decidir por nós. [A CONFIRMAR: trecho curto da mensagem.]</p>\n<p>Que neste Natal rezemos pela paz.</p>\n<p>Com informações do Vatican News.</p>\n<p>#DiaMundialDaPaz #PapaLeãoXIV #DioceseDeUberlândia</p>"
     }
    ]
   }
@@ -26488,7 +26607,10 @@
   "p68": "2027-02-22",
   "r40": "2027-02-22",
   "p69": "2026-12-13",
-  "r41": "2026-12-13"
+  "r41": "2026-12-13",
+  "p73": "2026-12-15",
+  "r42": "2026-12-15",
+  "p74": "2026-12-14"
  },
  "eventoCal": [
   "r1",
@@ -28383,6 +28505,9 @@
   },
   "p69": {
    "t": "No Angelus do terceiro domingo do Advento, 13 de dezembro, o Papa Leão XIV lembrou que a alegria cristã é uma luz que nenhuma escuridão pode apagar. Ele convidou todos a cultivar a alegria que nasce de Deus, já pertinho do Natal."
+  },
+  "r42": {
+   "t": "O Papa Leão XIV divulgou a mensagem para o Dia Mundial da Paz, que a Igreja celebra em primeiro de janeiro. O tema é \"Desarmar a tecnologia, servir a paz\". O Papa alerta para o uso da inteligência artificial em guerras. Vamos rezar pela paz neste Natal."
   }
  },
  "temas": {

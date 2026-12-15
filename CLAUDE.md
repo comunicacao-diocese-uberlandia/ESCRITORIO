@@ -163,6 +163,12 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
+## 15g. Atualização de 15/12/2026 (versão 16)
+- Cabeçalho: "Notícias de 15/12/2026 · Instagram de 09/12/2026 · versão 16". Instagram não relido (a coleta mais recente é de 11/12, não de hoje; mantida a leitura de 09/12).
+- Pautas novas: p73 (mensagem do Papa para o Dia Mundial da Paz 2027, `sim`, r42), p74 (morte do cacique Raoni, `ressalva`), p75, p76 e p77 (`opcional`). Última pauta: **p77**. Último rascunho: **r42**. Rascunho feito só com o resumo da fonte (matérias não abertas).
+- Decisões lidas do banco do artefato: João e Gaby (já fundidas, 0 novas).
+- Falharam: Leste 2 (403), ACI Digital e Agência Ecclesia. Não testado: sincronia real com duas contas.
+
 ## 15f. Atualização de 14/12/2026 (versão 15)
 - Cabeçalho: "Notícias de 14/12/2026 · Instagram de 09/12/2026 · versão 15". Instagram não relido (a coleta mais recente é de 10/12, não de hoje; mantida a leitura de 09/12).
 - Pautas novas: p68 (Papa anuncia 7 cardeais em 22/02/2027, `sim`, r40), p69 (Angelus do Gaudete, `sim`, r41), p70 (livro de melodias da CNBB, `ressalva`), p71 (`opcional`), p72 (`nao`). Última pauta: **p72**. Último rascunho: **r41**. Rascunhos feitos só com o resumo da fonte (matérias não abertas).
