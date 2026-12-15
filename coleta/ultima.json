@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T11:58:21.669Z",
+ "gerado": "2026-12-15T11:45:16.428Z",
  "janelaDias": 7,
  "fontes": [
   {
@@ -31,7 +31,7 @@
    "url": "https://diocesedeuberlandia.org.br/blog/",
    "feed": "https://diocesedeuberlandia.org.br/feed/",
    "estado": "ok",
-   "n": 8,
+   "n": 6,
    "erro": ""
   },
   {
@@ -70,6 +70,146 @@
  "noticias": [
   {
    "fonte": "Vatican News (português)",
+   "titulo": "Angola. Morte de criança de 3 anos expõe precariedade dos serviços de saúde no Moxico",
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-bispos-angola-precariedade-servicos-saude-populacao-rural.html",
+   "iso": "2026-12-15",
+   "resumo": "O Bispo do Luena (Angola), Dom Martín Alfredo Lasarte Topolansky, denuncia funcionamento irregular do único posto de saúde da região, falta de medicamentos e apela à intervenção urgente do Executivo para evitar novas tragédias. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "A Amazônia se despede do cacique Raoni Metuktire",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/amazonia-despede-cacique-raoni-metuktire.html",
+   "iso": "2026-12-15",
+   "resumo": "A morte do histórico líder do povo Mẽbêngôkre/Kayapó, ocorrida neste dia 14 de dezembro no Mato Grosso, Brasil, aos 94 anos, deixa um profundo legado de resistência, sabedoria e compromisso com a defesa dos territórios indígenas e a proteção da Amazônia. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O Papa: que a política desarme a tecnologia para servir à paz",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-mensagem-dia-mundial-paz-2027-desarmar-ia.html",
+   "iso": "2026-12-15",
+   "resumo": "A mensagem de Leão XIV para o 60º Dia Mundial da Paz tem como tema \"Desarmar a tecnologia, servir a paz. A política como responsabilidade preventiva\". O Pontífice alerta para o risco de que o uso da inteligência artificial no setor militar a leve a tomar \"decisões por nós\", quand"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Evangelho de 15 de dezembro",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-15-dezembro-2026-dom-mario-spaki.html",
+   "iso": "2026-12-15",
+   "resumo": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Mateus 21,28-32 Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Gana: religiosas semeiam esperança em terra marcada pela violência",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/projeto-sisters-religiosas-gana-esperanca-violencia-politica-26.html",
+   "iso": "2026-12-15",
+   "resumo": "Em Sankore, palco de recorrentes violências políticas, as religiosas da Congregação das Filhas da Santíssima Trindade promovem a cultura da paz através da educação. Dos 20 alunos de 2017 aos 540 de hoje, a história de uma escola que nasceu para oferecer um futuro diferente às nov"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Cardeal Parolin defende diálogo e paz em conversa com presidente do Irã",
+   "url": "https://noticias.cancaonova.com/igreja/cardeal-parolin-defende-dialogo-e-paz-em-conversa-com-presidente-do-ira/",
+   "iso": "2026-12-15",
+   "resumo": "Durante o telefonema, purpurado ressaltou a necessidade de proteger a população civil e garantir o respeito à dignidade humana e à liberdade religiosa Continue lendo → O post Cardeal Parolin defende diálogo e paz em conversa com presidente do Irã apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Missionário da Canção Nova cria plataforma para comunicadores católicos",
+   "url": "https://noticias.cancaonova.com/cancao-nova/missionario-da-cancao-nova-cria-plataforma-para-comunicadores-catolicos/",
+   "iso": "2026-12-15",
+   "resumo": "Companhia de Pesca, criada por Adailton Batista, da Comunidade Canção Nova, venceu Prêmio de Comunicação Cristo Rei, da Arquidiocese de Belo Horizonte (MG) Continue lendo → O post Missionário da Canção Nova cria plataforma para comunicadores católicos apareceu primeiro em Notícia"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "CNBB expressa pesar pela morte do cacique Raoni Metuktire",
+   "url": "https://noticias.cancaonova.com/brasil/cnbb-expressa-pesar-pela-morte-do-cacique-raoni-metuktire/",
+   "iso": "2026-12-15",
+   "resumo": "Cacique Raoni Metuktire faleceu aos 94 anos de idade nesta segunda-feira, 14 Continue lendo → O post CNBB expressa pesar pela morte do cacique Raoni Metuktire apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "Como o diabo quer que imitemos a Deus?",
+   "url": "https://pt.aleteia.org/2026/12/15/como-o-diabo-quer-que-imitemos-a-deus/",
+   "iso": "2026-12-15",
+   "resumo": "A Igreja sempre pediu a seus filhos que imitassem a Deus. Mas um concorrente formidável também se esforça para nos oferecer esse programa: o diabo! Como se pode suspeitar, a imitação de Deus que o diabo apresenta às nossas mentes é o oposto daquela que a fé cristã nos pede para c"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "A pergunta de Jonathan Roumie que poderia mudar o seu Natal",
+   "url": "https://pt.aleteia.org/2026/12/15/a-pergunta-de-jonathan-roumie-que-poderia-mudar-o-seu-natal/",
+   "iso": "2026-12-15",
+   "resumo": "Jonathan Roumie, o intérprete de Jesus em The Chosen, lançou um desafio incomum neste 8 de dezembro, no Instagram, para o Advento. E se este Natal fosse o último? A pergunta pode parecer brutal e bem distante das preocupações do Advento, entre os presentes a comprar, os preparati"
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "O Natal: Luz que nasce, até mesmo nas noites mais escuras",
+   "url": "https://pt.aleteia.org/2026/12/15/o-natal-luz-que-nasce-ate-mesmo-nas-noites-mais-escuras/",
+   "iso": "2026-12-15",
+   "resumo": "É justamente nesses momentos que o Natal nos convida a recordar uma das verdades mais bonitas da fé cristã: a luz não precisa esperar que a escuridão desapareça para nascer. O verdadeiro significado do Natal não está nas mesas fartas, nos presentes embrulhados, nas luzes espalhad"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Parolin fala por telefone com presidente do Irã: proximidade do Papa com o povo iraniano",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/telefonema-cardeal-secretario-estado-presidente-republica-ira.html",
+   "iso": "2026-12-14",
+   "resumo": "Entre outros, o secretário de Estado do Vaticano ressaltou o valor inviolável da vida e da dignidade de cada pessoa, bem como a importância da liberdade religiosa, inclusive em sua dimensão comunitária e institucional. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Leão XIV: viver o silêncio como um espaço para ouvir o canto de paz que o Natal anuncia",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-concerto-natal-vaticano-silencio-canto-paz.html",
+   "iso": "2026-12-14",
+   "resumo": "Em sua saudação ao final do Concerto de Natal na Sala Paulo VI, o Papa enfatizou que a \"quietude do coração\", \"capaz de esperar e escutar, é certamente um recurso a ser redescoberto e preservado\". Ele também lembrou que São João da Cruz, em seu Cântico Espiritual, fala de uma \"mú"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Mestres e artesãos do silêncio: uma linguagem que restitui dignidade ao ser humano",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mestres-artesaos-silencio-dicasterio-cultura-tolentino-mendonca.html",
+   "iso": "2026-12-14",
+   "resumo": "À margem da audiência com Leão XIV, alguns dos participantes do encontro “Artesãos e Mestres Culturais do Silêncio”, promovido pelo Dicastério para a Cultura e a Educação, encontraram-se com os jornalistas na Sala de Imprensa da Santa Sé para continuar a refletir à luz das palavr"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Moçambique. Paróquia de Nossa Senhora das Graças de Murrupula já tem novo pároco",
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/mocambique-igreja-paroquias-familias-jovens-criancas-justica.html",
+   "iso": "2026-12-14",
+   "resumo": "A Paróquia de Nossa Senhora das Graças de Murrupula, na Arquidiocese de Nampula, norte de Moçambique, já conta com novo pároco. Trata-se do Padre Cornélio Nahaco, que assumiu oficialmente a missão pastoral no último sábado, 12 de dezembro, durante uma celebração eucarística presi"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Leão XIV ao clero: não gastar energia apenas para conservar estruturas",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-ao-clero-nao-gastar-energia-apenas-para-conservar.html",
+   "iso": "2026-12-14",
+   "resumo": "Discurso ao clero italiano retoma um desafio que o Documento de Aparecida já apontava há quase 20 anos: abandonar estruturas ultrapassadas, que já não favorecem a transmissão da fé Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Patriarca Pizzaballa visita igrejas de Taybeh, na Cisjordânia",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-visita-igrejas-taybeh-vandalizadas-colonos-israel.html",
+   "iso": "2026-12-14",
+   "resumo": "O cardeal patriarca latino de Jerusalém esteve ontem, domingo, 13 de dezembro, na igreja latina do Cristo Redentor e na igreja greco-católica melquita de São Jorge, recentemente atingida por um ataque de colonos. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Leão XIV: a paz começa em consciências capazes de fazer silêncio e refletir",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-artistas-silencio-dicasterio-cultura-vaticano.html",
+   "iso": "2026-12-14",
+   "resumo": "Ao receber em audiência os participantes do encontro \"Artesãos e mestres culturais do silêncio\", promovido pelo Dicastério para a Cultura e a Educação, Leão XIV destacou o valor do silêncio no mundo atual: \"O silêncio pode neutralizar a violência e propiciar o entendimento, pois "
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Bispos de Nampula condenam massacres em Cabo Delgado e exigem fim imediato da guerra",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/cabo-delgado-violencia-bispos-protecao-populacao-direitos.html",
+   "iso": "2026-12-14",
+   "resumo": "Os Bispos Católicos da Província Eclesiástica de Nampula condenam os massacres de populações indefesas em Cabo Delgado e exigem o fim imediato da violência armada que afecta o norte de Moçambique desde Outubro de 2017. A posição foi manifestada esta segunda-feira, 14 de Dezembro,"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Líbano: Dom Chami faz apelo ao jejum e à oração pela paz",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/libano-paz-guerra-israel-oriente-medio-beirut-chamas-igreja.html",
+   "iso": "2026-12-14",
+   "resumo": "Diante do agravamento da violência e do sofrimento dos povos do Oriente Médio, o bispo auxiliar patriarcal de Antioquia convida à oração, ao jejum e à adoração. Em uma carta pastoral dirigida aos fiéis da Igreja Greco-Melquita Católica e a todas as pessoas de boa vontade, o arceb"
+  },
+  {
+   "fonte": "Vatican News (português)",
    "titulo": "Lusofonias – MIÑÁN, o Irmãozinho",
    "url": "https://www.vaticannews.va/pt/africa/news/2026-12/migracoes-mediterraneo-violencia-media-papa-francisco-natal.html",
    "iso": "2026-12-14",
@@ -81,6 +221,13 @@
    "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igreja-papa-francisco-paz-terra-santa-cymerman-paz-siria-media.html",
    "iso": "2026-12-14",
    "resumo": "O jornalista Henrique Cymerman recorda a relação que criou com o Papa Francisco e as iniciativas para a paz na Terra Santa que ajudou a construir. Confessa que a publicação do livro “Querido irmão” é quase uma forma de terapia para superar o falecimento do Santo Padre que faria 9"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Advento de oração e solidariedade em Mianmar",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/myanmar-advento-comunidades-catolicas-oracao-solidariedade.html",
+   "iso": "2026-12-14",
+   "resumo": "As iniciativas de oração e solidariedade ocorrem em um país que ainda se recupera de uma grave crise humanitária. Segundo dados das Nações Unidas, em Mianmar há mais de 4 milhões de deslocados internos. O plano Humanitário da ONU para 2027 calcula também que 14,8 milhões de pesso"
   },
   {
    "fonte": "Vatican News (português)",
@@ -98,10 +245,136 @@
   },
   {
    "fonte": "Vatican News (português)",
+   "titulo": "Cem anos de missão dos jesuítas em Hong Kong",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/cem-anos-missao-padres-jesuitas-hong-kong.html",
+   "iso": "2026-12-14",
+   "resumo": "A Companhia de Jesus celebra cem anos de presença missionária em Hong Kong, iniciada em dezembro de 1926, com a chegada dos jesuítas irlandeses George Byrne e John Neary. Ao longo de um século, os religiosos desenvolveram um amplo trabalho nas áreas da educação, formação sacerdot"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "A nova Diocese de Katmandu: \"Nosso Deus é um Deus de surpresas\"",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/nepal-nasce-diocese-katmandu-padre-pio-jose-perumana.html",
+   "iso": "2026-12-14",
+   "resumo": "Em 7 de dezembro do corrente, o Santo Padre elevou à categoria de Diocese o Vicariato Apostólico do Nepal, denominando-o Diocese de Katmandu (Nepal), mantendo inalterada sua configuração territorial e tornando-o imediatamente sujeito à Santa Sé. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Um concerto em favor das crianças da Faixa de Gaza",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/roma-paroquia-gregorio-vii-concerto-beneficente-criancas-gaza.html",
+   "iso": "2026-12-14",
+   "resumo": "Em nome da música e da solidariedade às crianças de Gaza, a igreja de São Gregório VII, em Roma, recebe nesta noite o “Encontro de Natal em Música”. O coral “Vozes pela Terra Santa” se apresenta acompanhado pela orquestra da Academia Musical São Pedro. O organizador, padre Pierre"
+  },
+  {
+   "fonte": "Vatican News (português)",
    "titulo": "Novo desafio na cultura digital",
    "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/novo-desafio-na-cultura-digital-padre-gerson-schmidt.html",
    "iso": "2026-12-14",
    "resumo": "\"A irrupção tecnológica causada pelas inteligências artificiais favorecerá cenários de desafios e de oportunidades para a ação evangelizadora da Igreja. Estes cenários podem apresentar diversas situações que irão dos dilemas éticos, à eventual alteração do ethos religioso católic"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "No Vaticano, a música de Bach para celebrar e meditar o Natal",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/concerto-natal-vaticano-bach-academia-nacional-santa-cecilia.html",
+   "iso": "2026-12-14",
+   "resumo": "A Orquestra e o Coro da Academia Nacional de Santa Cecília retornam à Sala Paulo VI no final da tarde desta segunda-feira, 14 de dezembro, com um concerto em homenagem a Leão XIV, sob a regência de Enrico Onofri, que estreia à frente da instituição romana. O concerto será transmi"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "CNBB envia “Nota de Pesar” pelo falecimento do cacique Raoni Metuktire",
+   "url": "https://www.cnbb.org.br/cnbb-envia-nota-de-pesar-pelo-falecimento-do-cacique-raoni-metuktire/",
+   "iso": "2026-12-14",
+   "resumo": "O cacique atuou em defesa da Amazônia e pela demarcação de terras indígenas no paí. Liderança indígena importante do Brasil e no mundo, Raoni foi ouvido por diversos presidentes da República. A Conferência Nacional dos Bispos do Brasil (CNBB) enviou uma nota de pesar"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Nova data para oficina sobre mobilização de recursos para projetos de patrimônio cultural na Lei Rouanet",
+   "url": "https://www.cnbb.org.br/nova-data-oficina-mobilizacao-recursos-projetos-patrimonio-cultural-lei-rouanet/",
+   "iso": "2026-12-14",
+   "resumo": "A formação agora será oferecida nos dias 27 e 28 de janeiro. Iniciativa integra a Jornada Nacional de Mobilização sobre Investimentos e Promoção do Patrimônio Cultural e busca contribuir para o planejamento e a mobilização de recursos para projetos culturais no âmbito da Lei Roua"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Dom Carlos José toma posse em Limeira e diocese de Apucarana elege administrador",
+   "url": "https://www.cnbb.org.br/dom-carlos-jose-posse-limeira-administrador-diocesano-apucarana/",
+   "iso": "2026-12-14",
+   "resumo": "Dom Carlos José de Oliveira tomou posse como 7º bispo diocesano de Limeira no último sábado, 12, durante celebração eucarística na Catedral Nossa Senhora das Dores. Em Apucarana (PR), o colégio de consultores escolheu monsenhor João Ozório de Oliveira, como administrador diocesan"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "A preocupação e proximidade do Papa aos afetados por eventos climáticos na América Latina",
+   "url": "https://www.cnbb.org.br/preocupacao-proximidade-papa-afetados-eventos-climaticos-na-america-latina/",
+   "iso": "2026-12-14",
+   "resumo": "Papa Leão XIV acompanha com a oração as populações afetadas e agradeceu aos que estão trabalhando para prestar-lhes assistência. Pontífice pediu a Nossa Senhora de Guadalupe \"que as proteja e as cubra com seu manto maternal\". Também o Brasil enfrenta situações relacionadas ao cli"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "O Emanuel",
+   "url": "https://www.cnbb.org.br/dom-paulo-mendes-o-emanuel/",
+   "iso": "2026-12-14",
+   "resumo": "Dom Paulo Mendes Peixoto Arcebispo de Uberaba (MG) A profecia de Isaías (7,14) agora se concretiza, porque Deus vem estar com o ser humano. Na antiga e nova tradição dos cristãos, a figura do Emanuel se consolida no nascimento de Jesus Cristo, como presença constante salvadora de"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Leão XIV anuncia a criação de sete novos cardeais em 22 de fevereiro de 2027",
+   "url": "https://www.cnbb.org.br/leao-xiv-anuncia-a-criacao-de-sete-novos-cardeais-em-22-de-fevereiro/",
+   "iso": "2026-12-14",
+   "resumo": "O Papa Leão XIV anunciou neste domingo, 13 de dezembro, após a oração do Angelus, que criará sete novos cardeais no próximo dia 22 de fevereiro, primeiro dia do Consistório já convocado. A decisão ampliará o Colégio Cardinalício com novos membros chamados a colaborar mais estreit"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "A Coleta para a Evangelização e o compromisso social, comunitário e missionário da Igreja",
+   "url": "https://www.cnbb.org.br/dom-anuar-coleta-para-a-evangelizacao-compromisso-social-comunitario-missionario-igreja/",
+   "iso": "2026-12-14",
+   "resumo": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) A realização da Coleta Nacional da Campanha para a Evangelização no Domingo Gaudete abre uma oportunidade preciosa para olhar além das paredes do templo e compreender o alcance concreto da fé cristã na vida cotidiana. Embora o "
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "“Tire as sandálias dos pés, pois o lugar em que estas é terra sagrada” (Ex 3,5)",
+   "url": "https://www.cnbb.org.br/dom-carlos-jose-tire-as-sandalias-dos-pes-pois-o-lugar-em-que-estas-e-terra-sagrada/",
+   "iso": "2026-12-14",
+   "resumo": "Dom Carlos José de Oliveira Bispo da Diocese de Limeira (SP) Irmãos e irmãs, já querido povo da Diocese de Limeira! Neste tempo favorável, no qual aguardamos a vinda do Salvador, O Menino Deus, o Verbo Encarnado, eu, apenas um indigno servo do Senhor, sinto-me honrado por poder v"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "A alegria que nasce da presença do Senhor",
+   "url": "https://www.cnbb.org.br/dom-orani-a-alegria-que-nasce-da-presenca-do-senhor/",
+   "iso": "2026-12-14",
+   "resumo": "Dom Orani João, Cardeal Tempesta, O. Cist. Arcebispo de São Sebastião do Rio de Janeiro (RJ) No Terceiro Domingo do Advento, a Palavra de Deus nos convida a testemunhar a Luz verdadeira e a preparar o coração para o Natal Chegamos ao Terceiro Domingo do Advento, tradicionalmente "
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "A alegria de quem não precisa ser o centro",
+   "url": "https://www.cnbb.org.br/dom-anuar-a-alegria-de-quem-nao-precisa-ser-o-centro/",
+   "iso": "2026-12-14",
+   "resumo": "Dom Anuar Battisti Arcebispo Emérito de Maringá (PR) No 3º Domingo do Advento, a liturgia nos convida a desacelerar o passo, abandonar o peso das aparências e reconhecer a luz discreta de Deus que já habita o nosso cotidiano. Queridos irmãos e irmãs, chegamos ao terceiro domingo "
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Papa: silêncio é fundamental para toda experiência espiritual",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-silencio-e-fundamental-para-toda-experiencia-espiritual/",
+   "iso": "2026-12-14",
+   "resumo": "Leão XIV participou nesta segunda-feira, 14, de um Concerto de Natal realizado na Sala Paulo VI Continue lendo → O post Papa: silêncio é fundamental para toda experiência espiritual apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "A gratidão dos futuros cardeais: a serviço do Papa com amor e lealdade",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/a-gratidao-dos-futuros-cardeais-a-servico-do-papa-com-amor-e-lealdade/",
+   "iso": "2026-12-14",
+   "resumo": "Vários cardeais eleitos expressam sua gratidão ao Papa Leão XIV por sua nomeação e comprometem-se a servir ao Papa e à Igreja com fidelidade e dedicação Continue lendo → O post A gratidão dos futuros cardeais: a serviço do Papa com amor e lealdade apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Só quem sabe ficar em silêncio é capaz de ouvir o outro, afirma Papa",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/so-quem-sabe-ficar-em-silencio-e-capaz-de-ouvir-o-outro-afirma-papa/",
+   "iso": "2026-12-14",
+   "resumo": "Em audiência com participantes de encontro dos “artesãos e mestres culturais do silêncio”, Leão XIV frisou necessidade de saber escutar para promover a paz Continue lendo → O post Só quem sabe ficar em silêncio é capaz de ouvir o outro, afirma Papa apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Abertas as inscrições para projeto que auxilia formação de seminaristas",
+   "url": "https://noticias.cancaonova.com/igreja/abertas-as-inscricoes-para-projeto-que-auxilia-formacao-de-seminaristas/",
+   "iso": "2026-12-14",
+   "resumo": "O projeto \"Comunhão e Partilha\" é uma colaboração entre as igrejas do país para apoiar a formação de seminaristas, especialmente em dioceses menores Continue lendo → O post Abertas as inscrições para projeto que auxilia formação de seminaristas apareceu primeiro em Notícias ."
   },
   {
    "fonte": "Canção Nova Notícias",
@@ -293,27 +566,6 @@
    "resumo": "Durante pregação no Hosana Brasil, sacerdote refletiu sobre como as feridas do passado podem se transformar em caminhos de santidade e conversão Continue lendo → O post Padre Fábio: feridas do passado podem gerar santidade e conversão hoje apareceu primeiro em Notícias ."
   },
   {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Leão XIV: a alegria cristã é uma luz que nenhuma escuridão pode apagar",
-   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/leao-xiv-a-alegria-crista-e-uma-luz-que-nenhuma-escuridao-pode-apagar/",
-   "iso": "2026-12-13",
-   "resumo": "No Angelus do III Domingo do Advento, o Papa convidiu a cultivar a alegria que nasce de Deus, aproximar-se de quem sofre e transformar palavras em sinais de paz Continue lendo → O post Leão XIV: a alegria cristã é uma luz que nenhuma escuridão pode apagar apareceu primeiro em Not"
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Patos mergulhões são destaque no Canção Nova Agro",
-   "url": "https://noticias.cancaonova.com/cn-agro/patos-mergulhoes-sao-destaque-no-cancao-nova-agro/",
-   "iso": "2026-12-13",
-   "resumo": "No quadro passarinheiros, a ave que precisa de água cristalina para sobreviver. Continue lendo → O post Patos mergulhões são destaque no Canção Nova Agro apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Devotos de Santa Luzia testemunham graças relacionadas à visão",
-   "url": "https://noticias.cancaonova.com/igreja/devotos-de-santa-luzia-testemunham-gracas-relacionadas-a-visao/",
-   "iso": "2026-12-13",
-   "resumo": "Em meio a diagnósticos e tratamentos oftalmológicos, devotas compartilham experiências de fé ao recorrerem à intercessão da santa, celebrada neste domingo, 13 Continue lendo → O post Devotos de Santa Luzia testemunham graças relacionadas à visão apareceu primeiro em Notícias ."
-  },
-  {
    "fonte": "Vatican News (português)",
    "titulo": "Leão XIV conversa por telefone com a presidente do México",
    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-telefonema-presidente-mexico-claudia-sheinbaum-pardo.html",
@@ -370,237 +622,6 @@
    "resumo": "A comunidade cristã na Síria está preocupada com sua própria sobrevivência no país. A continuidade do clima de violência, a crise econômica e os atrasos na reconstrução mergulham a população no desânimo e a levam ao exílio. Apesar disso, os cristãos sírios ainda querem acreditar "
   },
   {
-   "fonte": "Vatican News (português)",
-   "titulo": "Leão XIV na Festa de Guadalupe: Deus escolhe os pequenos para realizar grandes obras",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-basilica-guadalupe-via-aurelia-roma.html",
-   "iso": "2026-12-12",
-   "resumo": "Ao recordar as aparições no Tepeyac, há quase 500 anos, Leão XIV destaca a dignidade de cada pessoa, a humildade de São Juan Diego e a missão evangelizadora de todos os batizados. “Sou pequeno, mas Deus pode fazer grandes coisas comigo”, recorda o Papa. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Sérvia: mortos e feridos em explosões em fábrica de explosivos",
-   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/servia-explosoes-fabrica-de-explosivos-belgrado-vitimas.html",
-   "iso": "2026-12-12",
-   "resumo": "As explosões ocorreram durante a noite na fábrica Prva Iskra, especializada na produção de explosivos de alta potência e material bélico. O Instituto Sismológico Nacional registrou mais de dez detonações em um intervalo de 15 minutos e um terremoto de magnitude 2,8 na escala Rich"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "EUA, Coakley: cultivar uma cultura da vida no espírito de Nossa Senhora de Guadalupe",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/eua-arcebispo-coakley-guadalupe-cultura-da-vida.html",
-   "iso": "2026-12-12",
-   "resumo": "Em sua reflexão divulgada por ocasião da festa da Virgem, padroeira das Américas, celebrada hoje, 12 de dezembro, o presidente da Conferência Episcopal dos Estados Unidos exorta a não perder a esperança em tempos de divisão: “Somos chamados a propor uma visão alternativa”, não pa"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Papa aos sacerdotes: a fidelidade a Cristo, caminho para renovar a missão da Igreja",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/leao-xiv-encontro-sacerdotes-bispos-italia-dezembro-2026.html",
-   "iso": "2026-12-12",
-   "resumo": "Em encontro promovido pela Conferência Episcopal Italiana, por ocasião de um ano da Carta apostólica Uma fidelidade que gera futuro, o Pontífice exorta bispos e presbíteros a renovarem a vida espiritual, investirem na formação permanente e fortalecerem a fraternidade sacerdotal. "
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Ataques russos contra dois ônibus deixam 27 mortos e 50 feridos na Ucrânia",
-   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-ataques-russos-atingem-dois-onibus-em-zaporizhzhia.html",
-   "iso": "2026-12-12",
-   "resumo": "Entre as vítimas está uma criança; cinco crianças ficaram feridas. Zelensky denuncia ataque deliberado contra veículos de transporte público. Novos bombardeios atingiram dezenas de localidades na região. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "\"Coração de Leão”, um livro para conhecer Prevost entre Agostinho e o Papa Pecci",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/livro-papa-coracao-leao-cristiana-aricato-giovanni-marcotullio.html",
-   "iso": "2026-12-12",
-   "resumo": "Publicado pela Tau Editrice, com autoria dos jornalistas Cristiana Caricato e Giovanni Marcotullio, o livro aprofunda a história e a trajetória do primeiro Pontífice norte-americano da história. Uma análise aprofundada, distante de anedotas ou bastidores, conduzida por meio das d"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "CAL promove no Pio Brasileiro encontro sobre Guadalupe e sinodalidade",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/pontificia-comissao-para-a-america-latina-promove-encontro-sobre.html",
-   "iso": "2026-12-12",
-   "resumo": "Em conferência realizada durante visita da CAL à instituição brasileira, Pe. Gianmatteo Roggio destacou a dimensão sinodal das aparições marianas rumo aos 500 anos do evento guadalupano. “A Igreja existe quando assume o rosto e a língua do outro”, afirmou o mariólogo. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Bispos com o coração no céu e os pés na estrada: a visão pastoral de Leão XIV",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-ministerio-episcopal.html",
-   "iso": "2026-12-12",
-   "resumo": "Ao refletir na Audiência Geral de 9 de dezembro sobre o decreto conciliar Christus Dominus e dirigir recomendações aos bispos da América Latina durante sua recente Viagem Apostólica, o Papa reafirma a centralidade do múnus episcopal: ensinar, santificar e governar o povo de Deus,"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Reflexão para o III Domingo do Advento",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/reflexao-iii-domingo-advento.html",
-   "iso": "2026-12-12",
-   "resumo": "Essa luz deverá brilhar sempre, seja em momentos harmoniosos, seja em momentos de conflitos. Ela é a luz que deve sempre imperar porque é a luz da Vida. Essa luz ilumina sempre e aquece porque é a Luz de Deus. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Presépios do mundo inteiro anunciam o nascimento de Cristo no Vaticano",
-   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/mostra-internacional-100-presepios-no-vaticano.html",
-   "iso": "2026-12-12",
-   "resumo": "A iniciativa é uma das iniciativas culturais e artísticas que marcam o período do Natal em Roma. A exposição reúne presépios de diferentes países e tradições, apresentando a representação do nascimento de Jesus por meio de variadas expressões artísticas, materiais e técnicas arte"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Antonio Cardoso na Canção e a Prece: Com os olhos da fé",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/antonio-cardoso-cancao-prece-olhos-fe.html",
-   "iso": "2026-12-12",
-   "resumo": "O cantor, compositor e catequista está presente no Programa Brasileiro da Rádio Vaticano todos os domingos com o espaço especial intitulado \"A Canção e a Prece\". No programa de hoje: “alguém chamado a testemunhar a presença desta luz no mundo”… Leia tudo"
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Na permanência em Cristo está a fidelidade que gera frutos, afirma Papa",
-   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/na-permanencia-em-cristo-esta-a-fidelidade-que-gera-frutos-afirma-papa/",
-   "iso": "2026-12-12",
-   "resumo": "Durante encontro com 130 bispos e cerca de 4 mil padres do clero italiano neste sábado, 12, Leão XIV destacou importância da fidelidade ao ministério sacerdotal Continue lendo → O post Na permanência em Cristo está a fidelidade que gera frutos, afirma Papa apareceu primeiro em No"
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "É a fé em Deus que dá a vitória, pregam padres no Hosana Brasil 2026",
-   "url": "https://noticias.cancaonova.com/cancao-nova/e-a-fe-em-deus-que-da-a-vitoria-pregam-padres-no-hosana-brasil-2026/",
-   "iso": "2026-12-12",
-   "resumo": "Na manhã deste sábado, 12, padre Wagner Ferreira enfatizou ação da graça de Deus para a salvação do homem e padre Chrystian Shankar frisou que é preciso lutar em nome do Senhor Continue lendo → O post É a fé em Deus que dá a vitória, pregam padres no Hosana Brasil 2026 apareceu p"
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Papa: Maria ensina que Deus faz grandes obras mesmo nos pequeninos",
-   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-maria-ensina-que-deus-faz-grandes-obras-mesmo-nos-pequeninos/",
-   "iso": "2026-12-12",
-   "resumo": "Ao celebrar a Festa de Nossa Senhora de Guadalupe neste sábado, 12, Leão XIV alertou que as limitações humanas não podem ser desculpa para não responder a Deus Continue lendo → O post Papa: Maria ensina que Deus faz grandes obras mesmo nos pequeninos apareceu primeiro em Notícias"
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Jubileu Guadalupano: Igreja renova a fé e a esperança entre seus fiéis",
-   "url": "https://noticias.cancaonova.com/igreja/jubileu-guadalupano-igreja-renova-a-fe-e-a-esperanca-entre-seus-fieis/",
-   "iso": "2026-12-12",
-   "resumo": "Sacerdote brasileiro e representante da Igreja no México destacam a importância da devoção guadalupana à evangelização dos povos latino-americanos Continue lendo → O post Jubileu Guadalupano: Igreja renova a fé e a esperança entre seus fiéis apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "“O Paraíso Agora”, o novo livro de Chiara Amirante",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/paraiso-agora-novo-livro-de-chiara-amirante-novos-horizontes.html",
-   "iso": "2026-12-11",
-   "resumo": "Neste volume, publicado pelas Edições São Paulo, a fundadora da Nuovi Orizzonti (Novos Horizontes) explica que a alegria do céu não é algo do futuro ou inalcançável: o caminho para vivenciá-la diariamente reside em aprender a amar — em vez de competir — e em construir relacioname"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "RD do Congo: novos episódios de violência no Kivu do Sul. A epidemia de Ebola",
-   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/rd-congo-novos-episodios-violencia-kivu-sul-epidemia.html",
-   "iso": "2026-12-11",
-   "resumo": "Particularmente preocupantes são as repercussões da violência sobre a continuidade dos serviços essenciais e sobre as operações humanitárias. Pelo menos dez centros de saúde foram fechados ou transferidos, enquanto a insegurança ao longo das principais rotas de abastecimento difi"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Curiosidades sobre a Igreja Católica: o mais longo Conclave da história",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/curiosidades-igreja-catolica-longo-conclave-historia.html",
-   "iso": "2026-12-11",
-   "resumo": "Durante quase três anos a Igreja viveu a triste experiência de Sede Vacante. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Funcionários vaticanos: Papa reduz tempo para progressão horizontal por mérito",
-   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/rescrito-secretaria-economia-funcionarios-vaticano-trabalho-ulsa.html",
-   "iso": "2026-12-11",
-   "resumo": "Ao aprovar uma medida do Conselho do Escritório do Trabalho da Sé Apostólica (ULSA), o Papa estabeleceu — por meio de um rescrito — que o reconhecimento por mérito, que inclui aumentos salariais dentro de níveis funcionais específicos, poderá ser concedido a cada 5 anos, em vez d"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Papa oferece sufrágios pelos mortos em consequência do temporal no Paraguai",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-sufragio-falleciso-temporal-paraguai.html",
-   "iso": "2026-12-11",
-   "resumo": "Leão XIV manifesta sua “proximidade e solidariedade a todos os que trabalham para restabelecer prontamente a situação”, lê-se no telegrama enviado pelo cardeal secretário de Estado, Pietro Parolin, a Dom Pierre Laurent Jubinville, bispo de San Lorenzo e presidente da Conferência "
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Leão XIV: os apicultores, “guardiões silenciosos de um equilíbrio vital”",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-abelhas-mel-cera-cuidado-criacao-biodiversidade.html",
-   "iso": "2026-12-11",
-   "resumo": "Se as abelhas desaparecessem, “a própria vida dos seres humanos seria empobrecida”. É o que ressalta o Papa ao saudar os representantes da Associação dos Apicultores da Eslovênia e da Associação Europeia de Apicultores, recebidos na manhã desta quinta-feira, 11 de dezembro, na Ba"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Relíquias dos santos: Igreja orienta como autenticar, conservar e venerar",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/reliquia.html",
-   "iso": "2026-12-11",
-   "resumo": "O tema ganha destaque nesta sexta-feira, 11 de dezembro, memória de São Dâmaso, conhecido como “Papa das Catacumbas” por honrar os túmulos dos mártires. Instrução de 2017 estabelece as regras para o cuidado das relíquias e proíbe a sua venda. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Vaticano: compromisso histórico pela prevenção de abusos na vida consagrada",
-   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/vaticano-compromisso-historico-prevencao-abusos-vida-consagrada.html",
-   "iso": "2026-12-11",
-   "resumo": "Organizado com o apoio da Pontifícia Comissão para a Tutela dos Menores (Tutela Minorum), o encontro, ocorrido entre os dias 9 e 11 de dezembro, buscou promover uma troca representativa e inclusiva para enfrentar a crise dos abusos na Igreja. Leia tudo"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "Embaixadora da Jordânia visita CNBB e propõe parcerias em torno da memória do cristianismo",
-   "url": "https://www.cnbb.org.br/embaixadora-da-jordania-visita-cnbb/",
-   "iso": "2026-12-11",
-   "resumo": "O secretário-geral da Conferência Nacional dos Bispos do Brasil recebeu na quinta-feira, (10), embaixadora da Jordânia no Brasil que há Inna Ohnivets, recém chegada ao posto diplomático no país."
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "Dioceses que necessitam apoio para formação de seminaristas e padres podem se inscrever no Comunhão e Partilha da CNBB",
-   "url": "https://www.cnbb.org.br/dioceses-que-necessitam-apoio-financeiro-para-formacao-de-seminaristas-e-padres-podem-se-inscrever-no-comunhao-e-partilha-da-cnbb/",
-   "iso": "2026-12-11",
-   "resumo": "Aprovado na 50ª Assembleia Geral da CNBB, o projeto surgiu como uma resposta concreta à celebração dos 50 anos do Concílio Vaticano II, sendo desde então reconhecido como uma importante expressão de colegialidade entre os bispos do Brasil. As inscrições está abertas até 1º de fev"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "Neste final de semana, a Igreja no Brasil se une pelo anuncio da alegria do Evangelho com a Coleta Nacional para a Evangelização",
-   "url": "https://www.cnbb.org.br/igreja-no-brasil-anuncio-evangelho-coleta-nacional-evangelizacao/",
-   "iso": "2026-12-11",
-   "resumo": "Com a doação de cada fiel na Coleta para a Evangelização, é possível manter viva a missão de anunciar o Evangelho em todo o Brasil. Historicamente, a campanha busca conscientizar as comunidades sobre a importância de se autossustentarem nos seus projetos evangelizadores."
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "No Domingo da Alegria, católicos são convidados a participar da Coleta Nacional para a Evangelização 2026",
-   "url": "https://www.cnbb.org.br/no-domingo-da-alegria-catolicos-sao-convidados-a-participar-da-coleta-nacional-para-a-evangelizacao-2026/",
-   "iso": "2026-12-11",
-   "resumo": "Coleta Nacional para a Evangelização acontece neste fim de semana, 12 e 13 de dezembro, nas missas e celebrações do 3º Domingo do Advento, em todas as paróquias e comunidades do país. Iniciada em 22 de novembro, na Solenidade de Cristo Rei, a Campanha tem como lema “Eu vos anunci"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "CNBB reafirma compromisso com dignidade das mulheres e pede debate público sobre o PL da Misoginia",
-   "url": "https://www.cnbb.org.br/cnbb-dignidade-mulheres-debate-publico-pl-misoginia/",
-   "iso": "2026-12-11",
-   "resumo": "\"Estamos convictos de que o amadurecimento desse debate contribuirá para uma legislação mais precisa, equilibrada e capaz de assegurar a proteção das mulheres em plena harmonia com as garantias constitucionais\", escreveram os bispos em carta enviada ao presidente da Câmara dos De"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "Comissão Episcopal para a Liturgia e Edições CNBB lançam livro com melodias para o canto da presidência da Eucaristia",
-   "url": "https://www.cnbb.org.br/comissao-episcopal-para-a-liturgia-e-edicoes-cnbb-lancam-livro-com-melodias-para-o-canto-da-presidencia-da-eucaristia/",
-   "iso": "2026-12-11",
-   "resumo": "A publicação oferece às comunidades eclesiais um subsídio para favorecer a participação ativa da assembleia nas celebrações eucarísticas, valorizando a riqueza da música litúrgica desenvolvida no Brasil e a dimensão dialogal da celebração. O subsídio foi organizado pela Equipe de"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "O testemunho e a mística do júbilo teologal",
-   "url": "https://www.cnbb.org.br/o-testemunho-e-a-mistica-do-jubilo-teologal/",
-   "iso": "2026-12-11",
-   "resumo": "Cardeal Orani João Tempesta Arcebispo do Rio de Janeiro (RJ) No desdobramento continuo desta caminhada espiritual no Ano B, a Santa Mãe Igreja nos introduz no III Domingo do Advento, consagrado e celebrado pela Tradição Latina sob a denominação venerável de Domingo Gaudete — o Do"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "Jesus Cristo, o Salvador",
-   "url": "https://www.cnbb.org.br/jesus-cristo-o-salvador/",
-   "iso": "2026-12-11",
-   "resumo": "Dom Rodolfo Luís Weber Arcebispo de Passo Fundo (RS) Na solenidade de Natal, os anjos anunciam que “nasceu para vós um Salvador, que é o Cristo Senhor”. O nome completo de Jesus é: “Jesus Cristo, Filho de Deus e Salvador”. É assim que as primeiras gerações de cristãos amavam cham"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "O que conta são as pessoas concretas!",
-   "url": "https://www.cnbb.org.br/o-que-conta-sao-as-pessoas-concretas/",
-   "iso": "2026-12-11",
-   "resumo": "Dom Itacir Brassiani Bispo de Santa Cruz do Sul (RS) Há quase 80 anos, no dia 10 de dezembro de 1948, quando ainda sangravam as feridas de uma violenta guerra mundial, a “aldeia das nações” celebrava um momento histórico: a Declaração Universal dos Direitos Humanos. Hoje reconhec"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "Luz do Natal",
-   "url": "https://www.cnbb.org.br/luz-do-natal/",
-   "iso": "2026-12-11",
-   "resumo": "Dom Walmor Oliveira de Azevedo Arcebispo de Belo Horizonte (MG) Os votos natalinos proclamados em abundância e a avalanche de augúrios de “feliz ano novo” contracenam, mais ou menos explicitamente, com uma interrogação existencial do ser humano: diante da necessidade de se viver "
-  },
-  {
    "fonte": "Site da Diocese de Uberlândia",
    "titulo": "Ética aristotélica aplicada ao cristianismo",
    "url": "https://diocesedeuberlandia.org.br/blog/etica-aristotelica-aplicada-ao-cristianismo/",
@@ -650,27 +671,6 @@
    "resumo": "Nesta quinta-feira, 10 de dezembro de 2026, o Tribunal Eclesiástico Diocesano de Uberlândia promoveu uma reunião de planejamento institucional voltada ao balanço das atividades de 2026 e à projeção das ações para 2027. O encontro contou com a presença do bispo diocesano, Dom Paul"
   },
   {
-   "fonte": "Aleteia (português)",
-   "titulo": "O que a Igreja realmente ensina sobre demonologia",
-   "url": "https://pt.aleteia.org/2026/12/10/o-que-a-igreja-realmente-ensina-sobre-demonologia/",
-   "iso": "2026-12-10",
-   "resumo": "Quando a notícia correu pela internet informando que a Arquidiocese de Ribeirão Preto havia nomeado um sacerdote autorizado para a prática do exorcismo, o impacto foi imediato. Se a Igreja nomeou alguém para expulsar o demônio é porque ele está atacando por aí. Em um mundo assola"
-  },
-  {
-   "fonte": "Aleteia (português)",
-   "titulo": "As pistas de Leão XIV para fazer crescer a fé em família",
-   "url": "https://pt.aleteia.org/2026/12/10/as-pistas-de-leao-xiv-para-fazer-crescer-a-fe-em-familia/",
-   "iso": "2026-12-10",
-   "resumo": "A família é um lugar de vida e de transmissão, mas também um espaço onde cada um aprende a amar e a crescer na fé. Ciente dos desafios que os lares enfrentam hoje, o papa Leão XIV recordou, durante a missa celebrada em Buenos Aires em 9 de novembro, o quanto as famílias precisam "
-  },
-  {
-   "fonte": "Aleteia (português)",
-   "titulo": "Do incêndio ao renascimento, ele narra cinco anos no santuário interior de Notre-Dame.",
-   "url": "https://pt.aleteia.org/2026/12/10/do-incendio-ao-renascimento-ele-narra-cinco-anos-no-santuario-interior-de-notre-dame/",
-   "iso": "2026-12-10",
-   "resumo": "Dois anos após sua reabertura, em 7 e 8 de dezembro de 2024, Notre-Dame de Paris continua a fascinar e evocar emoções. Por trás do renascimento da catedral, está a memória de uma noite de abril de 2019, quando as chamas consumiram sua torre e parte da estrutura do telhado. Por ma"
-  },
-  {
    "fonte": "Site da Diocese de Uberlândia",
    "titulo": "NOTA DE FALECIMENTO: Ir. Mazzarello, Instituto das Irmãs do Sagrado Coração de Maria de Berlaar",
    "url": "https://diocesedeuberlandia.org.br/blog/nota-de-falecimento-ir-mazzarello-instituto-das-irmas-do-sagrado-coracao-de-maria-de-berlaar/",
@@ -683,20 +683,6 @@
    "url": "https://diocesedeuberlandia.org.br/blog/quando-o-mal-se-torna-banal/",
    "iso": "2026-12-09",
    "resumo": "Higor Gabriel Azevedo Cardoso Hannah Arendt, filósofa alemã, viveu no período do regime nazista, mas fugiu para a França e, depois, para os EUA. Mesmo longe ela tinha ciência do sofrimento de seus compatriotas judeus. A partir do mal radical postulado por Kant, ela formulou seu c"
-  },
-  {
-   "fonte": "Site da Diocese de Uberlândia",
-   "titulo": "Diocese de Uberlândia lança Novas Diretrizes para a Animação Bíblico-Catequética",
-   "url": "https://diocesedeuberlandia.org.br/blog/diocese-de-uberlandia-lanca-novas-diretrizes-para-a-animacao-biblico-catequetica/",
-   "iso": "2026-12-07",
-   "resumo": "No dia 5 de dezembro, às 16h, aconteceu a Missa de Lançamento das Novas Diretrizes Diocesanas para a Animação Bíblico-Catequética. A celebração foi realizada no Santuário Diocesano Nossa Senhora Aparecida e presidida pelo Padre Rafael, assessor eclesiástico da Catequese. Agradece"
-  },
-  {
-   "fonte": "Site da Diocese de Uberlândia",
-   "titulo": "O QUE EU SOU?",
-   "url": "https://diocesedeuberlandia.org.br/blog/o-que-eu-sou/",
-   "iso": "2026-12-07",
-   "resumo": "David Souza Silva Italo O paradoxo do Navio de Teseu é um dos questionamentos mais antigos e fascinantes da filosofia: se substituirmos, uma a uma, todas as tábuas de um navio, ele continua sendo o mesmo? A cultura pop contemporânea, como na reflexão existencial do personagem Vis"
   }
  ],
  "instagram": {
@@ -707,6 +693,6 @@
   "posts": []
  },
  "pedidoPor": "",
- "execucao": "49280873502",
- "versaoNoAr": 14
+ "execucao": "49532416103",
+ "versaoNoAr": 15
 }
