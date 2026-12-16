@@ -1,5 +1,5 @@
 {
- "dia": "15/12/2026",
+ "dia": "16/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,22 +16,22 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 15/12/2026 (coleta das 8h45). Gerou p73 (sim, com r42 feito só com o resumo), p74 e p75. Matérias não abertas."
+   "nota": "Lida em 16/12/2026 (coleta das 7h53). Gerou p78 e p79 (sim, r43 e r44 só com o resumo), p80, p81 e p82. Matérias não abertas."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 15/12/2026: p76 e p77 (opcional). Cardeais e Coleta já estavam em p68 e p53."
+   "nota": "Lida em 16/12/2026: nada novo além do Dia Mundial da Paz (p73)."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lida em 15/12/2026: sem matéria nova desde p72 (só textos de blog de filosofia, ignorados)."
+   "nota": "Lida em 16/12/2026: sem matéria nova."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Falhou em 15/12/2026 (HTTP 403). Não contornado."
+   "nota": "Falhou em 16/12/2026 (HTTP 403). Não contornado."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
@@ -1280,6 +1280,91 @@
    "formatos": [
     "site"
    ],
+   "rascunho": null
+  },
+  {
+   "id": "p78",
+   "fonte": "Vatican News",
+   "data": "16/12/2026",
+   "urgencia": "alta",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Audiência Geral: Leão XIV convida a redescobrir o Oriente cristão e a rezar pela unidade",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-audiencia-geral-igrejas-orientais-cristaos-unidade-pascoa.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Catequese do Papa na Audiência Geral de 16/12 sobre as Igrejas orientais e a unidade dos cristãos. Matéria não aberta; só o resumo da fonte. Trechos [A CONFIRMAR].",
+   "formatos": [
+    "site",
+    "ig",
+    "radio"
+   ],
+   "rascunho": "r43"
+  },
+  {
+   "id": "p79",
+   "fonte": "Vatican News",
+   "data": "15/12/2026",
+   "urgencia": "media",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Discurso do Papa ao clero: uma palavra que renova, anima e faz bem",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/discurso-do-papa-ao-clero-uma-palavra-que-renova-anima-e-faz-b.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Leão XIV fala aos sacerdotes em meio à secularização e ao cansaço pastoral. Útil para o clero da Diocese. Matéria não aberta; só o resumo da fonte. Trechos [A CONFIRMAR].",
+   "formatos": [
+    "site",
+    "ig"
+   ],
+   "rascunho": "r44"
+  },
+  {
+   "id": "p80",
+   "fonte": "Vatican News",
+   "data": "16/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Haiti: bispos pedem fim das armas e da violência na mensagem de Natal",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/haiti-apelo-bispos-natal-basta-armas-violencia.html",
+   "perguntas": [],
+   "porque": "Mensagem de Natal do episcopado haitiano. Tema internacional, sem ligação direta com a Diocese. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p81",
+   "fonte": "Vatican News",
+   "data": "15/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Cardeal Scherer fala do Jubileu sacerdotal",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/entre-roma-jubileu-sacerdotal-conversa-cardeal-scherer.html",
+   "perguntas": [],
+   "porque": "Conversa com o arcebispo de São Paulo. Pode servir de gancho para aniversários de sacerdócio da Diocese. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p82",
+   "fonte": "Vatican News",
+   "data": "16/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "nao",
+   "titulo": "Evangelho de 16 de dezembro, comentado por Dom Mário Spaki",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-16-dezembro-2026-dom-mario-spaki.html",
+   "perguntas": [],
+   "porque": "Evangelho do dia: não vale pela regra 7. O Dia Mundial da Paz (p73) e o Papa Leão e a IA já estão cobertos.",
+   "formatos": [],
    "rascunho": null
   }
  ],
@@ -3000,6 +3085,60 @@
     {
      "nome": "Instagram e Facebook",
      "html": "<p>O Papa Leão XIV divulgou a mensagem para o 60º Dia Mundial da Paz.</p>\n<p>O tema é \"Desarmar a tecnologia, servir a paz. A política como responsabilidade preventiva\".</p>\n<p>O Papa alerta para o risco de o uso da inteligência artificial no campo militar levar a máquina a decidir por nós. [A CONFIRMAR: trecho curto da mensagem.]</p>\n<p>Que neste Natal rezemos pela paz.</p>\n<p>Com informações do Vatican News.</p>\n<p>#DiaMundialDaPaz #PapaLeãoXIV #DioceseDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Legenda para redes",
+   "id": "r43",
+   "publicar": "16/12 a 18/12",
+   "pauta": "p78",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "16/12 a 18/12",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-audiencia-geral-igrejas-orientais-cristaos-unidade-pascoa.html"
+   },
+   "prazo": "Publicar até 18/12",
+   "titulo": "Audiência Geral: o Oriente cristão e a unidade",
+   "resumo": "Legenda curta sobre a catequese do Papa de 16/12.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] trecho da catequese e o documento do Concílio citado."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>Na Audiência Geral desta quarta-feira, 16 de dezembro, o Papa Leão XIV convidou a redescobrir o Oriente cristão e a rezar pela unidade dos cristãos.</p>\n<p>É mais um passo da série de catequeses sobre os documentos do Concílio. [A CONFIRMAR: trecho curto da catequese.]</p>\n<p>Rezemos para que todos sejam um.</p>\n<p>Com informações do Vatican News.</p>\n<p>#PapaLeãoXIV #AudiênciaGeral #DioceseDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Legenda para redes",
+   "id": "r44",
+   "publicar": "16/12 a 18/12",
+   "pauta": "p79",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "16/12 a 18/12",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/discurso-do-papa-ao-clero-uma-palavra-que-renova-anima-e-faz-b.html"
+   },
+   "prazo": "Publicar até 18/12",
+   "titulo": "O Papa aos sacerdotes: uma palavra que renova",
+   "resumo": "Legenda curta sobre o discurso do Papa ao clero, para o clero da Diocese.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] data e público do discurso."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>O Papa Leão XIV falou aos sacerdotes sobre o cansaço pastoral e a secularização. Ele propõe uma palavra que renova, anima e faz bem.</p>\n<p>[A CONFIRMAR: o verbo ou a palavra citada e um trecho curto do discurso.]</p>\n<p>Rezemos por nossos padres, neste tempo de Advento.</p>\n<p>Com informações do Vatican News.</p>\n<p>#PapaLeãoXIV #Sacerdotes #DioceseDeUberlândia</p>"
     }
    ]
   }
@@ -26610,7 +26749,14 @@
   "r41": "2026-12-13",
   "p73": "2026-12-15",
   "r42": "2026-12-15",
-  "p74": "2026-12-14"
+  "p74": "2026-12-14",
+  "p78": "2026-12-16",
+  "r43": "2026-12-16",
+  "p79": "2026-12-15",
+  "r44": "2026-12-15",
+  "p80": "2026-12-16",
+  "p81": "2026-12-15",
+  "p82": "2026-12-16"
  },
  "eventoCal": [
   "r1",
@@ -28508,6 +28654,18 @@
   },
   "r42": {
    "t": "O Papa Leão XIV divulgou a mensagem para o Dia Mundial da Paz, que a Igreja celebra em primeiro de janeiro. O tema é \"Desarmar a tecnologia, servir a paz\". O Papa alerta para o uso da inteligência artificial em guerras. Vamos rezar pela paz neste Natal."
+  },
+  "r43": {
+   "t": "Na Audiência Geral de quarta-feira, dia dezesseis de dezembro, o Papa Leão XIV convidou a redescobrir o Oriente cristão. Ele pediu orações pela unidade dos cristãos. Vamos rezar para que todos sejam um."
+  },
+  "p78": {
+   "t": "Na Audiência Geral de quarta-feira, dia dezesseis de dezembro, o Papa Leão XIV convidou a redescobrir o Oriente cristão. Ele pediu orações pela unidade dos cristãos. Vamos rezar para que todos sejam um."
+  },
+  "r44": {
+   "t": "O Papa Leão XIV enviou uma palavra aos sacerdotes, em meio ao cansaço pastoral. Uma palavra que renova, anima e faz bem. Neste Advento, vamos rezar pelos nossos padres."
+  },
+  "p79": {
+   "t": "O Papa Leão XIV enviou uma palavra aos sacerdotes, em meio ao cansaço pastoral. Uma palavra que renova, anima e faz bem. Neste Advento, vamos rezar pelos nossos padres."
   }
  },
  "temas": {
