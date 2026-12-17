@@ -1,5 +1,5 @@
 {
- "dia": "16/12/2026",
+ "dia": "17/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,22 +16,22 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 16/12/2026 (coleta das 7h53). Gerou p78 e p79 (sim, r43 e r44 só com o resumo), p80, p81 e p82. Matérias não abertas."
+   "nota": "Lida em 17/12/2026 (coleta das 7h46). Gerou p83 (sim, r45) e p87. Matérias não abertas."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 16/12/2026: nada novo além do Dia Mundial da Paz (p73)."
+   "nota": "Lida em 17/12/2026: p85 (maioridade penal, ressalva)."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lida em 16/12/2026: sem matéria nova."
+   "nota": "Lida em 17/12/2026: p84 (sim, r46) e p86."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Falhou em 16/12/2026 (HTTP 403). Não contornado."
+   "nota": "Falhou em 17/12/2026 (HTTP 403). Não contornado."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
@@ -1365,6 +1365,96 @@
    "perguntas": [],
    "porque": "Evangelho do dia: não vale pela regra 7. O Dia Mundial da Paz (p73) e o Papa Leão e a IA já estão cobertos.",
    "formatos": [],
+   "rascunho": null
+  },
+  {
+   "id": "p83",
+   "fonte": "Vatican News",
+   "data": "17/12/2026",
+   "urgencia": "media",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Papa recorda testemunho de padre que sofreu martírio por não violar o sigilo da confissão",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-recorda-testemunho-de-padre-que-sofreu-martirio-por-nao.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Na Audiência Geral, o Papa lembrou os 450 anos do nascimento de um santo mártir do sigilo da confissão. Fala direta aos sacerdotes. Matéria não aberta: [A CONFIRMAR] nome do santo e trecho.",
+   "formatos": [
+    "site",
+    "ig"
+   ],
+   "rascunho": "r45"
+  },
+  {
+   "id": "p84",
+   "fonte": "Site da Diocese",
+   "data": "16/12/2026",
+   "urgencia": "media",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Presépio Napolitano da Catedral de Uberlândia une arte, tradição e espiritualidade",
+   "url": "https://diocesedeuberlandia.org.br/blog/presepio-napolitano-da-catedral-de-uberlandia-une-arte-tradicao-e-espiritualidade/",
+   "perguntas": [
+    4
+   ],
+   "porque": "Matéria do site da Diocese sobre o presépio da Catedral, com vídeo. Valoriza iniciativa nossa e convida a visitar no Natal. Matéria não aberta: [A CONFIRMAR] horário de visita e período de exposição.",
+   "formatos": [
+    "site",
+    "ig"
+   ],
+   "rascunho": "r46"
+  },
+  {
+   "id": "p85",
+   "fonte": "CNBB",
+   "data": "16/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "ressalva",
+   "titulo": "CNBB reafirma posição contrária à redução da maioridade penal diante do avanço da proposta na Câmara",
+   "url": "https://www.cnbb.org.br/cnbb-reafirma-posicao-contraria-a-reducao-da-maioridade-penal-diante-do-avanco-da-proposta-na-camara/",
+   "perguntas": [
+    2
+   ],
+   "porque": "Posição dos bispos do Brasil sobre tema público. Padre JP decide se a Diocese repercute. Sem rascunho. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p86",
+   "fonte": "Site da Diocese",
+   "data": "16/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Retiro Canônico Anual reúne diáconos permanentes da Diocese de Uberlândia",
+   "url": "https://diocesedeuberlandia.org.br/blog/retiro-canonico-anual-reune-diaconos-permanentes-da-diocese-de-uberlandia/",
+   "perguntas": [
+    4
+   ],
+   "porque": "Retiro de 11 a 13/12/2026, já passou. Já está no site da Diocese; pode virar post de Instagram se quiserem. Matéria não aberta.",
+   "formatos": [
+    "ig"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p87",
+   "fonte": "Vatican News",
+   "data": "16/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Leão XIV conversa por telefone com presidente de Israel sobre situação na Terra Santa",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-telefonema-presidente-estado-israel-isaac-herzog.html",
+   "perguntas": [],
+   "porque": "Telefonema do Papa sobre a emergência humanitária. Tema internacional, sem ligação direta com a Diocese. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
    "rascunho": null
   }
  ],
@@ -3141,6 +3231,60 @@
      "html": "<p>O Papa Leão XIV falou aos sacerdotes sobre o cansaço pastoral e a secularização. Ele propõe uma palavra que renova, anima e faz bem.</p>\n<p>[A CONFIRMAR: o verbo ou a palavra citada e um trecho curto do discurso.]</p>\n<p>Rezemos por nossos padres, neste tempo de Advento.</p>\n<p>Com informações do Vatican News.</p>\n<p>#PapaLeãoXIV #Sacerdotes #DioceseDeUberlândia</p>"
     }
    ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Matéria do site e legenda",
+   "id": "r45",
+   "publicar": "17/12 a 19/12",
+   "pauta": "p83",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "17/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-recorda-testemunho-de-padre-que-sofreu-martirio-por-nao.html"
+   },
+   "prazo": "Publicar até 19/12",
+   "titulo": "O Papa lembra o padre mártir do sigilo da confissão",
+   "resumo": "Legenda curta sobre a saudação do Papa aos peregrinos poloneses na Audiência Geral.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] nome do santo, data do aniversário e trecho citado."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>Na Audiência Geral, o Papa Leão XIV recordou o testemunho de um padre que aceitou o martírio para não violar o sigilo da confissão. A lembrança lembra os 450 anos do nascimento dele.</p>\n<p>[A CONFIRMAR: nome do santo e um trecho curto da fala do Papa.]</p>\n<p>Rezemos pelos nossos padres e pelo sacramento da Reconciliação neste Advento.</p>\n<p>Com informações do Vatican News.</p>\n<p>#PapaLeãoXIV #Confissão #DioceseDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Matéria do site e legenda",
+   "id": "r46",
+   "publicar": "17/12 a 24/12",
+   "pauta": "p84",
+   "origem": {
+    "fonte": "Site da Diocese de Uberlândia",
+    "data": "16/12/2026",
+    "url": "https://diocesedeuberlandia.org.br/blog/presepio-napolitano-da-catedral-de-uberlandia-une-arte-tradicao-e-espiritualidade/"
+   },
+   "prazo": "Publicar até 24/12",
+   "titulo": "Presépio Napolitano da Catedral convida à contemplação do Natal",
+   "resumo": "Legenda de convite a visitar o presépio da Catedral Santa Teresinha.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] horário de visita, até quando fica montado e quem o montou."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>A Catedral de Santa Teresinha do Menino Jesus, em Uberlândia, apresenta o Presépio Napolitano. Arte, tradição e espiritualidade para preparar o coração para o Natal.</p>\n<p>[A CONFIRMAR: horário de visita e período de exposição.]</p>\n<p>Venha contemplar e rezar diante do presépio.</p>\n<p>Com informações do site da Diocese de Uberlândia.</p>\n<p>#Presépio #Natal #CatedralDeUberlândia</p>"
+    }
+   ]
   }
  ],
  "paroquias": [
@@ -3905,6 +4049,21 @@
  ],
  "recentes": [
   {
+   "t": "Presépio Napolitano da Catedral de Uberlândia une arte, tradição e espiritualidade",
+   "d": "16/12",
+   "u": "https://diocesedeuberlandia.org.br/blog/presepio-napolitano-da-catedral-de-uberlandia-une-arte-tradicao-e-espiritualidade/"
+  },
+  {
+   "t": "Retiro Canônico Anual reúne diáconos permanentes da Diocese de Uberlândia",
+   "d": "16/12",
+   "u": "https://diocesedeuberlandia.org.br/blog/retiro-canonico-anual-reune-diaconos-permanentes-da-diocese-de-uberlandia/"
+  },
+  {
+   "t": "Paróquia Bom Jesus é destaque em reportagem sobre acessibilidade e inclusão",
+   "d": "16/12",
+   "u": "https://diocesedeuberlandia.org.br/blog/paroquia-bom-jesus-e-destaque-em-reportagem-sobre-acessibilidade-e-inclusao/"
+  },
+  {
    "t": "NOTA DE FALECIMENTO: Ir. Mazzarello, Instituto das Irmãs do Sagrado Coração de Maria de Berlaar",
    "d": "09/12",
    "u": "https://diocesedeuberlandia.org.br/blog/nota-de-falecimento-ir-mazzarello-instituto-das-irmas-do-sagrado-coracao-de-maria-de-berlaar/"
@@ -3948,16 +4107,6 @@
    "t": "Tribunal Eclesiástico realiza visita à Justiça Federal em Uberlândia",
    "d": "16/11",
    "u": "https://diocesedeuberlandia.org.br/blog/tribunal-eclesiastico-realiza-visita-a-justica-federal-em-uberlandia/"
-  },
-  {
-   "t": "RCC elege novo presidente do Conselho Diocesano",
-   "d": "16/11",
-   "u": "https://diocesedeuberlandia.org.br/blog/rcc-elege-novo-presidente-do-conselho-diocesano/"
-  },
-  {
-   "t": "Conselho do Laicato elege nova presidência em Assembleia",
-   "d": "09/11",
-   "u": "https://diocesedeuberlandia.org.br/blog/conselho-do-laicato-da-diocese-de-uberlandia-elege-nova-presidencia-em-assembleia/"
   }
  ],
  "sugestoes": [
@@ -26756,7 +26905,11 @@
   "r44": "2026-12-15",
   "p80": "2026-12-16",
   "p81": "2026-12-15",
-  "p82": "2026-12-16"
+  "p82": "2026-12-16",
+  "p83": "2026-12-17",
+  "p85": "2026-12-16",
+  "p86": "2026-12-13",
+  "p87": "2026-12-16"
  },
  "eventoCal": [
   "r1",
@@ -28666,6 +28819,13 @@
   },
   "p79": {
    "t": "O Papa Leão XIV enviou uma palavra aos sacerdotes, em meio ao cansaço pastoral. Uma palavra que renova, anima e faz bem. Neste Advento, vamos rezar pelos nossos padres."
+  },
+  "r45": {
+   "t": "Na Audiência Geral, o Papa Leão XIV lembrou o testemunho de um padre que aceitou o martírio para não violar o sigilo da confissão. Vamos rezar pelos nossos padres neste Advento."
+  },
+  "r46": {
+   "t": "A Catedral de Santa Teresinha do Menino Jesus, em Uberlândia, apresenta o Presépio Napolitano. É um convite para contemplar e rezar diante do Natal que se aproxima. Horário de visita: a confirmar.",
+   "conv": 1
   }
  },
  "temas": {
