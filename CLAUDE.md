@@ -163,6 +163,12 @@ Ciclo de uma versão nova:
 
 `montar.js extrair` seguido de `montar` sobre a versão 4 devolveu o arquivo idêntico byte a byte (testado em 06/12).
 
+## 15j. Atualização de 18/12/2026 (versão 19)
+- Cabeçalho: "Notícias de 18/12/2026 · Instagram de 09/12/2026 · versão 19". Instagram não relido (a coleta mais recente é de 16/12, não de hoje; mantida a leitura de 09/12).
+- Pautas novas: p88 (Papa sobre dependências, `sim`, r47), p89 (subsídio da CNBB "Cantar o ciclo de Natal do Senhor", `sim`, r48), p90 (`nao`, tema da p78), p91 e p92 (`opcional`). Última pauta: **p92**. Último rascunho: **r48**. Rascunhos feitos só com o resumo da fonte (matérias não abertas).
+- Decisões lidas do banco do artefato: João e Gaby (já fundidas, 0 novas).
+- Falharam: Leste 2 (403), ACI Digital e Agência Ecclesia. Não testado: sincronia real com duas contas.
+
 ## 15i. Atualização de 17/12/2026 (versão 18)
 - Cabeçalho: "Notícias de 17/12/2026 · Instagram de 09/12/2026 · versão 18". Instagram não relido (a coleta mais recente é de 16/12, não de hoje; mantida a leitura de 09/12).
 - Pautas novas: p83 (Papa recorda padre mártir do sigilo da confissão, `sim`, r45), p84 (Presépio Napolitano da Catedral, `sim`, r46), p85 (CNBB e maioridade penal, `ressalva`), p86 e p87 (`opcional`). Última pauta: **p87**. Último rascunho: **r46**. Rascunhos feitos só com o resumo da fonte (matérias não abertas).

@@ -1,5 +1,5 @@
 {
- "dia": "17/12/2026",
+ "dia": "18/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,22 +16,22 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 17/12/2026 (coleta das 7h46). Gerou p83 (sim, r45) e p87. Matérias não abertas."
+   "nota": "Lida em 18/12/2026 (coleta das 7h46). Gerou p88 (sim, r47), p90 e p91. Matérias não abertas."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 17/12/2026: p85 (maioridade penal, ressalva)."
+   "nota": "Lida em 18/12/2026: p89 (sim, r48)."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lida em 17/12/2026: p84 (sim, r46) e p86."
+   "nota": "Lida em 18/12/2026: nada novo."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Falhou em 17/12/2026 (HTTP 403). Não contornado."
+   "nota": "Falhou em 18/12/2026 (HTTP 403). Não contornado."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
@@ -1455,6 +1455,88 @@
    "formatos": [
     "site"
    ],
+   "rascunho": null
+  },
+  {
+   "id": "p88",
+   "fonte": "Vatican News",
+   "data": "17/12/2026",
+   "urgencia": "media",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Papa sobre dependências: fragilidade se transformou em lucro. Reprimir não basta",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-recuperacao-prevencao-toxicodependencia.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Leão XIV recebeu profissionais e representantes de comunidades terapêuticas da Itália e alertou para a desumanização causada pelas dependências. Tema que toca pastorais e obras sociais das paróquias. Matéria não aberta: [A CONFIRMAR] trecho da fala.",
+   "formatos": [
+    "site",
+    "ig"
+   ],
+   "rascunho": "r47"
+  },
+  {
+   "id": "p89",
+   "fonte": "CNBB Nacional",
+   "data": "17/12/2026",
+   "urgencia": "media",
+   "prazo": "",
+   "rec": "sim",
+   "titulo": "Setor de Música Litúrgica da CNBB disponibiliza subsídio \"Cantar o ciclo de Natal do Senhor\"",
+   "url": "https://www.cnbb.org.br/setor-de-musica-liturgica-da-cnbb-disponibiliza-subsidio-cantar-o-ciclo-de-natal-do-senhor/",
+   "perguntas": [
+    1
+   ],
+   "porque": "Subsídio para o canto nas celebrações da Solenidade do Natal do Senhor e depois. Ajuda equipes de liturgia e música das paróquias agora. Matéria não aberta: [A CONFIRMAR] onde baixar o subsídio.",
+   "formatos": [
+    "site",
+    "ig"
+   ],
+   "rascunho": "r48"
+  },
+  {
+   "id": "p90",
+   "fonte": "Vatican News",
+   "data": "18/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "nao",
+   "titulo": "Papa aborda Igrejas orientais católicas, presentes no Brasil com mais de um milhão de fiéis",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html",
+   "perguntas": [],
+   "porque": "Mesmo tema da catequese já coberto na p78 (Oriente cristão). Fica como referência.",
+   "formatos": [],
+   "rascunho": null
+  },
+  {
+   "id": "p91",
+   "fonte": "Vatican News",
+   "data": "18/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Pasolini: de Ester e Maria, a coragem de não deixar que o medo decida",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/pasolini-ester-maria-coragem-medo-papa-vaticano-advento.html",
+   "perguntas": [],
+   "porque": "Terceira e última meditação do Advento do pregador da Casa Pontifícia. Serve de leitura para o Advento. Matéria não aberta.",
+   "formatos": [
+    "ig"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p92",
+   "fonte": "Canção Nova",
+   "data": "17/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Sínodo: relatório reforça necessidade de formação permanente dos bispos",
+   "url": "https://noticias.cancaonova.com/igreja/sinodo-relatorio-reforca-necessidade-de-formacao-permanente-dos-bispos/",
+   "perguntas": [],
+   "porque": "Tema de interesse do clero, sem efeito direto nas paróquias. Matéria não aberta.",
+   "formatos": [],
    "rascunho": null
   }
  ],
@@ -3283,6 +3365,60 @@
     {
      "nome": "Instagram e Facebook",
      "html": "<p>A Catedral de Santa Teresinha do Menino Jesus, em Uberlândia, apresenta o Presépio Napolitano. Arte, tradição e espiritualidade para preparar o coração para o Natal.</p>\n<p>[A CONFIRMAR: horário de visita e período de exposição.]</p>\n<p>Venha contemplar e rezar diante do presépio.</p>\n<p>Com informações do site da Diocese de Uberlândia.</p>\n<p>#Presépio #Natal #CatedralDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Matéria do site e legenda",
+   "publicar": "18/12 a 20/12",
+   "prazo": "Publicar até 20/12",
+   "id": "r47",
+   "pauta": "p88",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "17/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-recuperacao-prevencao-toxicodependencia.html"
+   },
+   "titulo": "O Papa e as dependências: reprimir não basta",
+   "resumo": "Legenda curta sobre a fala do Papa a profissionais de comunidades terapêuticas.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] data da audiência e trecho citado."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>O Papa Leão XIV recebeu profissionais e representantes de comunidades terapêuticas. Ele alertou que as dependências desumanizam e que reprimir não basta.</p>\n<p>[A CONFIRMAR: um trecho curto da fala do Papa.]</p>\n<p>Rezemos por quem sofre com as dependências e por quem cuida deles.</p>\n<p>Com informações do Vatican News.</p>\n<p>#PapaLeãoXIV #Dependências #DioceseDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Pauta do dia",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Matéria do site e legenda",
+   "publicar": "18/12 a 20/12",
+   "prazo": "Publicar até 20/12",
+   "id": "r48",
+   "pauta": "p89",
+   "origem": {
+    "fonte": "CNBB Nacional",
+    "data": "17/12/2026",
+    "url": "https://www.cnbb.org.br/setor-de-musica-liturgica-da-cnbb-disponibiliza-subsidio-cantar-o-ciclo-de-natal-do-senhor/"
+   },
+   "titulo": "Subsídio da CNBB para cantar o Natal do Senhor",
+   "resumo": "Aviso às equipes de liturgia e música sobre o subsídio da CNBB.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] onde baixar o subsídio."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>O Setor de Música Litúrgica da CNBB disponibilizou o subsídio \"Cantar o ciclo de Natal do Senhor\". Ele trata das celebrações da Solenidade do Natal e das seguintes.</p>\n<p>Equipes de liturgia e de música, vale conferir. [A CONFIRMAR: onde baixar.]</p>\n<p>Com informações da CNBB.</p>\n<p>#CNBB #LiturgiaDoNatal #DioceseDeUberlândia</p>"
     }
    ]
   }
@@ -26909,7 +27045,11 @@
   "p83": "2026-12-17",
   "p85": "2026-12-16",
   "p86": "2026-12-13",
-  "p87": "2026-12-16"
+  "p87": "2026-12-16",
+  "p88": "2026-12-17",
+  "p90": "2026-12-18",
+  "p91": "2026-12-18",
+  "p92": "2026-12-17"
  },
  "eventoCal": [
   "r1",
@@ -28825,6 +28965,13 @@
   },
   "r46": {
    "t": "A Catedral de Santa Teresinha do Menino Jesus, em Uberlândia, apresenta o Presépio Napolitano. É um convite para contemplar e rezar diante do Natal que se aproxima. Horário de visita: a confirmar.",
+   "conv": 1
+  },
+  "p88": {
+   "t": "O Papa Leão XIV recebeu profissionais de comunidades terapêuticas e alertou: as dependências desumanizam, e reprimir não basta. Vamos rezar por quem sofre com as dependências e por quem cuida deles."
+  },
+  "p89": {
+   "t": "A CNBB disponibilizou o subsídio \"Cantar o ciclo de Natal do Senhor\", para as equipes de liturgia e de música das paróquias. Ele fala das celebrações do Natal e das seguintes.",
    "conv": 1
   }
  },
