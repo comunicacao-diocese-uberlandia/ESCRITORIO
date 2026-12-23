@@ -1,5 +1,5 @@
 {
- "dia": "18/12/2026",
+ "dia": "23/12/2026",
  "regraLocal": [
   "O que vale é o conteúdo da matéria: o tema, o lema, a orientação, a norma ou a mensagem. O lugar onde o encontro aconteceu não vale.",
   "O Radar não relata seminários, assembleias e visitas de outras dioceses ou regionais. Tira do texto o que serve às nossas paróquias e propõe a pauta daqui.",
@@ -16,22 +16,22 @@
   {
    "nome": "Vatican News (português)",
    "estado": "ok",
-   "nota": "Lida em 18/12/2026 (coleta das 7h46). Gerou p88 (sim, r47), p90 e p91. Matérias não abertas."
+   "nota": "Lida em 23/12/2026 (coleta das 9h49). Gerou p93 (sim, r49), p94 (sim, r50) e p95. Matérias não abertas."
   },
   {
    "nome": "CNBB Nacional",
    "estado": "ok",
-   "nota": "Lida em 18/12/2026: p89 (sim, r48)."
+   "nota": "Lida em 23/12/2026: p97 (opcional)."
   },
   {
    "nome": "Site da Diocese de Uberlândia",
    "estado": "ok",
-   "nota": "Lida em 18/12/2026: nada novo."
+   "nota": "Lida em 23/12/2026: nada novo."
   },
   {
    "nome": "CNBB Regional Leste 2",
    "estado": "falha",
-   "nota": "Falhou em 18/12/2026 (HTTP 403). Não contornado."
+   "nota": "Falhou em 23/12/2026 (HTTP 403). Não contornado."
   },
   {
    "nome": "vatican.va (mensagens de Leão XIV)",
@@ -40,8 +40,8 @@
   },
   {
    "nome": "Perfis de Instagram das paróquias",
-   "estado": "ok",
-   "nota": "Não relido em 10/12/2026: a API oficial rodou e não trouxe dados novos. Vale a leitura de 09/12/2026."
+   "estado": "falha",
+   "nota": "Não relido em 23/12/2026: a API oficial falhou hoje. Vale a leitura de 09/12/2026."
   },
   {
    "nome": "Centro Sociocultural e Museu de Arte Sacra (Instagram @csd.uberlandia e @masudimg)",
@@ -1537,6 +1537,98 @@
    "perguntas": [],
    "porque": "Tema de interesse do clero, sem efeito direto nas paróquias. Matéria não aberta.",
    "formatos": [],
+   "rascunho": null
+  },
+  {
+   "id": "p93",
+   "fonte": "Vatican News",
+   "data": "23/12/2026",
+   "urgencia": "alta",
+   "prazo": "Publicar até 26/12",
+   "rec": "sim",
+   "titulo": "Papa Leão: Natal, Deus vem ao encontro do homem",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-catequese-audiencia-natal-deus-vem-encontro-homem.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Catequese de Leão XIV sobre o Natal, na véspera da festa. Serve para as paróquias e para o Natal da Diocese. Matéria não aberta: [A CONFIRMAR] trecho da fala.",
+   "formatos": [
+    "site",
+    "ig"
+   ],
+   "rascunho": "r49"
+  },
+  {
+   "id": "p94",
+   "fonte": "Vatican News / CNBB",
+   "data": "22/12/2026",
+   "urgencia": "media",
+   "prazo": "Publicar até 25/12",
+   "rec": "sim",
+   "titulo": "Papa nomeia cardeal Sérgio da Rocha arcebispo de São Paulo; Dom Odilo Scherer renuncia",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-nomeia-cardeal-sergio-da-rocha-arcebispo-de-sao-paulo-br.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Decisão do Papa que muda a liderança da maior arquidiocese do Brasil. Interessa aos bispos de Minas. Matéria não aberta: [A CONFIRMAR] data da posse.",
+   "formatos": [
+    "site",
+    "ig"
+   ],
+   "rascunho": "r50"
+  },
+  {
+   "id": "p95",
+   "fonte": "Vatican News",
+   "data": "21/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Papa: melhorar este mundo começando por nós e pelos ambientes em que vivemos",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-felicitacoes-natal-funcionarios-santa-se-governatorato.html",
+   "perguntas": [
+    2
+   ],
+   "porque": "Felicitações de Natal do Papa aos funcionários da Santa Sé. Mensagem do Papa, sem ligação direta com as paróquias.",
+   "formatos": [
+    "ig"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p96",
+   "fonte": "Canção Nova",
+   "data": "23/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Curso gratuito promove restauração de imagens sacras em MG",
+   "url": "https://noticias.cancaonova.com/igreja/curso-gratuito-promove-restauracao-de-imagens-sacras-em-mg/",
+   "perguntas": [
+    4
+   ],
+   "porque": "Iniciativa na Zona da Mata mineira, de outra diocese. Só o tema vale (regra 10); pode inspirar o Museu de Arte Sacra.",
+   "formatos": [
+    "ig"
+   ],
+   "rascunho": null
+  },
+  {
+   "id": "p97",
+   "fonte": "CNBB Nacional",
+   "data": "23/12/2026",
+   "urgencia": "baixa",
+   "prazo": "",
+   "rec": "opcional",
+   "titulo": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
+   "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/",
+   "perguntas": [
+    1
+   ],
+   "porque": "Retrospectiva da Comissão para a Liturgia. Tem valor de consulta para as paróquias. Matéria não aberta.",
+   "formatos": [
+    "site"
+   ],
    "rascunho": null
   }
  ],
@@ -3419,6 +3511,60 @@
     {
      "nome": "Instagram e Facebook",
      "html": "<p>O Setor de Música Litúrgica da CNBB disponibilizou o subsídio \"Cantar o ciclo de Natal do Senhor\". Ele trata das celebrações da Solenidade do Natal e das seguintes.</p>\n<p>Equipes de liturgia e de música, vale conferir. [A CONFIRMAR: onde baixar.]</p>\n<p>Com informações da CNBB.</p>\n<p>#CNBB #LiturgiaDoNatal #DioceseDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Matéria do site e legenda",
+   "publicar": "23/12 a 26/12",
+   "prazo": "Publicar até 26/12",
+   "id": "r49",
+   "pauta": "p93",
+   "origem": {
+    "fonte": "Vatican News",
+    "data": "23/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-catequese-audiencia-natal-deus-vem-encontro-homem.html"
+   },
+   "titulo": "O Papa e o Natal: Deus vem ao encontro do homem",
+   "resumo": "Legenda curta sobre a catequese de Leão XIV sobre o Natal.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] trecho citado."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>Na catequese desta semana, o Papa Leão XIV falou do Natal. Segundo o Vatican News, ele lembrou que o Verbo, sem deixar de ser Deus, se aproxima de nós.</p>\n<p>[A CONFIRMAR: um trecho curto da fala do Papa.]</p>\n<p>Que o Natal nos faça acolher essa proximidade de Deus.</p>\n<p>Com informações do Vatican News.</p>\n<p>#PapaLeãoXIV #Natal #DioceseDeUberlândia</p>"
+    }
+   ]
+  },
+  {
+   "grupo": "Radar do Papa",
+   "agente": "Redator, Social Media e Roteiros",
+   "revisa": "Gaby",
+   "aprova": "Padre JP",
+   "tipo": "Matéria do site e legenda",
+   "publicar": "23/12 a 26/12",
+   "prazo": "Publicar até 25/12",
+   "id": "r50",
+   "pauta": "p94",
+   "origem": {
+    "fonte": "Vatican News / CNBB",
+    "data": "22/12/2026",
+    "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-nomeia-cardeal-sergio-da-rocha-arcebispo-de-sao-paulo-br.html"
+   },
+   "titulo": "Dom Sérgio da Rocha é o novo arcebispo de São Paulo",
+   "resumo": "Legenda curta sobre a nomeação do Papa para a Arquidiocese de São Paulo.",
+   "pendencias": [
+    "Matéria não aberta: texto feito só com o resumo da fonte. [A CONFIRMAR] trecho citado."
+   ],
+   "partes": [
+    {
+     "nome": "Instagram e Facebook",
+     "html": "<p>O Papa Leão XIV nomeou o cardeal Sérgio da Rocha arcebispo metropolitano de São Paulo. Ele deixa a Arquidiocese de São Salvador da Bahia. O Papa aceitou o pedido de renúncia do cardeal Odilo Scherer.</p>\n<p>Posse: [A CONFIRMAR].</p>\n<p>Rezemos pelos dois pastores e pelo povo de São Paulo.</p>\n<p>Com informações do Vatican News e da CNBB.</p>\n<p>#CNBB #IgrejaNoBrasil #DioceseDeUberlândia</p>"
     }
    ]
   }
@@ -27049,7 +27195,12 @@
   "p88": "2026-12-17",
   "p90": "2026-12-18",
   "p91": "2026-12-18",
-  "p92": "2026-12-17"
+  "p92": "2026-12-17",
+  "p93": "2026-12-23",
+  "p94": "2026-12-22",
+  "p95": "2026-12-21",
+  "p96": "2026-12-23",
+  "p97": "2026-12-23"
  },
  "eventoCal": [
   "r1",
@@ -28973,6 +29124,12 @@
   "p89": {
    "t": "A CNBB disponibilizou o subsídio \"Cantar o ciclo de Natal do Senhor\", para as equipes de liturgia e de música das paróquias. Ele fala das celebrações do Natal e das seguintes.",
    "conv": 1
+  },
+  "p93": {
+   "t": "O Papa Leão XIV falou do Natal na catequese desta semana. Ele lembrou que Deus vem ao encontro do homem. Vamos acolher essa proximidade no Natal."
+  },
+  "p94": {
+   "t": "O Papa Leão XIV nomeou o cardeal Sérgio da Rocha como novo arcebispo de São Paulo. Vamos rezar por ele e pelo povo paulistano."
   }
  },
  "temas": {
