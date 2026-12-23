@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T17:30:38.602Z",
+ "gerado": "2026-12-23T12:49:07.467Z",
  "janelaDias": 7,
  "fontes": [
   {
@@ -68,6 +68,195 @@
   }
  ],
  "noticias": [
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Inverno agrava crise humanitária em Gaza: cinco bebês morrem de hipotermia",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/gaza-de-novembre-31-criancas-mortas-387-desde-outubro-2025.html",
+   "iso": "2026-12-23",
+   "resumo": "Chuvas, inundações, ataques e condições precárias de moradia agravam a situação das crianças palestinas. Desde novembro, 31 menores foram mortos em ataques, enquanto a agência da ONU pede proteção aos civis e a entrada de ajuda humanitária. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Ataques russos deixam mortos e dezenas de feridos na Ucrânia às vésperas da trégua de Natal",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ataques-russos-kiev-e-zaporizhzhia-cruz-vermelha-mortos.html",
+   "iso": "2026-12-23",
+   "resumo": "Bombardeios com mísseis e drones atingiram áreas residenciais e infraestruturas essenciais na Ucrânia. Em Zaporizhzhia, uma mãe e suas duas filhas, de 11 e 13 anos, estão entre as vítimas. Uma instalação da Cruz Vermelha também foi danificada. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O Natal de Anna, entre a esperança e a saudade do irmão que está no front",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-natal-anna-19-anos-esperanca-saudade-irmao-no-front.html",
+   "iso": "2026-12-23",
+   "resumo": "Em entrevista à Rádio Vaticano, uma jovem ucraniana de 19 anos relata seu cotidiano e o apoio que encontra na fé, no estudo da música e na proximidade com a comunidade juvenil. Ela também conta a experiência positiva da viagem à Itália, “um momento de descanso para a alma e para "
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Português percorreu mais de 5 mil quilômetros para encontrar Leão XIV",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/portugal-marcio-almeida-5-mil-quilometros-vaticano-leao-xiv.html",
+   "iso": "2026-12-23",
+   "resumo": "Márcio Almeida, natural de Alfarim, em Sesimbra, partiu em 27 de setembro do Santuário de Nossa Senhora do Cabo Espichel. Após 85 dias de caminhada por quatro países, chegou ao Vaticano, trazendo consigo as intenções e orações das pessoas que encontrou pelo caminho. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Angola. Dioceses da CEAST avançam na implementação da sinodalidade",
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-angola-bispos-seminario-sinodalidade-jovens-missao-leigos.html",
+   "iso": "2026-12-23",
+   "resumo": "As dioceses da Conferência Episcopal de Angola e São Tomé e Príncipe (CEAST) dão novos passos na implementação do Sínodo sobre a Sinodalidade, através de iniciativas de formação e da integração da escuta e do discernimento comunitário na vida pastoral e na formação sacerdotal. Le"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Rezem pela paz e pela reconciliação, pede futuro cardeal da Etiópia",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/etiopia-cardeal-anunciadotesfaye-tadesse-gebresilasie.html",
+   "iso": "2026-12-23",
+   "resumo": "Entre os novos cardeais indicados pelo Papa para o próximo Consistório está o metropolita de Adis Abeba. Ao término da Assembleia Geral dos Bispos do país, ele compartilha as preocupações com as “situações difíceis e complexas do nosso povo”, diante das quais os prelados refletir"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Dom Odilo destaca trajetória de seu sucessor e faz balanço de seu ministério em São Paulo",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-odilo-destaca-trajetoria-sucessor-balanco-ministerio.html",
+   "iso": "2026-12-23",
+   "resumo": "Em entrevista coletiva, o Cardeal Scherer manifestou alegria pela nomeação do Cardeal Sergio da Rocha, apontou desafios para a evangelização na metrópole e falou sobre suas perspectivas após a posse do novo Arcebispo. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Papa Leão: Natal, Deus vem ao encontro do homem",
+   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-catequese-audiencia-natal-deus-vem-encontro-homem.html",
+   "iso": "2026-12-23",
+   "resumo": "\"O Verbo, que estava junto de Deus e era Deus, sem renunciar à sua soberania, aproxima-se do homem, tornando-se tão íntimo dele a ponto de assumir a sua própria condição. É isso que nos revela o Menino nascido em Belém da Virgem Maria\", disse Leão XIV na catequese da Audiência Ge"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Presidente dos bispos venezuelanos deseja um Natal de reconciliação",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/venezuela-coneferencia-episcopal-bispos-eua-natal.html",
+   "iso": "2026-12-23",
+   "resumo": "A seis meses do terremoto que provocou mais de 6.500 mortes, dom Jesús González de Zárate Salas fala sobre o Natal de um povo que encontra na fé e na solidariedade razões para manter a esperança. Sobre o indulto governamental concedido a mais de mil pessoas, afirma: «É um ato de "
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "O esmoleiro do Papa: que o Natal nos ensine a olhar para os mais vulneráveis",
+   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/esnoleiro-papa-dicasterio-servico-caridade-natal-pobres.html",
+   "iso": "2026-12-23",
+   "resumo": "Aos meios de comunicação do Vaticano, dom Luis Marín de San Martín, prefeito do Dicastério para o Serviço da Caridade, destaca a importância de oferecer uma resposta concreta e coordenada às necessidades de quem precisa. Recorda a recente viagem à Ucrânia, marcada pelo ecumenismo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Província La Salle Brasil-Chile terá nova direção no ano do jubileu dos 120 anos de presença lassalista no Brasil",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/provincia-la-salle-brasil-chile-tera-nova-direcao.html",
+   "iso": "2026-12-23",
+   "resumo": "Irmão Cledes Antonio Casagrande assumirá a missão de Provincial em janeiro de 2027, para um mandato de quatro anos, dando continuidade ao trabalho educativo, pastoral e social da instituição Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "De “Ščedryk” a “Carol of the Bells”, a canção natalina ucraniana que atravessa fronteiras",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-carol-bells-canto-natal-scedryk-leontovych-tarasenk.html",
+   "iso": "2026-12-23",
+   "resumo": "Reelaborada e tornada célebre no início do século XX pelo compositor ucraniano Leontovych, a composição tem origem numa antiga melodia popular que agora se transforma em dança, pelas mãos dos bailarinos da Ópera Nacional da Ucrânia. O espetáculo estreia no teatro de Kyiv, danific"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Evangelho de 23 de dezembro",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-23-dezembro-2026-dom-mario-spaki.html",
+   "iso": "2026-12-23",
+   "resumo": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Lucas 1,57-66 Leia tudo"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Comissão para os Ministérios Ordenados e a Vida Consagrada reforça formação e animação vocacional",
+   "url": "https://www.cnbb.org.br/comissao-para-os-ministerios-ordenados-e-a-vida-consagrada-reforca-formacao-e-animacao-vocacional/",
+   "iso": "2026-12-23",
+   "resumo": "A Comissão Episcopal para os Ministérios Ordenados e a Vida Consagrada da CNBB desenvolveu, ao longo de 2026, uma série de iniciativas voltadas à formação, ao acompanhamento e à promoção das diferentes vocações e ministérios na Igreja no Brasil. Encontros nacionais, atividades de"
+  },
+  {
+   "fonte": "CNBB Nacional",
+   "titulo": "Comissão para a Liturgia investe em diálogo, articulação e formação no trabalho de 2026",
+   "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-liturgia-dialogo-articulacao-e-formacao/",
+   "iso": "2026-12-23",
+   "resumo": "Comissão Episcopal para a Liturgia da CNBB dedicou-se neste ano de 2026 a ações de articulação pastoral, diálogo e à formação e acompanhamento do povo de Deus quanto à celebração dos mistérios da fé católica. Já nos três setores da Comissão, foram várias iniciativas e apoio às di"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Custódio da Terra Santa: não é a força que salva o mundo, mas o amor",
+   "url": "https://noticias.cancaonova.com/igreja/custodio-da-terra-santa-nao-e-a-forca-que-salva-o-mundo-mas-o-amor/",
+   "iso": "2026-12-23",
+   "resumo": "Mensagem de Natal do Frei Franceso Ielpo recorda a esperança vinda com o nascimento de Jesus, algo que poder nenhum pode apagar Continue lendo → O post Custódio da Terra Santa: não é a força que salva o mundo, mas o amor apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Sinos históricos da Catedral de Aracaju são restaurados",
+   "url": "https://noticias.cancaonova.com/igreja/sinos-historicos-da-catedral-de-aracaju-sao-restaurados/",
+   "iso": "2026-12-23",
+   "resumo": "Restauração dos sinos da Catedral Metropolitana devolve à capital uma importante referência de sua identidade religiosa e cultural Continue lendo → O post Sinos históricos da Catedral de Aracaju são restaurados apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Curso gratuito promove restauração de imagens sacras em MG",
+   "url": "https://noticias.cancaonova.com/igreja/curso-gratuito-promove-restauracao-de-imagens-sacras-em-mg/",
+   "iso": "2026-12-23",
+   "resumo": "Na zona da mata mineira, curso gratuito reúne voluntários para restaurar imagens que fazem parte da história de comunidades católicas locais Continue lendo → O post Curso gratuito promove restauração de imagens sacras em MG apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Novas regras tributárias são adiadas para março de 2027",
+   "url": "https://noticias.cancaonova.com/brasil/novas-regras-tributarias-sao-adiadas-para-marco-de-2027/",
+   "iso": "2026-12-23",
+   "resumo": "Empresas brasileiras terão mais tempo para se preparar para as mudanças tributárias. A implementação das novas regras foi adiada para março de 2027 Continue lendo → O post Novas regras tributárias são adiadas para março de 2027 apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Cardeal Sergio da Rocha é o novo arcebispo de São Paulo",
+   "url": "https://noticias.cancaonova.com/brasil/cardeal-sergio-da-rocha-e-o-novo-arcebispo-de-sao-paulo/",
+   "iso": "2026-12-23",
+   "resumo": "O Papa nomeou Dom Sergio da Rocha como novo Arcebispo Metropolitano de São Paulo. Aos 67 anos, o cardeal deixa a Arquidiocese de São Salvador da Bahia Continue lendo → O post Cardeal Sergio da Rocha é o novo arcebispo de São Paulo apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Charis abre Jubileu de 60 anos da RCC com encontro onde tudo começou",
+   "url": "https://noticias.cancaonova.com/igreja/charis-abre-jubileu-de-60-anos-da-rcc-com-encontro-onde-tudo-comecou/",
+   "iso": "2026-12-23",
+   "resumo": "Encontro internacional de oração acontecerá na capela The Ark and the Dove, em 18 de fevereiro, e será transmitido pelo YouTube Continue lendo → O post Charis abre Jubileu de 60 anos da RCC com encontro onde tudo começou apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Ucrânia: Papa faz apelos pela paz e famílias esperam trégua de Natal",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/ucrania-papa-faz-apelos-pela-paz-e-familias-esperam-tregua-de-natal/",
+   "iso": "2026-12-23",
+   "resumo": "Possibilidade de uma trégua na guerra renova a esperança de famílias ucranianas que desejam celebrar o nascimento de Jesus Cristo em paz Continue lendo → O post Ucrânia: Papa faz apelos pela paz e famílias esperam trégua de Natal apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Conheça história das primeiras composições e discos do padre Jonas",
+   "url": "https://noticias.cancaonova.com/monsenhor-jonas-abib/conheca-historia-das-primeiras-composicoes-e-discos-do-padre-jonas/",
+   "iso": "2026-12-23",
+   "resumo": "No segundo episódio da série especial, vamos conhecer a história de seus primeiros discos e as experiências que inspiraram algumas de suas composições Continue lendo → O post Conheça história das primeiras composições e discos do padre Jonas apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Casa do Bom Samaritano realiza celebração de Natal",
+   "url": "https://noticias.cancaonova.com/cancao-nova/casa-do-bom-samaritano-realiza-celebracao-de-natal/",
+   "iso": "2026-12-23",
+   "resumo": "Nesta terça-feira, 22, a instituição reuniu famílias e pessoas em situação de vulnerabilidade social para uma celebração de Natal. Continue lendo → O post Casa do Bom Samaritano realiza celebração de Natal apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Guerra na Ucrânia: mortes e ferimentos de crianças sobem 79% em 2026",
+   "url": "https://noticias.cancaonova.com/mundo/guerra-na-ucrania-mortes-e-ferimentos-de-criancas-sobem-79-em-2026/",
+   "iso": "2026-12-23",
+   "resumo": "Dados do UNICEF, coletados de janeiro a novembro deste ano, revelam agravamento dos impactos da guerra sobre as crianças ucranianas Continue lendo → O post Guerra na Ucrânia: mortes e ferimentos de crianças sobem 79% em 2026 apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Papa: contemplando a pobreza do Menino Jesus, reconhecemos Seu amor",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-contemplando-a-pobreza-do-menino-jesus-reconhecemos-seu-amor/",
+   "iso": "2026-12-23",
+   "resumo": "Leão XIV dedicou a catequese de hoje ao Natal, enfatizando a proximidade de Deus que vem habitar a humanidade Continue lendo → O post Papa: contemplando a pobreza do Menino Jesus, reconhecemos Seu amor apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Aleteia (português)",
+   "titulo": "A filha ficou doente e ele fez uma promessa a Nossa Senhora. Há 7 anos, ele a cumpre todos no Natal",
+   "url": "https://pt.aleteia.org/2026/12/23/a-filha-ficou-doente-e-ele-fez-uma-promessa-a-nossa-senhora-ha-sete-anos-cumpre-a-de-uma-forma-emocionante/",
+   "iso": "2026-12-23",
+   "resumo": "Há promessas que nascem nos momentos mais difíceis da vida. São feitas quando o medo aperta o coração, quando não sabemos o que fazer e quando a única coisa que nos resta é confiar. Foi precisamente de uma dessas situações que nasceu uma bonita iniciativa de Natal em Rio Pardo, n"
+  },
   {
    "fonte": "Vatican News (português)",
    "titulo": "Ataques russos matam mais um músico; violinista seguia para ensaio em Zaporizhzhia",
@@ -189,87 +378,10 @@
   },
   {
    "fonte": "Canção Nova Notícias",
-   "titulo": "Cardeal Scherer: \"espero realizar alguns sonhos que ainda trago comigo\"",
-   "url": "https://noticias.cancaonova.com/igreja/cardeal-scherer-espero-realizar-alguns-sonhos-que-ainda-trago-comigo/",
+   "titulo": "Tensões entre Cuba e os EUA: dom Coakley pede paz e diálogo",
+   "url": "https://noticias.cancaonova.com/mundo/tensoes-entre-cuba-e-os-eua-dom-coakley-pede-paz-e-dialogo/",
    "iso": "2026-12-22",
-   "resumo": "Dom Odilo concedeu coletiva de imprensa após ter renúncia aceita pelo Papa; partilhou sobre desafios do ministério episcopal e a nova fase como emérito Continue lendo → O post Cardeal Scherer: \"espero realizar alguns sonhos que ainda trago comigo\" apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Papa unifica Pontifícia Academia das Ciências e a das Ciências Sociais",
-   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-unifica-pontificia-academia-das-ciencias-e-a-das-ciencias-sociais/",
-   "iso": "2026-12-22",
-   "resumo": "Santa Sé publicou os novos Estatutos; está prevista uma única Chancelaria e Secretaria, mas cada seção terá seu próprio presidente Continue lendo → O post Papa unifica Pontifícia Academia das Ciências e a das Ciências Sociais apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Série especial resgata trajetória musical de Padre Jonas Abib",
-   "url": "https://noticias.cancaonova.com/cancao-nova/serie-especial-resgata-trajetoria-musical-de-padre-jonas-abib/",
-   "iso": "2026-12-22",
-   "resumo": "O Canção Nova Notícias estreia nesta segunda-feira, 21, uma série especial sobre a trajetória musical de Padre Jonas Abib Continue lendo → O post Série especial resgata trajetória musical de Padre Jonas Abib apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "A superação de Padre Jonas Abib e sua visão ainda na infância",
-   "url": "https://noticias.cancaonova.com/cancao-nova/a-superacao-de-padre-jonas-abib-e-sua-visao-ainda-na-infancia/",
-   "iso": "2026-12-22",
-   "resumo": "No dia em que a Canção Nova celebra a vida do Padre Jonas, o Canção Nova Notícias recorda a história por trás de um de seus traços mais marcantes: o olhar Continue lendo → O post A superação de Padre Jonas Abib e sua visão ainda na infância apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Espetáculo Gala de Primavera, na Canção Nova, chega à quinta edição",
-   "url": "https://noticias.cancaonova.com/cancao-nova/espetaculo-gala-de-primavera-na-cancao-nova-chega-a-quinta-edicao/",
-   "iso": "2026-12-22",
-   "resumo": "Meses de aprendizado e preparação ganharam forma no palco na 5ª edição do Espetáculo Gala de Primavera, na Canção Nova Continue lendo → O post Espetáculo Gala de Primavera, na Canção Nova, chega à quinta edição apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Sede da Canção Nova acolhe peregrinos em nova edição do Kairós",
-   "url": "https://noticias.cancaonova.com/cancao-nova/sede-da-cancao-nova-acolhe-peregrinos-em-nova-edicao-do-kairos/",
-   "iso": "2026-12-22",
-   "resumo": "Neste fim de semana, a sede da Canção Nova, em Cachoeira Paulista, acolheu peregrinos para mais uma edição do Kairós \"Não dá mais pra voltar\" Continue lendo → O post Sede da Canção Nova acolhe peregrinos em nova edição do Kairós apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Em Juiz de Fora, fiéis celebraram centenário da Paróquia São Mateus",
-   "url": "https://noticias.cancaonova.com/igreja/em-juiz-de-fora-fieis-celebraram-centenario-da-paroquia-sao-mateus/",
-   "iso": "2026-12-22",
-   "resumo": "Cem anos de fé, tradição e serviço à comunidade. Em Juiz de Fora, Minas Gerais, os fiéis celebraram neste fim de semana o centenário da Paróquia São Mateus Continue lendo → O post Em Juiz de Fora, fiéis celebraram centenário da Paróquia São Mateus apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Verão começa no Hemisfério Sul com previsão de influência do El Niño",
-   "url": "https://noticias.cancaonova.com/brasil/verao-comeca-no-hemisferio-sul-com-previsao-de-influencia-do-el-nino/",
-   "iso": "2026-12-22",
-   "resumo": "Já é verão no Hemisfério Sul. A estação, conhecida pelas temperaturas elevadas e chuvas intensas, começou no fim da tarde desta segunda-feira, 21 Continue lendo → O post Verão começa no Hemisfério Sul com previsão de influência do El Niño apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Renovação do Congresso abre espaço para pautas importantes em 2027",
-   "url": "https://noticias.cancaonova.com/brasil/renovacao-do-congresso-abre-espaco-para-pautas-importantes-em-2027/",
-   "iso": "2026-12-22",
-   "resumo": "A renovação do Congresso Nacional traz novas perspectivas para projetos que não avançaram neste ano, como a criminalização da misoginia e o fim da reeleição Continue lendo → O post Renovação do Congresso abre espaço para pautas importantes em 2027 apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Padre Jonas Abib completaria 90 anos com legado de fé na Canção Nova",
-   "url": "https://noticias.cancaonova.com/cancao-nova/padre-jonas-abib-completaria-90-anos-com-legado-de-fe-na-cancao-nova/",
-   "iso": "2026-12-22",
-   "resumo": "O dia 21 de dezembro é celebrado com festa e oração na Canção Nova. Padre Jonas Abib, fundador da Comunidade, completaria 90 anos de vida Continue lendo → O post Padre Jonas Abib completaria 90 anos com legado de fé na Canção Nova apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Papa pede firmeza no combate aos abusos na Igreja",
-   "url": "https://noticias.cancaonova.com/igreja/papa-pede-firmeza-no-combate-aos-abusos-na-igreja/",
-   "iso": "2026-12-22",
-   "resumo": "Comunhão, esperança e responsabilidade foram temas da mensagem de Natal do Papa Leão XIV à Cúria Romana, nesta segunda-feira, 21 Continue lendo → O post Papa pede firmeza no combate aos abusos na Igreja apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Próximo ao Natal, Papa ressalta a importância do nascimento de Jesus",
-   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/proximo-ao-natal-papa-ressalta-a-importancia-do-nascimento-de-jesus/",
-   "iso": "2026-12-22",
-   "resumo": "Na semana de preparação para o Natal, o Papa Leão XIV ressaltou a importância de viver plenamente o verdadeiro sentido do nascimento de Jesus Continue lendo → O post Próximo ao Natal, Papa ressalta a importância do nascimento de Jesus apareceu primeiro em Notícias ."
+   "resumo": "Diante da escalada das tensões entre EUA e Cuba nas últimas semanas, o arcebispo Coakley, presidente da Conferência Episcopal dos EUA, faz um apelo à paz Continue lendo → O post Tensões entre Cuba e os EUA: dom Coakley pede paz e diálogo apareceu primeiro em Notícias ."
   },
   {
    "fonte": "Aleteia (português)",
@@ -426,13 +538,6 @@
    "resumo": "Escuta, proximidade e articulação pastoral foram expressões norteadoras do trabalho da Comissão Episcopal para a Ação Missionária e a Cooperação Intereclesial da CNBB, neste ano de 2026. As visitas da Pastoral dos Brasileiros no Exterior e o trabalho de articulação sinodal foram "
   },
   {
-   "fonte": "CNBB Nacional",
-   "titulo": "Retrospectiva 2026: Comissão para a Animação Bíblico-Catequética fortalece ações de formação e evangelização",
-   "url": "https://www.cnbb.org.br/retrospectiva-2026-comissao-para-a-animacao-biblico-catequetica-fortalece-acoes-de-formacao-e-evangelizacao/",
-   "iso": "2026-12-21",
-   "resumo": "A formação de catequistas, o fortalecimento da Animação Bíblica da Pastoral e a consolidação da Iniciação à Vida Cristã marcaram a atuação da Comissão para a Animação Bíblico-Catequética da CNBB em 2026. Ao longo do ano, a Comissão promoveu iniciativas de formação, articulação e "
-  },
-  {
    "fonte": "Site da Diocese de Uberlândia",
    "titulo": "Diocese de Uberlândia realiza encontro com coordenadores e assessores de pastorais e movimentos diocesanos",
    "url": "https://diocesedeuberlandia.org.br/blog/diocese-de-uberlandia-realiza-encontro-com-coordenadores-e-assessores-de-pastorais-e-movimentos-diocesanos/",
@@ -524,104 +629,6 @@
    "resumo": "A comunidade cristã síria teme pelo futuro de sua presença no país. A persistência da violência, a economia em crise e uma reconstrução que demora a começar alimentam na população um sentimento de desespero e levam ao exílio. No entanto, os cristãos da Síria ainda querem acredita"
   },
   {
-   "fonte": "Vatican News (português)",
-   "titulo": "Ucrânia: igreja destruída em Zaporizhzhia. Espera pela trégua de Natal",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-igreja-destruida-zaporizhzhia-espera-tregua.html",
-   "iso": "2026-12-20",
-   "resumo": "Um drone russo atingiu o templo ortodoxo na ilha de Khortytsia, no sudeste do país. Zelensky espera que haja novas trocas de prisioneiros durante as festas de Natal. Enquanto isso, os bombardeios continuam. Segundo a Organização Internacional para as Migrações, 750 mil ucranianos"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Dom Murio Krieger: O que acontece no Natal?",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/dom-murio-krieger-acontece-natal.html",
-   "iso": "2026-12-20",
-   "resumo": "O que acontece no Natal? Com a ajuda do evangelista Lucas descobrimos que, no Natal, Deus abre imensos horizontes diante de nós, pois nos tira do caminho da morte e nos introduz no caminho da vida. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Pizzaballa em Gaza: entre os escombros, a dignidade e a vontade de viver",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-gaza-escombros-dignidade-vontade.html",
-   "iso": "2026-12-20",
-   "resumo": "O patriarca latino de Jerusalém na Faixa de Gaza para a tradicional visita pastoral em preparação ao Natal. O encontro com as famílias deslocadas nos acampamentos inundados pelas chuvas: “Elas precisam de tudo, sem exceções”. O testemunho do pároco da Sagrada Família, padre Gabri"
-  },
-  {
-   "fonte": "CNBB Nacional",
-   "titulo": "A obediência da fé diante da Encarnação",
-   "url": "https://www.cnbb.org.br/dom-orani-a-obediencia-da-fe-diante-da-encarnacao/",
-   "iso": "2026-12-20",
-   "resumo": "Dom Orani João, Cardeal Tempesta, O. Cist. Arcebispo Metropolitano de São Sebastião do Rio de Janeiro (RJ) No desdobramento contínuo do itinerário litúrgico do Ano B, a Santa Mãe Igreja nos conduz do júbilo teologal do Domingo Gaudete para o recolhimento decisivo do IV Domingo do"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Ucrânia, Cuba, Venezuela: as correntes quebradas pela esperança do Natal",
-   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-cuba-venezuela-correntes-quebradas-esperanca.html",
-   "iso": "2026-12-19",
-   "resumo": "A libertação de dezenas de prisioneiros de guerra e detentos abre novas possibilidades para o caminho da paz e da reconciliação. A Federação Russa e a Ucrânia trocam mais de 3.000 pessoas; entre Cuba e Venezuela, foi anunciada a libertação de mais de 1.700 detentos. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Cavadini: saber que somos amados, é assim que a humanidade se cura",
-   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cavadini-somos-amados-humanidade-teologia-bento-leao.html",
-   "iso": "2026-12-19",
-   "resumo": "O teólogo estadunidense, agraciado com o Prêmio Ratzinger 2026, reflete sobre as raízes agostinianas do pensamento de Bento XVI e Leão XIV. Em entrevista à mídia vaticana, ele explica por que a teologia deve estar atenta às questões mais profundas do ser humano, quais desafios a "
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "São Belarmino, a paróquia que aguarda o Papa Leão",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html",
-   "iso": "2026-12-19",
-   "resumo": "Última visita pastoral de Leão XIV às paróquias de sua diocese. No quarto domingo do Advento, o Pontífice é aguardado neste domingo, 20 de dezembro, no bairro de Parioli e na igreja do santo cujo onomástico se celebra e cujo título o cardeal Bergoglio possuía. Uma paróquia que é "
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Papa Leão destaca missão da teologia e legado de Bento XVI",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-destaca-missao-teologia-legado-bento-xvi.html",
-   "iso": "2026-12-19",
-   "resumo": "Em audiência neste sábado (19), na entrega do Prêmio Ratzinger 2026, o Pontífice homenageou o teólogo John Cavadini e afirmou que a ciência da fé não deve se limitar a exercícios acadêmicos, mas apontar para Cristo e ensinar a olhar o mundo à luz do Evangelho. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Em breve beatificados três mártires, testemunhas da fé",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/beatificados-tres-martires-testemunhas-fe.html",
-   "iso": "2026-12-19",
-   "resumo": "Serão elevados às honras dos altares como mártires o padre Rodolfo Lunkenbein, salesiano, e Simão Cristino Koge Kudugodu, conhecido como Simão Bororo, assassinados por ódio à fé e por seu empenho na defesa dos direitos e das terras do povo Bororo, no Mato Grosso, no Brasil, e tam"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Rodolfo Lunkenbein e Simão Bororo rumo à beatificação: Papa reconhece o martírio",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/rodolfo-lunkenbein-simao-bororo-beatificacao-papa.html",
-   "iso": "2026-12-19",
-   "resumo": "A notícia chega no ano em que a comunidade de Meruri comemorou o quinquagésimo aniversário da morte de Rodolfo e Simão, preservando sua memória nos locais onde viveram e testemunharam o Evangelho. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Natal: O que os anjos estão tentando nos mostrar?",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/natal-que-anjos-estao-tentando-mostrar.html",
-   "iso": "2026-12-19",
-   "resumo": "Se o nosso coração for embalado pelo bebê na mansidão da manjedoura, já não nos perturbam os espinhos nem nos intimidam os perigos da jornada. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Nos 400 anos das Missões Jesuítico-Guarani, os jovens vocacionados",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/400-anos-missoes-jesuitico-guarani-jovens-vocacionados.html",
-   "iso": "2026-12-19",
-   "resumo": "Experiência Vocacional Cardoner reúne 19 jovens de nove estados brasileiros em Caibaté (RS), para dias de convivência, discernimento e aprofundamento da história e do carisma inaciano à luz das celebrações dos 400 anos das Missões Jesuítico-Guarani. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Lampedusa, Zuppi: não é fatalidade; salvar todos os migrantes é um dever moral",
-   "url": "https://www.vaticannews.va/pt/papa/news/2026-12/lampedusa-zuppi-fatalidade-salvar-todos-migrantes.html",
-   "iso": "2026-12-19",
-   "resumo": "O cardeal presidente da CEI se pronuncia sobre a última tragédia no Mediterrâneo, com pelo menos 14 vítimas em um naufrágio nas rochas da ilha siciliana. “Não podemos nos acostumar a contar os mortos”, ressalta. São necessárias “vias de entrada seguras e legais, corredores humani"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Santinhoz completa 14 anos de missão na evangelização e catequese infantil",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/santinhoz-14-anos-missao-evangelizacao-catequese.html",
-   "iso": "2026-12-19",
-   "resumo": "Instituição católica criada em São Paulo reúne mais de 400 conteúdos catequéticos e alcança famílias e comunidades em diferentes regiões do Brasil, levando às crianças o conhecimento da fé e da vida dos santos. Leia tudo"
-  },
-  {
    "fonte": "Aleteia (português)",
    "titulo": "Esse canto milenar do Advento que parece uma canção de ninar",
    "url": "https://pt.aleteia.org/2026/12/18/esse-canto-milenar-do-advento-que-parece-uma-cancao-de-ninar/",
@@ -641,13 +648,6 @@
    "url": "https://pt.aleteia.org/2026/12/18/o-silencio-de-um-minuto-antes-de-o-dia-correr/",
    "iso": "2026-12-18",
    "resumo": "Há um jeito simples de começar a manhã antes que o mundo inteiro grite dentro do bolso. Antes mesmo de acender a tela do celular, basta fazer o sinal da cruz e dizer devagar: “Senhor, entrego este dia a ti”. Não exige retiro em mosteiro nem meia hora de meditação profunda. Exige "
-  },
-  {
-   "fonte": "Aleteia (português)",
-   "titulo": "“Ela, uma história de amor”, um filme sobre a Virgem Maria que chegará em breve aos cinemas.",
-   "url": "https://pt.aleteia.org/2026/12/18/ela-uma-historia-de-amor-um-filme-sobre-a-virgem-maria-que-chegara-em-breve-aos-cinemas/",
-   "iso": "2026-12-18",
-   "resumo": "Será a próxima agradável surpresa nos cinemas? Nos próximos meses, o documentário Ella, una historia de amor (Ela, uma História de Amor ), que retrata a figura da Virgem Maria, estreará em 19 países. Esta grande homenagem cinematográfica à mãe de Jesus, produzida pela empresa esp"
   },
   {
    "fonte": "Site da Diocese de Uberlândia",
@@ -672,13 +672,9 @@
   }
  ],
  "instagram": {
-  "estado": "falha",
-  "perfisLidos": 0,
-  "perfisTentados": 37,
-  "erro": "Nenhum perfil devolveu posts. O Instagram pode ter bloqueado o servidor do GitHub.",
-  "posts": []
+  "estado": "nao_rodou"
  },
- "pedidoPor": "",
- "execucao": "51123646208",
+ "pedidoPor": "Claude",
+ "execucao": "51336187057",
  "versaoNoAr": 19
 }
