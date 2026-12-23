@@ -5,7 +5,8 @@ Pedido do Padre JP em 23/12/2026. Substitui o Escritório antigo (`index.html`) 
 - **Escritório** (edição, só Padre JP e Gaby): slug `dd08418b-7601-49ea-9689-81b0e2ebd04f`, https://claude.ai/artifact/UJ42pQCK4UqXvffcxivwk2. Página: `boletim/escritorio.html`. Coleções: `itens`, `decisoes`, `config` (`leituras`, `radar`, `ordem`). Leitura e gravação só para Editor e dono.
 - **Boletim** (locutores): slug `0a3e4b44-17af-4057-ac30-0fd14416f2c8`, https://claude.ai/artifact/2GN6Nd5EMkva1udRAmeMDR. Página: `boletim/boletim.html`. `boletim/atual` só o dono grava; `lidas/<programa>~<item>` os locutores gravam.
 - Quem está na página vem da conta logada: dono = Padre JP; outro Editor = Gaby. Não há tela de escolha.
-- As duas páginas não se falam. O que é aprovado chega ao Boletim por `sincronizar.js` (8h40 e 12h40) ou a pedido.
+- As duas páginas não se falam. O Boletim é montado por `sincronizar.js` (7h20, 8h40, 11h20 e 12h40) ou a pedido.
+- **Na dúvida, entra** (Padre JP, 23/12/2026, 13h48): notícia sem decisão vai para o Boletim com o selo "Ainda sem a revisão do Padre JP". Descartada ou em ajuste sai de todos os programas. Falecimento, decreto e ato oficial (`exigeOk`), `rec:"nao"`, música e item sem texto só entram com aprovação. No Boletim, só o dono vê "Tirar de todos os programas" (coleção `fora`), que vale na hora.
 - Fonte principal: relatórios do Muse no Drive, pasta "Leitura das paróquias — relatórios para o boletim", `leitura-paroquias-AAAA-MM-DD-07h.txt` e `-11h.txt`. O `relatorio-mais-recente.txt` ficou parado em 22/12: usar sempre o arquivo com data.
 
 ## Regras de texto

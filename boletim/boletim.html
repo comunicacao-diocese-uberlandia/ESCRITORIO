@@ -1218,6 +1218,7 @@ input[type=file]::file-selector-button{margin-right:12px;padding:6px 16px;border
 <div id="av" class="vi-aviso vi-aviso--info" role="status" hidden><svg class="vi-ic " aria-hidden="true"><use href="#ph-info"/></svg><div></div></div>
 <div id="corpo"></div>
 <details id="jl" hidden><summary><span></span><svg class="vi-ic " aria-hidden="true"><use href="#ph-caret-down"/></svg></summary><div id="ls"></div></details>
+<details id="tl" hidden style="margin-bottom:72px"><summary><span></span><svg class="vi-ic " aria-hidden="true"><use href="#ph-caret-down"/></svg></summary><div id="tls"></div></details>
 </main>
 </div>
 <script>
@@ -1230,33 +1231,36 @@ const ls={g(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return 
 const dISO=t=>new Date(t).toLocaleDateString('sv',{timeZone:'America/Sao_Paulo'}),mais=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
 const hora=t=>new Date(t).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
 const dBR=d=>new Date(d+'T12:00:00Z').toLocaleDateString('pt-BR',{timeZone:'UTC',weekday:'long',day:'2-digit',month:'2-digit'});
-let db=null,grava=false,bol=null,prog=ls.g('prog',''),tam=ls.g('tam',20);const lidas=new Map(Object.entries(ls.g('lidas',{}))),fila={};
+let db=null,grava=false,dono=false,conf='';const tir=new Map;let bol=null,prog=ls.g('prog',''),tam=ls.g('tam',20);const lidas=new Map(Object.entries(ls.g('lidas',{}))),fila={};
 const chave=id=>prog+'~'+id;
 // Situação do item neste programa, neste dia: ler | lida | fora
 const sit=(i,h)=>{if(h<i.ini||h>i.ate)return'fora';const l=lidas.get(chave(i.id));if(!l||!l.em)return'ler';const d=dISO(l.em);if(d===h)return'lida';if(i.freq==='uma')return'lida';return h>=mais(d,i.freq==='alt'?2:1)?'ler':'lida'};
-const cart=(i,h)=>{const l=lidas.get(chave(i.id)),u=link(i.url),a=link(i.audioUrl),tp=(i.topicos||[]).map(t=>`<li>${E(t)}</li>`).join('');return `<article class="vi-card c">${!l?.em&&i.ini<h?'<div><span class="vi-selo vi-selo--ouro">Ainda não lida · segue para hoje</span></div>':''}<div class="cab"><p class="vi-card-k vi-card-k--ouro">${[i.paroquia||i.fonte,i.perfil].filter(Boolean).map(E).join(' · ')}</p><h3>${E(i.titulo)}</h3></div>`+
+const some=i=>(tir.get(i.id)?.em||0)>(i.em||0);
+const cart=(i,h)=>{const l=lidas.get(chave(i.id)),u=link(i.url),a=link(i.audioUrl),tp=(i.topicos||[]).map(t=>`<li>${E(t)}</li>`).join('');return `<article class="vi-card c">${i.ok===false||!l?.em&&i.ini<h?`<div class="linha">${i.ok===false?'<span class="vi-selo vi-selo--cinza">Ainda sem a revisão do Padre JP</span>':''}${!l?.em&&i.ini<h?'<span class="vi-selo vi-selo--ouro">Ainda não lida · segue para hoje</span>':''}</div>`:''}<div class="cab"><p class="vi-card-k vi-card-k--ouro">${[i.paroquia||i.fonte,i.perfil].filter(Boolean).map(E).join(' · ')}</p><h3>${E(i.titulo)}</h3></div>`+
 (i.texto?`<p class="t">${E(i.texto)}</p>`:`<ul class="t">${tp}</ul>`)+(a||u?`<div class="linha">${a?`<a href="${a}" target="_blank" rel="noopener">${ic('headphones')}Tem áudio</a>`:''}${u?`<a href="${u}" target="_blank" rel="noopener">${ic('arrow-square-out')}Matéria original</a>`:''}</div>`:'')+
-`<label class="lida"><input type="checkbox" data-id="${E(i.id)}">Lida no programa</label>`+(i.texto&&tp?`<details><summary>${ic('list-bullets')}<span>Tópicos para improvisar</span>${ic('caret-down')}</summary><div class="dentro"><ul class="top">${tp}</ul></div></details>`:'')+'</article>'};
+`<label class="lida"><input type="checkbox" data-id="${E(i.id)}">Lida no programa</label>`+(i.texto&&tp?`<details><summary>${ic('list-bullets')}<span>Tópicos para improvisar</span>${ic('caret-down')}</summary><div class="dentro"><ul class="top">${tp}</ul></div></details>`:'')+(dono?`<div class="vi-acoes"><button type="button" class="vi-btn vi-btn--sm vi-btn--fantasma tira" data-t="${E(i.id)}">${conf===i.id?'Confirmar: tirar de todos':'Tirar de todos os programas'}</button></div>`:'')+'</article>'};
 const pinta=()=>{const h=dISO(Date.now());document.documentElement.style.setProperty('--l',tam+'px');
  $('pr').innerHTML=Object.entries(PG).map(([k,n])=>`<button type="button" class="vi-btn ${k===prog?'vi-btn--claro':'vi-btn--sec'} vi-btn--lg" data-p="${k}" aria-pressed="${k===prog}">${n}</button>`).join('');
  if(!bol)return;$('at').textContent=dBR(h).replace(/^./,c=>c.toUpperCase());$('ge').textContent=`Atualizado em ${hora(bol.geradoEm)}`;$('jl').hidden=!prog;
  if(!prog){$('corpo').innerHTML=vz('Toque no nome do seu programa, ali em cima.');return}
- const it=bol.itens||[],ler=it.filter(i=>sit(i,h)==='ler'),ja=it.filter(i=>sit(i,h)==='lida'),m=ler.filter(i=>i.radio==='materia'),g=ler.filter(i=>i.radio!=='materia');
+ const tds=bol.itens||[],it=tds.filter(i=>!some(i)),fo=dono?tds.filter(some):[],ler=it.filter(i=>sit(i,h)==='ler'),ja=it.filter(i=>sit(i,h)==='lida'),m=ler.filter(i=>i.radio==='materia'),g=ler.filter(i=>i.radio!=='materia');
  const tem=new Map;g.forEach(i=>{const k=i.tema||'';tem.has(k)||tem.set(k,[]);tem.get(k).push(i)});
  $('corpo').innerHTML=(m.length?`<section class="gr"><h2 class="vi-h2">Matérias</h2>`+m.map(i=>cart(i,h)).join('')+'</section>':'')+(g.length?`<section class="gr"><h2 class="vi-h2">Giro de notícias</h2>`+[...tem].map(([k,l])=>(k&&l.length>1?`<h3 class="vi-h3 sub3">${E(k)}</h3>`:'')+l.map(i=>cart(i,h)).join('')).join('')+'</section>':'')||vz(ja.length?'Tudo lido no '+PG[prog]+'. Bom programa!':'Nenhuma notícia aprovada para hoje.');
- $('jl').querySelector('span').textContent=`Já lidas (${ja.length})`;$('ls').innerHTML=ja.map(i=>`<div class="li"><span><b>${E(i.titulo)}</b><span class="vi-meta">Lida em ${hora(lidas.get(chave(i.id)).em)}${i.freq==='uma'?'':'. Volta em '+dBR(mais(dISO(lidas.get(chave(i.id)).em),i.freq==='alt'?2:1))}</span></span><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-u="${E(i.id)}">Desmarcar</button></div>`).join('')||'<p class="vi-meta">Nada marcado ainda.</p>'};
+ $('jl').querySelector('span').textContent=`Já lidas (${ja.length})`;$('tl').hidden=!fo.length;$('tl').querySelector('span').textContent=`Tiradas por você (${fo.length})`;$('tls').innerHTML=fo.map(i=>`<div class="li"><b>${E(i.titulo)}</b><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-tv="${E(i.id)}">Colocar de volta</button></div>`).join('');$('ls').innerHTML=ja.map(i=>`<div class="li"><span><b>${E(i.titulo)}</b><span class="vi-meta">Lida em ${hora(lidas.get(chave(i.id)).em)}${i.freq==='uma'?'':'. Volta em '+dBR(mais(dISO(lidas.get(chave(i.id)).em),i.freq==='alt'?2:1))}</span></span><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-u="${E(i.id)}">Desmarcar</button></div>`).join('')||'<p class="vi-meta">Nada marcado ainda.</p>'};
 const av=t=>{$('av').lastElementChild.textContent=t;$('av').hidden=!t};
 const marca=(id,em)=>{const k=chave(id),a=lidas.get(k),v={prog,item:id,em};lidas.set(k,v);pinta();
  if(!grava)return ls.s('lidas',Object.fromEntries(lidas));
  fila[k]=(fila[k]||Promise.resolve()).then(()=>db.doc('lidas/'+k).set(v)).catch(e=>{a?lidas.set(k,a):lidas.delete(k);pinta();av('Não consegui salvar a marca. Confira a internet e tente de novo.')})};
-document.addEventListener('click',e=>{const p=e.target.closest('[data-p]'),u=e.target.closest('[data-u]');if(p){prog=p.dataset.p;ls.s('prog',prog);pinta()}if(u)marca(u.dataset.u,0)});
+document.addEventListener('click',e=>{const p=e.target.closest('[data-p]'),u=e.target.closest('[data-u]');if(p){prog=p.dataset.p;ls.s('prog',prog);pinta()}if(u)marca(u.dataset.u,0);
+ const t=e.target.closest('[data-t]'),v=e.target.closest('[data-tv]');if(t&&conf!==t.dataset.t){conf=t.dataset.t;return pinta()}if(t||v){const id=t?t.dataset.t:v.dataset.tv,a=tir.get(id),n={em:t?Date.now():0};conf='';tir.set(id,n);pinta();db.doc('fora/'+id).set(n).catch(()=>{a?tir.set(id,a):tir.delete(id);pinta();av('Não consegui salvar. Confira a internet e tente de novo.')})}});
 document.addEventListener('change',e=>{if(e.target.dataset.id)marca(e.target.dataset.id,Date.now())});
 $('mj').onclick=()=>{tam=Math.min(36,tam+2);ls.s('tam',tam);pinta()};$('mn').onclick=()=>{tam=Math.max(16,tam-2);ls.s('tam',tam);pinta()};
 const inicia=async()=>{pinta();const tm=setTimeout(()=>av('Ainda não consegui abrir o boletim. Confira a internet e se você entrou na conta do Claude.'),12000);
  const user=await window.claude?.use('user');db=await window.claude?.use('db');if(!db){clearTimeout(tm);$('at').textContent='';return av('Entre na conta do Claude que recebeu o convite para ver o boletim.')}
- grava=((await user?.isOwner())??false)||((await user?.canEdit())??false);
+ dono=(await user?.isOwner())??false;grava=dono||((await user?.canEdit())??false);
  const er=e=>av('Perdi a conexão ('+e.code+'). Recarregue a página.');
  db.doc('boletim/atual').onSnapshot(s=>{if(!s.metadata.fromCache)clearTimeout(tm);if(s.exists){bol=s.data();av(grava?'':'As marcas de "Lida" ficam guardadas só neste aparelho.')}else if(!s.metadata.fromCache){$('at').textContent='';av('O boletim ainda não foi publicado.')}pinta()},er);
+ db.collection('fora').onSnapshot(s=>{tir.clear();s.docs.forEach(d=>tir.set(d.id,d.data()));pinta()},er);
  if(grava)db.collection('lidas').onSnapshot(s=>{lidas.clear();s.docs.forEach(d=>lidas.set(d.id,d.data()));pinta()},er);
  setInterval(pinta,300000)};
 inicia();

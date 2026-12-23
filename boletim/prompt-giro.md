@@ -9,5 +9,6 @@ Modo econômico. Não leia o CLAUDE.md, o index.html nem dados.json. Trabalhe em
 6. Sites da Igreja, só na rodada das 11h20: `git fetch origin dados` e leia de `coleta/ultima.json` apenas as manchetes das últimas 48 horas que ainda não estão em `itens`. Escolha no máximo 4 (Papa, bispos de Minas, CNBB, site da Diocese). Só com o resumo do feed; não invente o resto.
 7. Só na segunda-feira, 11h20: Radar de músicas. No máximo 5 buscas na web com os nomes de `config/radar`. Só entra notícia dos últimos 14 dias, que cite o artista e tenha data comprovada na página aberta. Wikipédia, streaming, cifra, perfil e página sem data ficam fora. `tipo:"musica"`. Nada achado é resultado normal.
 8. Grave com `db_write_files` (a lista já sai pronta do juntar.js; até 50 por vez) e atualize `config/leituras` (ifVersion): ponha no começo de `lista` `{giro,nome,total,entraram,nota,naoLidos,anexos}` de cada giro, guarde as 8 últimas, e atualize `fontes` se leu os sites.
-9. Nunca grave em `decisoes`, nunca aprove, nunca apague item, não publique página, não faça commit. Não altere o Drive.
-10. Resumo final em até 4 linhas: giros lidos, notícias novas, o que falta confirmar, falhas.
+9. Depois de gravar, faça os passos 1 a 3 de `boletim/prompt-sincronizar.md`: assim a notícia nova já aparece no Boletim, mesmo sem ninguém ter aprovado. Falecimento, decreto, nomeação ou outro ato oficial da Diocese recebe `exigeOk:true` no item e só entra com aprovação.
+10. Nunca grave em `decisoes`, nunca aprove, nunca apague item, não publique página, não faça commit. Não altere o Drive.
+11. Resumo final em até 4 linhas: giros lidos, notícias novas, o que falta confirmar, falhas.
