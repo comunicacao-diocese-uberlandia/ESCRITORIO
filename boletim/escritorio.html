@@ -1205,6 +1205,10 @@ input[type=file]::file-selector-button{margin-right:12px;padding:6px 16px;border
 @container (max-width:560px){.lc{grid-template-columns:52px minmax(0,1fr);gap:12px}.lc .vi-linha-k{font-size:1.0625rem}}
 .fixo .vi-ic{display:none}.fixo .vi-abas>a{padding-inline:14px}#consulta .vi-busca{width:100%;max-width:520px}#cQtd{margin-bottom:14px}
 .dia .ev li{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+/* Sempre claro, mesmo com o aparelho em modo escuro. Caixinha "Lida": branca com contorno navy; marcada, navy com o visto branco. */
+html,:root[data-theme]{color-scheme:only light}
+.lida input{appearance:none;-webkit-appearance:none;flex:none;display:grid;place-items:center;width:26px;height:26px;border:2px solid var(--vi-primaria-900);border-radius:7px;background:#fff;cursor:pointer}
+.lida input:checked{background:var(--vi-primaria-900)}.lida input:checked::after{content:'';width:7px;height:13px;margin-top:-3px;border:solid #fff;border-width:0 2.5px 2.5px 0;rotate:45deg}
 </style>
 </head>
 <body>
