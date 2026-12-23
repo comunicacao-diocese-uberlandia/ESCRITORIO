@@ -26,3 +26,6 @@ O código do post é o `id` que `ler-giro.js` mostra. Notícia de site usa um ar
 
 ## Aparência (decisão do Padre JP, reforçada em 23/12/2026)
 Todo projeto nasce dentro do Design System da Diocese (DS 5.0.0, versão de produção, classes `vi-`). Nunca inventar cor, fonte, botão ou cartão. Editar só `boletim/src/` e rodar `node boletim/montar-ds.js`, que embute o DS de `boletim/ds/` nas duas páginas. O DS é só claro: não criar tema escuro.
+
+## Próximos dias e Consulta (23/12/2026)
+O bloco Próximos dias (7 dias) e o bloco Consulta (calendário, festas, clero, paróquias e arquivo de 490 itens) vêm do escritório antigo, em `boletim/src/acervo.json`, gerado por `node boletim/gerar-acervo.js`. O arquivo antigo não entra na fila; só quando o Padre JP ou a Gaby toca em Trazer para decidir.

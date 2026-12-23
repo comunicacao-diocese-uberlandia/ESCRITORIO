@@ -28,6 +28,11 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FALHA ') + m); if (!c) proces
   jl('itens', 't-i.jsonl'); jl('decisoes', 't-d.jsonl'); jl('config', 't-c.jsonl');
   console.log(execFileSync('node', [path.join(__dirname, 'sincronizar.js'), ...['t-i.jsonl', 't-d.jsonl', 't-c.jsonl', 't-b.json'].map(x => path.join(T, x))]).toString().trim());
   const bol = JSON.parse(fs.readFileSync(path.join(T, 't-b.json'))); ok(bol.itens.length === 5, 'boletim leva só as 5 aprovadas');
+  p = await abre('escritorio.html', ini, 'dono');
+  ok(await q('#lDias .dia') === 7, 'próximos 7 dias aparecem');
+  for (const a of ['cal', 'festas', 'clero', 'par', 'arq']) { await p.click(`[data-ca=${a}]`); await p.waitForTimeout(60); const x = await p.locator('#consulta').innerText(); ok(await q('#cLista li') > 5 && !/undefined|NaN|\[object|null/.test(x), 'consulta: ' + a + ' (' + await p.locator('#cQtd').innerText() + ')'); }
+  await p.locator('[data-traz]').first().click(); await p.waitForTimeout(100); ok(await n('#nFila') === f0 + 1, 'trazer do arquivo põe na fila');
+  await p.fill('#cBusca', 'imaculada'); await p.waitForTimeout(60); ok(await q('#cLista li') > 3, 'busca acha no arquivo'); ok(!/undefined|NaN|\[object/.test(await p.locator('#dias').innerText()), 'próximos dias sem erro de texto');
   let l = await abre('escritorio.html', ini, 'leitor'); ok(await l.locator('#lFila .c').count() === 0, 'quem não é editor não vê nem decide');
   bol.itens[0].ini = '2020-01-01';
   for (const papel of ['editor', 'leitor']) { p = await abre('boletim.html', { 'boletim/atual': bol }, papel, 420); await p.click('[data-p=nareal]'); ok(await q('.c') === 5, papel + ': 5 para ler no Na Real'); ok((await p.locator('#corpo').innerText()).includes('segue para hoje'), papel + ': selo de não lida'); if (papel === 'editor') await p.screenshot({ path: path.join(T, 'bol.png') });
