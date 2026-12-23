@@ -2,6 +2,8 @@
 
 Este arquivo é o ponto de partida. Leia tudo antes de mexer. Salve como `CLAUDE.md` na raiz do repositório do site para o Claude Code ler a cada sessão.
 
+> **Desde 23/12/2026 o Escritório em uso é o novo, com Boletim separado para a rádio. Leia `boletim/REGRAS.md`.** O que segue abaixo descreve a página antiga (`index.html`) e fica como histórico; as regras de conteúdo e privacidade da seção 2 continuam valendo.
+
 ## 1. O que é
 Uma página única (`index.html`, sem servidor, sem banco) usada pela equipe de comunicação da Diocese de Uberlândia (MG). Ela mostra:
 - notícias e pautas do dia (Vatican News, CNBB, site da Diocese);
