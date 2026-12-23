@@ -23,3 +23,6 @@ Pedido do Padre JP em 23/12/2026. Substitui o Escritório antigo (`index.html`) 
 ## Formato de `textos.json`
 `{"<código do post>": {"titulo","rec","motivo","radio":"materia|giro","freq":"todo|alt|uma","ev"?,"tema"?,"repost"?,"texto","topicos":[],"confirmar":[]}}`
 O código do post é o `id` que `ler-giro.js` mostra. Notícia de site usa um arquivo em lista, com os mesmos campos mais `id` ("site-..."), `origem:"site"`, `tipo:"noticia"` (ou `"musica"`), `fonte`, `url`, `publicadoEm`, `resumo`, `vistoEm`, `giro`, `perfil:""`, `paroquia:""`; site da Diocese leva `destaque:true`.
+
+## Aparência (decisão do Padre JP, reforçada em 23/12/2026)
+Todo projeto nasce dentro do Design System da Diocese (DS 5.0.0, versão de produção, classes `vi-`). Nunca inventar cor, fonte, botão ou cartão. Editar só `boletim/src/` e rodar `node boletim/montar-ds.js`, que embute o DS de `boletim/ds/` nas duas páginas. O DS é só claro: não criar tema escuro.

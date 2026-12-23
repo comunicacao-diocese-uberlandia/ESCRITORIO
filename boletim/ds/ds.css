@@ -1,0 +1,770 @@
+/* Design System do VRK Igreja Tema · componentes (vem do DS 5.0.0 do primeiro cliente).
+   Só lê tokens (--vi-*): as cores, fontes e escalas vêm do tokens.css do cliente (contrato vi-tokens). Nada de cor fixa aqui, fora branco e preto. */
+
+/* ═══ 02 · RESET ═══
+   Reset leve, foco visível e "reduzir movimento". Regra do projeto: NENHUM sublinhado, em lugar nenhum
+   (nem em link, nem no hover). O retorno do link é a cor, a seta que desliza 3 px e o zoom leve da imagem. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; }
+img, svg, video, canvas { display: block; max-width: 100%; }
+img, video { height: auto; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+/* Reset de links com peso zero (:where): a cor de cada componente vale também no hover e depois de visitado. */
+:where(a, a:hover, a:focus, a:visited) { color: inherit; text-decoration: none; }
+ul[class], ol[class] { list-style: none; margin: 0; padding: 0; }
+h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--vi-foco); outline-offset: 2px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* ═══ 03 · BASE ═══
+   Mulish (vendorizada, 400–700), corpo 17 px com entrelinha 1,65, títulos em caixa normal, peso máximo 600.
+   Caixa alta só em rótulo curto (menu, data). A página é um contêiner (.vi-page): as medidas fluidas usam cqi. */
+
+body { font-family: var(--vi-fonte); font-size: var(--vi-tam-md); line-height: var(--vi-entrelinha-corpo); color: var(--vi-texto); background: var(--vi-fundo); -webkit-font-smoothing: antialiased; }
+.vi-page { container-type: inline-size; min-height: 100vh; background: var(--vi-fundo); }
+
+/* títulos: caixa normal, 600, sem sobretítulo em caixa alta, sem filete sob a seção */
+.vi-h1 { font-size: var(--vi-tam-h1); line-height: var(--vi-entrelinha-titulo); font-weight: var(--vi-peso-seminegrito); letter-spacing: var(--vi-espacamento-titulo); color: var(--vi-titulo); text-wrap: balance; }
+.vi-h2 { font-size: var(--vi-tam-h2); line-height: 1.1; font-weight: var(--vi-peso-seminegrito); letter-spacing: var(--vi-espacamento-titulo); color: var(--vi-titulo); }
+.vi-h3 { font-size: var(--vi-tam-h3); line-height: 1.25; font-weight: var(--vi-peso-seminegrito); color: var(--vi-titulo); }
+.vi-lede { font-size: var(--vi-tam-sm); color: var(--vi-texto-suave); max-width: 70ch; }
+.vi-meta { font-size: var(--vi-tam-xs); color: var(--vi-texto-suave); }
+.vi-rotulo { font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); color: var(--vi-texto-suave); }
+.vi-rotulo--ouro { color: var(--vi-destaque-750); }
+.vi-caps { font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); letter-spacing: .06em; text-transform: uppercase; } /* só rótulo curto */
+.vi-num { font-variant-numeric: tabular-nums; }
+
+/* link de texto: cor, sem sublinhado; seta que desliza */
+.vi-link { display: inline-flex; align-items: center; gap: 8px; font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-seminegrito); color: var(--vi-link); }
+.vi-link svg { width: 16px; height: 16px; transition: translate var(--vi-dur-rapida); }
+.vi-link:hover svg { translate: 3px 0; }
+
+/* leitura longa (artigo, leituras da missa) */
+.vi-prose { max-width: var(--vi-largura-texto); font-size: var(--vi-tam-lg); line-height: var(--vi-entrelinha-longa); color: var(--vi-texto-longo); }
+.vi-prose > * + * { margin-top: 1.15em; }
+.vi-prose p { text-wrap: pretty; }
+.vi-prose h2 { margin-top: 1.9em; font-size: clamp(1.3rem, 1.15rem + .5cqi, 1.55rem); line-height: 1.25; font-weight: var(--vi-peso-seminegrito); color: var(--vi-titulo); }
+.vi-prose a { color: var(--vi-link); font-weight: var(--vi-peso-seminegrito); }
+
+/* só para leitor de tela */
+.vi-vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+@media print { .vi-noprint { display: none !important; } body { background: #fff; } }
+
+/* pular para o conteúdo: primeiro item do body, aparece só com o teclado */
+.vi-pular { position: fixed; z-index: 1000; top: 12px; left: 12px; padding: 12px 18px; border-radius: var(--vi-raio-pill); background: var(--vi-primaria-900); color: #fff; font-weight: var(--vi-peso-seminegrito); translate: 0 -200%; transition: translate var(--vi-dur-rapida); }
+.vi-pular:focus { translate: 0 0; outline: 2px solid var(--vi-destaque-500); outline-offset: 2px; }
+
+/* ═══ 04 · MOVIMENTO ═══
+   Dourado em movimento é marca: faixa do topo, chancela do rodapé, filete sob o h1 das internas.
+   Parado com "reduzir movimento". */
+@keyframes vi-gold-flow { to { background-position: -200% 0; } }
+@keyframes vi-pulse { 0% { box-shadow: 0 0 0 0 rgba(var(--vi-acao-600-rgb), .5); } 70% { box-shadow: 0 0 0 8px rgba(var(--vi-acao-600-rgb), 0); } 100% { box-shadow: 0 0 0 0 rgba(var(--vi-acao-600-rgb), 0); } }
+@keyframes vi-sk { to { background-position: -200% 0; } }
+
+.vi-ouro { background: var(--vi-grad-marca); background-size: 200% 100%; animation: vi-gold-flow var(--vi-dur-marca) linear infinite; }
+.vi-faixa-ouro { height: 4px; background: var(--vi-grad-marca); background-size: 200% 100%; animation: vi-gold-flow var(--vi-dur-marca) linear infinite; }
+/* filete sob o h1 das páginas internas */
+.vi-filete::after { content: ''; display: block; width: 80px; height: 3px; border-radius: 3px; margin-top: 18px; background: var(--vi-grad-marca); background-size: 200% 100%; animation: vi-gold-flow var(--vi-dur-marca) linear infinite; }
+/* ponto "ao vivo" (missa acontecendo agora) */
+.vi-vivo { width: 8px; height: 8px; border-radius: 50%; background: var(--vi-acao-600); animation: vi-pulse 1.6s ease-out infinite; }
+/* zoom leve da imagem no hover do cartão */
+.vi-zoom img { transition: scale .4s var(--vi-curva); }
+.vi-zoom:hover img { scale: 1.04; }
+@media (prefers-reduced-motion: reduce) { .vi-ouro, .vi-faixa-ouro, .vi-filete::after, .vi-vivo { animation: none; } }
+
+/* ═══ 05 · LAYOUT ═══
+   Três larguras com a MESMA margem lateral: larga 1440 (cabeçalho, notícias, texto do banner), conteúdo 1200
+   (maioria das seções) e texto 760 (leitura longa). Faixas de ponta a ponta (banner, liturgia, mapa, rodapé)
+   levam o conteúdo na larga. Grade com coluna lateral fixa nas páginas internas. */
+.vi-wrap { width: 100%; max-width: calc(var(--vi-largura-conteudo) + 2 * var(--vi-margem)); margin-inline: auto; padding-inline: var(--vi-margem); }
+.vi-wrap--larga { max-width: calc(var(--vi-largura-larga) + 2 * var(--vi-margem)); }
+.vi-wrap--texto { max-width: calc(var(--vi-largura-texto) + 2 * var(--vi-margem)); }
+.vi-secao { padding-block: var(--vi-espaco-secao) 0; }
+.vi-secao--faixa { padding-block: var(--vi-espaco-secao); }
+.vi-bloco + .vi-bloco { margin-top: var(--vi-espaco-bloco); }
+
+/* cabeça de seção: título 600; ação opcional à direita (não usar "ver todos" em todo lugar: o molde de IA) */
+.vi-sh { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px; margin-bottom: 20px; }
+.vi-sh > div > p { margin-top: 6px; }
+
+/* grade das internas: conteúdo + lateral fixa (340 px); no celular, a lateral desce */
+.vi-grade-lateral { display: grid; grid-template-columns: minmax(0, 1fr) var(--vi-largura-lateral); gap: clamp(40px, 5cqi, 72px); align-items: start; padding-block: clamp(40px, 5cqi, 64px) 0; }
+.vi-grade-lateral > aside { position: relative; align-self: stretch; }
+.vi-lateral-in { display: grid; gap: 16px; will-change: transform; }
+@container (max-width: 860px) { .vi-grade-lateral { grid-template-columns: minmax(0, 1fr); } }
+
+/* empilhar e agrupar */
+.vi-stack { display: grid; gap: var(--vi-stack, 16px); }
+.vi-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--vi-cluster, 8px); }
+.vi-grid { display: grid; grid-template-columns: repeat(var(--vi-cols, 3), minmax(0, 1fr)); gap: 20px 18px; }
+.vi-grid--2 { --vi-cols: 2; } .vi-grid--4 { --vi-cols: 4; } .vi-grid--5 { --vi-cols: 5; }  /* retratos: --5 */
+@container (max-width: 1100px) { .vi-grid { --vi-cols: 2; } .vi-grid--5 { --vi-cols: 3; } }
+@container (max-width: 560px) { .vi-grid { --vi-cols: 1; } .vi-grid--5 { --vi-cols: 2; } }
+.vi-ratio { aspect-ratio: var(--vi-ratio, 3 / 2); overflow: hidden; }
+
+/* ═══ 10 · ÍCONES ═══
+   Phosphor (regular), sprite local: <svg class="vi-ic"><use href="#ph-arrow-right"/></svg>. Sem emojis.
+   O ícone herda a cor do texto. Tamanhos: 16 (em texto e botões pequenos), 18–20 (botões), 24 (blocos). */
+.vi-ic { width: 20px; height: 20px; flex: none; fill: currentColor; vertical-align: middle; }
+.vi-ic--sm { width: 16px; height: 16px; }
+.vi-ic--lg { width: 24px; height: 24px; }
+.vi-ic--xl { width: 28px; height: 28px; }
+/* seta de "ir": desliza 3 px no hover do pai */
+.vi-go { width: 16px; height: 16px; fill: currentColor; transition: translate var(--vi-dur-rapida); }
+a:hover > .vi-go, a:hover .vi-go, button:hover > .vi-go { translate: 3px 0; }
+/* ícone em caixa (cartão de contato, material, serviço) */
+.vi-ic-caixa { display: grid; place-items: center; width: 48px; aspect-ratio: 1; border-radius: var(--vi-raio-md); background: var(--vi-primaria-50); color: var(--vi-primaria-700); flex: none; }
+.vi-ic-caixa .vi-ic { width: 22px; height: 22px; }
+.vi-ic-caixa--ouro { background: var(--vi-destaque-100); color: var(--vi-destaque-750); }
+
+/* ═══ 11 · BOTÕES ═══
+   Sempre pílula, 15 px / 600, altura mínima 44 px (alvo de toque), ícone de 18 px à esquerda ou seta à direita.
+   Padding lateral mínimo de 18 px: o texto nunca encosta na borda. Hierarquia por peso, não por cor nova:
+   - vi-btn (principal): navy cheio. Um por bloco.
+   - vi-btn--sec: branco com linha. Ações de apoio.
+   - vi-btn--cinza: controle (abrir mapa, imprimir, compartilhar). Decidido: botões, abas e filtros em cinza.
+   - vi-btn--claro: sobre navy ou imagem escura (branco com texto navy).
+   - vi-btn--vermelho: só "ao vivo" e Agenda do Bispo.
+   - vi-btn--fantasma: link com área de toque, sem fundo.
+   O link de texto com seta (vi-link, em 03-base) continua sendo o padrão para "ver mais". */
+.vi-btn { --b-bg: var(--vi-primaria-900); --b-fg: #fff; --b-bd: transparent; --b-hv: var(--vi-primaria-800);
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 20px;
+  border: 1px solid var(--b-bd); border-radius: var(--vi-raio-pill); background: var(--b-bg); color: var(--b-fg);
+  font: inherit; font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-seminegrito); line-height: 1.2; white-space: nowrap;
+  cursor: pointer; transition: background var(--vi-dur-rapida), color var(--vi-dur-rapida), border-color var(--vi-dur-rapida); }
+.vi-btn:hover { background: var(--b-hv); }
+.vi-btn .vi-ic { width: 18px; height: 18px; }
+.vi-btn .vi-go { margin-right: -2px; }
+.vi-btn--sec { --b-bg: #fff; --b-fg: var(--vi-titulo); --b-bd: var(--vi-linha-forte); --b-hv: var(--vi-primaria-50); }
+.vi-btn--cinza { --b-bg: var(--vi-fundo-controle); --b-fg: var(--vi-titulo); --b-hv: var(--vi-fundo-controle-hover); }
+.vi-btn--claro { --b-bg: #fff; --b-fg: var(--vi-primaria-900); --b-hv: var(--vi-destaque-100); }
+.vi-btn--vermelho { --b-bg: var(--vi-acao-600); --b-fg: #fff; --b-hv: var(--vi-acao-700); }
+.vi-btn--fantasma { --b-bg: transparent; --b-fg: var(--vi-link); --b-hv: var(--vi-primaria-50); padding-inline: 14px; }
+.vi-btn--sm { min-height: 38px; padding: 0 16px; font-size: var(--vi-tam-xs); }
+.vi-btn--sm .vi-ic { width: 16px; height: 16px; }
+.vi-btn--lg { min-height: 52px; padding: 0 26px; }
+.vi-btn--bloco { display: flex; width: 100%; }
+.vi-btn[disabled], .vi-btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+
+/* sobre navy (cabeçalho, faixas): o secundário vira contorno claro */
+.vi-escuro .vi-btn--sec, .vi-cab .vi-btn--sec { --b-bg: transparent; --b-fg: #fff; --b-bd: rgba(255, 255, 255, .4); --b-hv: rgba(255, 255, 255, .1); }
+
+/* botão redondo só com ícone (setas do carrossel, redes, fechar). Sempre com aria-label. */
+.vi-btn-ic { display: inline-grid; place-items: center; width: 44px; height: 44px; flex: none; border: 1px solid var(--vi-linha-forte); border-radius: 50%;
+  background: #fff; color: var(--vi-titulo); cursor: pointer; transition: background var(--vi-dur-rapida), color var(--vi-dur-rapida), border-color var(--vi-dur-rapida); }
+.vi-btn-ic:hover { background: var(--vi-titulo); border-color: var(--vi-titulo); color: #fff; }
+.vi-btn-ic .vi-ic { width: 18px; height: 18px; }
+.vi-btn-ic--cinza { background: var(--vi-fundo-controle); border-color: transparent; }
+.vi-btn-ic--sm { width: 38px; height: 38px; }
+.vi-btn-ic[disabled] { opacity: .35; pointer-events: none; }
+
+/* grupo de ações (cabeçalho, fim de seção): quebra linha com folga, nunca encosta na borda */
+.vi-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+@container (max-width: 560px) { .vi-acoes .vi-btn:not(.vi-btn--sm) { flex: 1 1 100%; } }
+
+/* barra de ações da página (Horários, Como chegar, Compartilhar…): itens fantasma; no celular, cinza com rolagem */
+.vi-barra { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 4px; padding-block: 12px; }
+.vi-barra > a, .vi-barra > button { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 14px; border: 0; border-radius: var(--vi-raio-pill);
+  background: none; color: var(--vi-titulo); font: inherit; font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-seminegrito); cursor: pointer; transition: background var(--vi-dur-rapida); }
+.vi-barra > a:hover, .vi-barra > button:hover { background: var(--vi-primaria-50); }
+.vi-barra .vi-ic { width: 19px; height: 19px; color: var(--vi-link); }
+@container (max-width: 860px) {
+  .vi-barra { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .vi-barra::-webkit-scrollbar { display: none; }
+  .vi-barra > a, .vi-barra > button { flex: none; white-space: nowrap; background: var(--vi-fundo-controle); }
+}
+
+/* ═══ 12 · CONTROLES ═══
+   Filtros (chips), seletor segmentado, abas pílula, busca pílula e trilha.
+   Decidido: botões, abas e filtros em cinza (--vi-fundo-controle). Escolhido = navy cheio (chips) ou branco elevado
+   (segmentado e abas). Estado sempre em aria-pressed / aria-selected, nunca só em classe. */
+
+/* ── chips de filtro ── aria-pressed; contagem opcional em <small> */
+.vi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.vi-chips > button, .vi-chips > a { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 15px; border: 0; border-radius: var(--vi-raio-pill);
+  background: var(--vi-fundo-controle); color: var(--vi-titulo); font: inherit; font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-seminegrito); white-space: nowrap; cursor: pointer;
+  transition: background var(--vi-dur-rapida), color var(--vi-dur-rapida); }
+.vi-chips > button:hover, .vi-chips > a:hover { background: var(--vi-fundo-controle-hover); }
+.vi-chips > [aria-pressed="true"], .vi-chips > [aria-current="true"] { background: var(--vi-titulo); color: #fff; }
+.vi-chips small { font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); color: var(--vi-destaque-750); }
+.vi-chips > [aria-pressed="true"] small, .vi-chips > [aria-current="true"] small { color: var(--vi-destaque-200); }
+.vi-chips--sm > button, .vi-chips--sm > a { min-height: 34px; padding: 0 12px; font-size: var(--vi-tam-xs); }
+/* numa linha só, com rolagem e esmaecido no fim (Clero, Agenda, Pastorais): não quebra */
+.vi-chips--linha { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-right: 32px;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent); }
+.vi-chips--linha::-webkit-scrollbar { display: none; }
+.vi-chips--linha > * { flex: none; }
+
+/* linhas de filtro com rótulo à esquerda ("Tipo", "Forania", "Cidade") */
+.vi-filtros { display: grid; gap: 10px; }
+.vi-filtro { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; align-items: center; }
+.vi-filtro > span { font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); color: var(--vi-texto-suave); }
+@container (max-width: 560px) { .vi-filtro { grid-template-columns: minmax(0, 1fr); gap: 6px; } }
+
+/* ── seletor segmentado ── "como ver" e "organizar" (Por área | Por tipo | A a Z). aria-pressed */
+.vi-seg { display: inline-flex; gap: 2px; padding: 3px; border-radius: var(--vi-raio-pill); background: var(--vi-fundo-controle); }
+.vi-seg > button { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 13px; border: 0; border-radius: var(--vi-raio-pill); background: none;
+  color: var(--vi-texto-suave); font: inherit; font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); white-space: nowrap; cursor: pointer; transition: color var(--vi-dur-rapida); }
+.vi-seg > button:hover { color: var(--vi-titulo); }
+.vi-seg > button[aria-pressed="true"] { background: #fff; color: var(--vi-titulo); box-shadow: var(--vi-sombra-aba); }
+.vi-seg .vi-ic { width: 15px; height: 15px; }
+
+/* ── abas pílula ── conteúdo dentro da página (Missas | Devoções | Secretaria; leituras da liturgia). role=tablist, aria-selected */
+.vi-abas { display: flex; width: fit-content; max-width: 100%; gap: 4px; padding: 4px; border-radius: var(--vi-raio-pill); background: var(--vi-fundo-controle); overflow-x: auto; scrollbar-width: none; }
+.vi-abas::-webkit-scrollbar { display: none; }
+.vi-abas > button, .vi-abas > a { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border: 0; border-radius: var(--vi-raio-pill); background: none;
+  color: var(--vi-titulo); font: inherit; font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-seminegrito); white-space: nowrap; cursor: pointer; transition: background var(--vi-dur-rapida); }
+.vi-abas > button:hover, .vi-abas > a:hover { background: rgba(255, 255, 255, .6); }
+.vi-abas > [aria-selected="true"], .vi-abas > [aria-current="page"] { background: #fff; box-shadow: 0 2px 8px -2px rgba(var(--vi-primaria-900-rgb), .2); }
+.vi-abas:empty { display: none; }
+.vi-painel[hidden] { display: none; }
+
+/* ── busca pílula ── no cabeçalho padrão (grande, com sombra) ou na cabeça da seção (--sm, com linha) */
+.vi-busca { display: flex; align-items: center; gap: 12px; width: 100%; max-width: 640px; height: 56px; padding: 0 8px 0 22px; border-radius: var(--vi-raio-pill); background: #fff;
+  box-shadow: 0 20px 40px -24px rgba(0, 0, 0, .6); }
+.vi-busca > .vi-ic { width: 22px; height: 22px; color: var(--vi-link); }
+.vi-busca input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; font: inherit; font-size: var(--vi-tam-md); color: var(--vi-texto); }
+.vi-busca input::placeholder { color: var(--vi-texto-suave); }
+.vi-busca input::-webkit-search-cancel-button { display: none; }
+.vi-busca:focus-within { box-shadow: 0 20px 40px -24px rgba(0, 0, 0, .6), 0 0 0 3px var(--vi-destaque-500); }
+.vi-busca .vi-btn { min-height: 42px; }
+.vi-busca--sm { height: 44px; max-width: 320px; padding: 0 16px; border: 1px solid var(--vi-linha-forte); box-shadow: none; }
+.vi-busca--sm > .vi-ic { width: 18px; height: 18px; }
+.vi-busca--sm input { font-size: var(--vi-tam-sm); }
+.vi-busca--sm:focus-within { border-color: var(--vi-link); box-shadow: 0 0 0 3px rgba(var(--vi-primaria-700-rgb), .15); }
+@container (max-width: 860px) { .vi-busca--sm { max-width: none; } }
+
+/* ── trilha ── "Você está em"; no cabeçalho escuro fica clara */
+.vi-trilha { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: var(--vi-tam-xs); color: var(--vi-texto-suave); }
+.vi-trilha a { color: inherit; transition: color var(--vi-dur-rapida); }
+.vi-trilha a:hover { color: var(--vi-link); }
+.vi-trilha .vi-ic { width: 12px; height: 12px; opacity: .55; }
+.vi-trilha [aria-current="page"] { color: var(--vi-titulo); font-weight: var(--vi-peso-seminegrito); }
+.vi-escuro .vi-trilha, .vi-cab .vi-trilha, .vi-trilha--clara { color: rgba(255, 255, 255, .75); }
+.vi-escuro .vi-trilha a:hover, .vi-cab .vi-trilha a:hover, .vi-trilha--clara a:hover { color: #fff; }
+.vi-escuro .vi-trilha [aria-current="page"], .vi-cab .vi-trilha [aria-current="page"], .vi-trilha--clara [aria-current="page"] { color: #fff; }
+
+/* foco visível em todos os controles */
+.vi-chips > :focus-visible, .vi-seg > :focus-visible, .vi-abas > :focus-visible, .vi-btn:focus-visible, .vi-btn-ic:focus-visible, .vi-barra > :focus-visible { outline: 2px solid var(--vi-foco); outline-offset: 2px; }
+.vi-escuro .vi-btn:focus-visible, .vi-cab .vi-btn:focus-visible { outline-color: var(--vi-destaque-200); }
+
+/* ═══ 13 · CABEÇALHO PADRÃO DAS INTERNAS ═══
+   Navy com a textura do portal (brasão em marca d'água), trilha, título com filete dourado, linha de apoio e,
+   conforme a página, busca, contagem ou ações. Imagem destacada opcional: entra desfocada sob um véu navy.
+   Uma variação só: muda o conteúdo, nunca o cabeçalho. Exceções aprovadas (fora deste componente): paróquia e
+   comunidade (fachada), pastoral (imagem com logo), liturgia (faixa da home), memoriais.
+   A textura: a imagem do fundo escuro enviada no Personalizar; sem ela, a reserva do tema (token --vi-img-fundo-escuro). */
+.vi-cab { position: relative; isolation: isolate; color: #fff; }
+.vi-cab::before { content: ''; position: absolute; z-index: -2; inset: 0; background: var(--vi-primaria-900) var(--vi-img-fundo-escuro) center / cover; }
+.vi-cab-fundo { position: absolute; z-index: -1; inset: 0; overflow: hidden; }
+.vi-cab-fundo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; filter: blur(3px); scale: 1.06; }
+.vi-cab-fundo::after { content: ''; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(var(--vi-primaria-900-rgb), .92) 0%, rgba(var(--vi-primaria-900-rgb), .78) 55%, rgba(var(--vi-primaria-900-rgb), .6) 100%), linear-gradient(0deg, rgba(var(--vi-primaria-900-rgb), .5), rgba(var(--vi-primaria-900-rgb), 0) 40%); }
+.vi-cab .vi-trilha { padding-block: clamp(28px, 3cqi, 44px) clamp(24px, 2.6cqi, 36px); }
+.vi-cab-tit { max-width: 860px; padding-bottom: clamp(44px, 5cqi, 72px); }
+/* linha acima do título: tipo do conteúdo, em dourado claro (não é sobretítulo em caixa alta) */
+.vi-cab-k { font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-negrito); color: var(--vi-destaque-200); }
+.vi-cab-k a { color: inherit; } .vi-cab-k a:hover { color: #fff; }
+.vi-cab-h1 { margin-top: 8px; font-size: var(--vi-tam-h1); line-height: var(--vi-entrelinha-titulo); font-weight: var(--vi-peso-seminegrito); letter-spacing: var(--vi-espacamento-titulo); color: #fff; text-wrap: balance; }
+.vi-cab-h1::after { content: ''; display: block; width: 80px; height: 3px; border-radius: 3px; margin-top: 18px; background: var(--vi-grad-marca); background-size: 200% 100%; animation: vi-gold-flow var(--vi-dur-marca) linear infinite; }
+.vi-cab-deck { margin-top: 16px; max-width: 58ch; font-size: 1.1875rem; line-height: 1.55; color: rgba(255, 255, 255, .86); }
+.vi-cab-meta { margin-top: 14px; font-size: var(--vi-tam-sm); color: rgba(255, 255, 255, .75); }
+.vi-cab-meta b { color: #fff; font-weight: var(--vi-peso-seminegrito); }
+.vi-cab .vi-busca { margin-top: 26px; }
+.vi-cab .vi-acoes { margin-top: 26px; }
+@media (prefers-reduced-motion: reduce) { .vi-cab-h1::after { animation: none; } }
+@container (max-width: 560px) { .vi-cab-deck { font-size: var(--vi-tam-md); } }
+
+/* contexto escuro genérico: texto claro para qualquer componente colocado sobre navy */
+.vi-escuro { color: #fff; }
+.vi-escuro .vi-h1, .vi-escuro .vi-h2, .vi-escuro .vi-h3 { color: #fff; }
+.vi-escuro .vi-lede, .vi-escuro .vi-meta { color: rgba(255, 255, 255, .75); }
+.vi-escuro .vi-link { color: var(--vi-destaque-200); }
+
+/* ═══ 14 · CARTÕES ═══
+   Cinco formas aprovadas. Retorno do link: cor do título, seta que desliza, zoom leve da imagem, sombra só no hover.
+   Sempre com imagem quando a forma pede foto: sem foto própria, a imagem padrão do portal (cinza com a chancela).
+   - vi-card-foto   foto 3:2 + texto (paróquias, pastorais "com imagens", downloads)
+   - vi-card-mono   monograma na cor (Quem faz a Diocese, pastorais "lista", organismos)
+   - vi-card-pessoa retrato 4:5 (clero, bispos, colunistas)
+   - vi-card-data   número do dia (agenda)
+   - vi-linha       linha de lista com filete (agenda em lista, documentos, horários) */
+
+/* ── base ── */
+.vi-card { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--vi-linha); border-radius: var(--vi-raio-lg); overflow: hidden; background: #fff; color: var(--vi-texto);
+  transition: border-color var(--vi-dur-rapida), box-shadow var(--vi-dur-rapida); }
+a.vi-card:hover, .vi-card:has(> a:hover) { border-color: rgba(var(--vi-primaria-700-rgb), .28); box-shadow: var(--vi-sombra-cartao); }
+.vi-card-k { display: block; font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); color: var(--vi-texto-suave); }
+.vi-card-k--ouro { color: var(--vi-destaque-750); }
+.vi-card-t { display: block; margin-top: 3px; font-size: var(--vi-tam-cartao); font-weight: var(--vi-peso-seminegrito); line-height: 1.3; color: var(--vi-titulo); transition: color var(--vi-dur-rapida); }
+a:hover > .vi-card-tx .vi-card-t, a:hover .vi-card-t { color: var(--vi-link); }
+.vi-card-s { display: block; margin-top: 4px; font-size: var(--vi-tam-xs); line-height: 1.45; color: var(--vi-texto-suave); }
+.vi-card-s + .vi-card-s { margin-top: 1px; }
+.vi-card-pe { display: flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 12px; font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); color: var(--vi-titulo); }
+.vi-card-pe .vi-ic { width: 15px; height: 15px; color: var(--vi-link); }
+
+/* ── foto 3:2 ── */
+.vi-card-ph { position: relative; display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--vi-neutra-150); }
+.vi-card-ph img { width: 100%; height: 100%; object-fit: cover; display: block; transition: scale .4s var(--vi-curva); }
+a:hover .vi-card-ph img { scale: 1.04; }
+.vi-card-ph--veu::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(var(--vi-primaria-900-rgb), .55), rgba(var(--vi-primaria-900-rgb), 0) 55%); pointer-events: none; }
+.vi-card-tx { display: flex; flex-direction: column; flex: 1; padding: 14px 16px 16px; }
+/* logo num cartão branco que atravessa a borda da foto (pastorais, religiosos) */
+.vi-card-logo { position: relative; z-index: 1; display: grid; place-items: center; overflow: hidden; width: 68px; aspect-ratio: 1; margin: -42px 0 0 16px; border-radius: var(--vi-raio-lg);
+  background: #fff; box-shadow: 0 10px 24px -14px rgba(var(--vi-primaria-900-rgb), .5), inset 0 0 0 1px var(--vi-linha); color: var(--vi-titulo); font-size: var(--vi-tam-cartao); font-weight: var(--vi-peso-negrito); }
+.vi-card-logo img { width: 100%; height: 100%; object-fit: contain; padding: 7px; }
+.vi-card-logo + .vi-card-tx { padding-top: 12px; }
+
+/* ── monograma ── */
+.vi-mono { display: grid; place-items: center; width: 48px; height: 48px; flex: none; border-radius: var(--vi-raio-md); background: var(--vi-titulo); color: #fff;
+  font-size: 1rem; font-weight: var(--vi-peso-negrito); letter-spacing: .02em; line-height: 1; }
+.vi-mono--ouro { background: var(--vi-grad-destaque-cartao); color: var(--vi-destaque-900); }
+.vi-mono--vermelho { background: var(--vi-grad-acao); }
+.vi-mono--claro { background: var(--vi-primaria-100); color: var(--vi-primaria-700); }
+.vi-mono--sm { width: 36px; height: 36px; border-radius: var(--vi-raio-sm); font-size: .8125rem; }
+.vi-mono--lg { width: 64px; height: 64px; border-radius: var(--vi-raio-lg); font-size: 1.25rem; }
+.vi-card-mono { display: flex; flex-direction: column; gap: 6px; height: 100%; min-height: 168px; padding: 20px; border-radius: var(--vi-raio-lg); background: #fff; color: var(--vi-titulo);
+  box-shadow: inset 0 0 0 1px rgba(var(--vi-primaria-750-rgb), .1); transition: translate var(--vi-dur-rapida), box-shadow var(--vi-dur-rapida); }
+.vi-card-mono:hover { translate: 0 -3px; box-shadow: inset 0 0 0 1px rgba(var(--vi-primaria-750-rgb), .16), 0 18px 36px -24px rgba(var(--vi-primaria-900-rgb), .4); }
+.vi-card-mono .vi-mono { margin-bottom: 8px; }
+.vi-card-mono b { font-size: var(--vi-tam-cartao); font-weight: var(--vi-peso-seminegrito); line-height: 1.25; }
+.vi-card-mono small { font-size: var(--vi-tam-xs); color: var(--vi-texto-suave); }
+.vi-card-mono .vi-go { margin-top: auto; color: var(--vi-link); }
+
+/* ── pessoa 4:5 ── retrato recortado; sem foto, navy com a chancela. Sem arco nem brilho (o arco é só do memorial) */
+.vi-card-pessoa { display: grid; gap: 10px; align-content: start; color: var(--vi-titulo); }
+.vi-card-pessoa .vi-ft { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 16px; background: var(--vi-grad-primaria); transition: box-shadow var(--vi-dur-rapida); }
+.vi-card-pessoa .vi-ft img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.vi-card-pessoa .vi-ft svg { fill: currentColor; width: 70%; height: auto; color: rgba(255, 255, 255, .12); }
+.vi-card-pessoa:hover .vi-ft { box-shadow: 0 0 0 3px var(--vi-destaque-500); }
+.vi-card-pessoa .vi-fn { font-size: .75rem; font-weight: var(--vi-peso-seminegrito); letter-spacing: .06em; text-transform: uppercase; color: var(--vi-destaque-750); }
+.vi-card-pessoa b { display: block; margin-top: 2px; font-size: 1rem; font-weight: var(--vi-peso-seminegrito); line-height: 1.25; }
+.vi-card-pessoa small { display: block; font-size: var(--vi-tam-xs); line-height: 1.4; color: var(--vi-texto-suave); }
+
+/* ── data ── cabeçalho com o número do dia; selo à direita (hoje, período) */
+.vi-card-data { min-width: 0; display: grid; grid-template-rows: auto auto 1fr auto; height: 100%; border: 1px solid var(--vi-linha); border-radius: var(--vi-raio-xl); background: #fff; color: var(--vi-texto);
+  transition: box-shadow var(--vi-dur-rapida), border-color var(--vi-dur-rapida); }
+.vi-card-data:hover { border-color: rgba(var(--vi-primaria-700-rgb), .28); box-shadow: var(--vi-sombra-cartao); }
+.vi-card-data .vi-dt { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 18px 20px 12px; border-bottom: 1px solid var(--vi-linha); }
+.vi-card-data .vi-dt b { font-size: 2.5rem; font-weight: var(--vi-peso-negrito); line-height: 1; letter-spacing: -.03em; color: var(--vi-titulo); font-variant-numeric: tabular-nums; }
+.vi-card-data .vi-dt > span:not(.vi-selo) { white-space: nowrap; font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-seminegrito); line-height: 1.2; color: var(--vi-titulo); }
+.vi-card-data .vi-dt span small { display: block; font-weight: var(--vi-peso-medio); color: var(--vi-texto-suave); }
+.vi-card-data .vi-dt .vi-selo { margin-left: auto; }
+.vi-card-data .vi-bd { display: grid; gap: 8px; align-content: start; padding: 14px 20px 16px; }
+.vi-card-data .vi-bd .vi-card-t { margin: 0; }
+.vi-card-data .vi-ft { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 20px 16px; }
+.vi-card-data .vi-go { color: var(--vi-titulo); opacity: .45; }
+.vi-card-data:hover .vi-go { opacity: 1; }
+/* versão névoa (dentro de páginas, sem borda) */
+.vi-card-data--nevoa { border: 0; background: var(--vi-fundo-nevoa); }
+.vi-card-data--nevoa .vi-dt { border-bottom-color: rgba(var(--vi-primaria-750-rgb), .08); }
+
+/* info com ícone (local, horário) dentro de cartões e linhas */
+.vi-info { display: grid; gap: 2px; font-size: var(--vi-tam-sm); color: var(--vi-texto-suave); }
+.vi-info > span { display: inline-flex; align-items: center; gap: 8px; }
+.vi-info .vi-ic { width: 15px; height: 15px; opacity: .8; }
+
+/* ── linha ── coluna curta à esquerda (hora, data, ícone), corpo e seta */
+.vi-linhas { list-style: none; margin: 0; padding: 0; }
+.vi-linha { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 20px; align-items: start; padding: 18px 0; border-bottom: 1px solid var(--vi-linha); color: var(--vi-texto); }
+.vi-linhas > li:first-child > .vi-linha, .vi-linha:first-child { padding-top: 4px; }
+.vi-linha-k { padding-top: 1px; font-size: 1.25rem; font-weight: var(--vi-peso-seminegrito); letter-spacing: -.01em; color: var(--vi-titulo); font-variant-numeric: tabular-nums; }
+.vi-linha-k .vi-ic-caixa { width: 44px; }
+.vi-linha-bd { display: grid; gap: 6px; min-width: 0; }
+.vi-linha-bd .vi-card-t { margin: 0; font-size: var(--vi-tam-lg); }
+.vi-linha > .vi-go { width: 18px; height: 18px; margin-top: 4px; color: var(--vi-titulo); opacity: .45; transition: translate var(--vi-dur-rapida), opacity var(--vi-dur-rapida); }
+a.vi-linha:hover > .vi-go { translate: 3px 0; opacity: 1; }
+a.vi-linha:hover .vi-card-t { color: var(--vi-link); }
+.vi-linha--cancelada .vi-card-t, .vi-linha--cancelada .vi-info { opacity: .55; }
+@container (max-width: 560px) { .vi-linha { grid-template-columns: 52px minmax(0, 1fr) auto; gap: 14px; } }
+
+/* grade de cartões: 3 → 2 → 1 colunas (vi-grid, em 05-layout); grade fluida para cartões de data */
+.vi-grid-auto { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+ul.vi-grid { list-style: none; margin: 0; padding: 0; }
+
+/* ═══ 15 · BLOCOS ═══
+   Ficha lateral, aviso, estado vazio e selos. */
+
+/* ── ficha lateral ── a coluna de 340 px das internas: endereço, contatos, redes, "neste dia"…
+   Título 16 px; itens com ícone navy, rótulo pequeno e valor; filete entre os itens. */
+.vi-ficha { padding: 20px; border: 1px solid var(--vi-linha); border-radius: var(--vi-raio-xl); background: #fff; }
+.vi-ficha > h2, .vi-ficha > h3 { margin-bottom: 6px; font-size: 1rem; font-weight: var(--vi-peso-seminegrito); color: var(--vi-titulo); }
+.vi-ficha--suave { border: 0; background: var(--vi-fundo-suave); }
+.vi-ficha--nevoa { border: 0; background: var(--vi-fundo-nevoa); }
+.vi-ficha-it { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--vi-linha); font-size: var(--vi-tam-sm); line-height: 1.5; }
+.vi-ficha-it:last-of-type { border-bottom: 0; padding-bottom: 4px; }
+.vi-ficha-it > .vi-ic { width: 20px; height: 20px; margin-top: 2px; color: var(--vi-link); }
+.vi-ficha-it b { display: block; font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); color: var(--vi-texto-suave); }
+.vi-ficha-it p { margin-top: 2px; color: var(--vi-texto); }
+.vi-ficha-it a { display: inline-block; margin-top: 4px; font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); color: var(--vi-link); }
+.vi-ficha .vi-btn { margin-top: 14px; }
+/* redes sociais: botões redondos, à esquerda */
+.vi-redes { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.vi-redes .vi-btn-ic { width: 40px; height: 40px; }
+
+/* ── aviso ── alteração de horário, data cancelada, sé vacante. Âmbar claro; some sozinho na data final */
+.vi-aviso { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 14px; padding: 18px 22px; border-radius: var(--vi-raio-lg); background: var(--vi-aviso-50);
+  box-shadow: inset 0 0 0 1px var(--vi-aviso-200); color: var(--vi-aviso-800); }
+.vi-aviso > .vi-ic { width: 24px; height: 24px; margin-top: 1px; color: var(--vi-aviso-600); }
+.vi-aviso b { display: block; font-weight: var(--vi-peso-negrito); }
+.vi-aviso p { margin-top: 4px; }
+.vi-aviso p a { font-weight: var(--vi-peso-negrito); color: inherit; }
+.vi-aviso small { display: block; margin-top: 8px; font-size: .75rem; color: var(--vi-aviso-700); }
+.vi-aviso[hidden] { display: none; }
+/* informativo (sem urgência): névoa azul */
+.vi-aviso--info { background: var(--vi-fundo-nevoa); box-shadow: inset 0 0 0 1px rgba(var(--vi-primaria-750-rgb), .1); color: var(--vi-titulo); }
+.vi-aviso--info > .vi-ic { color: var(--vi-link); }
+.vi-aviso--info small { color: var(--vi-texto-suave); }
+
+/* ── estado vazio ── nada encontrado no filtro, nenhum evento no mês. Névoa azul, ícone, frase, ação para sair */
+.vi-vazio { display: grid; justify-items: start; gap: 10px; padding: 32px; border-radius: var(--vi-raio-xl); background: var(--vi-fundo-nevoa); }
+.vi-vazio > .vi-ic { width: 28px; height: 28px; color: var(--vi-link); }
+.vi-vazio b { font-weight: var(--vi-peso-seminegrito); color: var(--vi-titulo); }
+.vi-vazio p { color: var(--vi-texto-suave); max-width: 60ch; }
+.vi-vazio .vi-acoes { margin-top: 6px; }
+@container (max-width: 560px) { .vi-vazio { padding: 24px; } }
+
+/* ── selos ── pílulas pequenas de estado. Não são botões */
+.vi-selo { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: var(--vi-raio-pill); background: var(--vi-primaria-50); color: var(--vi-link);
+  font-size: .75rem; font-weight: var(--vi-peso-seminegrito); line-height: 1.5; white-space: nowrap; }
+.vi-selo .vi-ic { width: 13px; height: 13px; }
+.vi-selo--ouro { background: var(--vi-destaque-100); color: var(--vi-destaque-800); }
+.vi-selo--vermelho { background: var(--vi-acao-100); color: var(--vi-acao-700); }
+.vi-selo--cinza { background: var(--vi-fundo-controle); color: var(--vi-texto-suave); }
+.vi-selo--vivo { background: var(--vi-acao-100); color: var(--vi-acao-700); }
+.vi-selo--vivo::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--vi-acao-600); animation: vi-pulse 1.6s ease-out infinite; }
+@media (prefers-reduced-motion: reduce) { .vi-selo--vivo::before { animation: none; } }
+
+/* ═══ 16 · ESQUELETO ═══
+   Enquanto um lote ou um dia carrega (carregar na rolagem, liturgia por AJAX). Mesma forma do que vem;
+   brilho que passa em 1,3 s; parado com "reduzir movimento". A região que carrega leva aria-busy="true". */
+.vi-sk { list-style: none; pointer-events: none; }
+.vi-sk-b { display: block; border-radius: 6px; background: linear-gradient(90deg, var(--vi-neutra-150) 25%, var(--vi-esqueleto-brilho) 50%, var(--vi-neutra-150) 75%); background-size: 200% 100%;
+  animation: vi-sk 1.3s linear infinite; }
+.vi-sk-l { height: 12px; margin-top: 10px; width: 82%; }
+.vi-sk-l--curta { width: 54%; }
+.vi-sk-l--titulo { height: 18px; width: 64%; }
+.vi-sk-foto { aspect-ratio: 3 / 2; border-radius: var(--vi-raio-lg); }
+.vi-sk-retrato { aspect-ratio: 4 / 5; border-radius: 16px; }
+.vi-sk-bloco { height: 120px; border-radius: var(--vi-raio-xl); }
+.vi-sk-foto + .vi-sk-l, .vi-sk-retrato + .vi-sk-l { margin-top: 14px; width: 45%; }
+[aria-busy="true"] { cursor: progress; }
+@media (prefers-reduced-motion: reduce) { .vi-sk-b { animation: none; } }
+
+/* ═══ 17 · CARROSSEL COM VÉU ═══
+   Cartões 4:5 com o texto sobre a imagem e um véu navy de baixo para cima. A fileira vaza até a borda da página
+   (alinhada à largura larga no início) e o corte vira um esmaecimento. Usado na home para os conteúdos que não
+   são notícia (Destaques de outros tipos, Reflexões, Quem faz a Diocese com retratos).
+   Comportamento (setas, pontos, esmaecimento no início depois de rolar) é do JS da parte 3: ele marca
+   data-ini="nao" e data-fim="sim" na fileira e aria-current no ponto. */
+.vi-carrossel { --vi-off: max(var(--vi-margem), calc((100cqi - var(--vi-largura-larga)) / 2 + var(--vi-margem))); --vi-cw: min(100cqi - 2 * var(--vi-margem), var(--vi-largura-larga)); --vi-cgap: 24px; }
+.vi-car-fila { display: flex; gap: var(--vi-cgap); overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none;
+  padding: 0 var(--vi-off) 4px; scroll-padding-inline: var(--vi-off);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 var(--fade-l, 0px), #000 calc(100% - var(--fade-r, 96px)), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 var(--fade-l, 0px), #000 calc(100% - var(--fade-r, 96px)), transparent 100%); }
+.vi-car-fila::-webkit-scrollbar { display: none; }
+.vi-car-fila[data-ini="nao"] { --fade-l: 64px; }
+.vi-car-fila[data-fim="sim"] { --fade-r: 0px; }
+.vi-car-fila > * { flex: 0 0 calc((var(--vi-cw) - 3 * var(--vi-cgap)) / 3.28); scroll-snap-align: start; }
+@container (max-width: 1100px) { .vi-car-fila > * { flex-basis: calc((var(--vi-cw) - var(--vi-cgap)) / 2.2); } }
+@container (max-width: 560px) { .vi-carrossel { --vi-cgap: 14px; } .vi-car-fila > * { flex-basis: 78%; } }
+
+.vi-card-veu { position: relative; display: block; aspect-ratio: 4 / 5; overflow: hidden; isolation: isolate; border-radius: var(--vi-raio-xl); color: #fff; }
+.vi-card-veu > .vi-midia { position: absolute; inset: 0; z-index: -2; border-radius: 0; }
+.vi-card-veu::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(var(--vi-cartao-veu-rgb), 0) 30%, rgba(var(--vi-cartao-veu-rgb), .55) 58%, rgba(var(--vi-cartao-veu-rgb), .9) 100%); }
+.vi-card-veu .vi-veu-tx { position: absolute; inset: auto 0 0 0; display: grid; gap: 10px; padding: 28px 28px 24px; }
+.vi-card-veu .vi-cat { color: var(--vi-destaque-200); }
+.vi-card-veu .vi-veu-t { font-size: clamp(1.2rem, 1rem + .5cqi, 1.4rem); font-weight: var(--vi-peso-seminegrito); line-height: 1.22; text-wrap: balance;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+.vi-card-veu .vi-veu-s { font-size: var(--vi-tam-sm); line-height: 1.55; color: rgba(255, 255, 255, .82); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.vi-card-veu time, .vi-card-veu .vi-meta { color: rgba(255, 255, 255, .72); }
+@container (max-width: 560px) { .vi-card-veu .vi-veu-tx { padding: 22px 20px 20px; } }
+
+/* controles: pontos à esquerda, setas à direita, alinhados à largura larga */
+.vi-car-ctrl { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 20px; }
+.vi-car-setas { display: flex; gap: 8px; }
+.vi-pontos { display: flex; align-items: center; gap: 6px; }
+.vi-pontos button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: var(--vi-raio-pill); background: rgba(var(--vi-primaria-750-rgb), .18); cursor: pointer; transition: width var(--vi-dur-base), background var(--vi-dur-base); }
+.vi-pontos button[aria-current="true"] { width: 28px; background: var(--vi-titulo); }
+/* área de toque maior que o ponto, sem mudar o desenho */
+.vi-pontos button { position: relative; } .vi-pontos button::before { content: ''; position: absolute; inset: -10px -4px; }
+
+/* ═══ 18 · NOTÍCIAS ═══
+   Mídia com a imagem padrão e a variação A aprovada (manchete à esquerda, lista com miniaturas à direita).
+   Notícia sempre com imagem: sem foto, a chancela tom sobre tom na cor da categoria (navy, dourado, vermelho).
+   O título de notícia é o único lugar com peso 700 em texto corrido. */
+
+/* ── mídia ── contêiner de imagem com o fallback da chancela; zoom leve no hover do link */
+.vi-midia { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: var(--vi-raio-lg); background: var(--vi-grad-primaria); }
+.vi-midia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: scale .6s ease; }
+.vi-midia > svg { fill: currentColor; position: absolute; width: 78%; height: auto; aspect-ratio: 163.91 / 158.37; right: -14%; top: -8%; color: rgba(0, 0, 0, .26); transition: scale .6s ease; }
+a:hover .vi-midia img, a:hover .vi-midia > svg { scale: 1.04; }
+.vi-midia--ouro { background: var(--vi-grad-destaque-cartao); } .vi-midia--ouro > svg { color: rgba(var(--vi-destaque-800-rgb), .32); }
+.vi-midia--vermelho { background: var(--vi-grad-acao); } .vi-midia--vermelho > svg { color: rgba(var(--vi-midia-vermelho-icone-rgb), .3); }
+.vi-midia--cinza { background: var(--vi-neutra-150); } .vi-midia--cinza > svg { color: rgba(var(--vi-primaria-750-rgb), .1); width: 46%; right: 27%; top: 50%; translate: 0 -50%; }
+
+/* rótulos da notícia */
+.vi-cat { font-size: .75rem; font-weight: var(--vi-peso-seminegrito); letter-spacing: .08em; text-transform: uppercase; color: var(--vi-destaque-750); }
+.vi-nt-t { font-weight: var(--vi-peso-negrito); line-height: 1.28; letter-spacing: -.005em; color: var(--vi-titulo); transition: color var(--vi-dur-rapida); }
+a:hover .vi-nt-t { color: var(--vi-link); }
+.vi-nt-s { font-size: var(--vi-tam-sm); line-height: 1.6; color: var(--vi-texto-suave); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.vi-nt-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: var(--vi-tam-xs); color: var(--vi-texto-suave); }
+.vi-nt-meta .vi-ic { width: 14px; height: 14px; }
+
+/* ── A · manchete e lista ── */
+.vi-nt-a { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(28px, 4cqi, 64px); align-items: stretch; }
+.vi-nt-a a:not(.vi-link) { color: inherit; }
+.vi-nt-lead { display: grid; gap: 10px; align-content: start; }
+.vi-nt-lead .vi-midia { aspect-ratio: 3 / 2; margin-bottom: 6px; }
+.vi-nt-lead .vi-nt-t { font-size: clamp(1.4rem, 1.1rem + .8cqi, 1.75rem); line-height: 1.22; text-wrap: balance; }
+.vi-nt-lead .vi-nt-s { font-size: 1rem; max-width: 62ch; }
+.vi-nt-lista { display: flex; flex-direction: column; justify-content: space-between; }
+.vi-nt-it { display: grid; grid-template-columns: 136px minmax(0, 1fr); gap: 20px; align-items: start; padding-block: 18px; border-top: 1px solid var(--vi-linha); }
+.vi-nt-it:first-child { border-top: 0; padding-top: 0; }
+.vi-nt-it:last-of-type { padding-bottom: 0; }
+.vi-nt-it .vi-midia { aspect-ratio: 4 / 3; border-radius: var(--vi-raio-sm); }
+.vi-nt-it .vi-midia > svg { width: 110%; }
+.vi-nt-it > div { display: grid; gap: 5px; min-width: 0; }
+.vi-nt-it .vi-nt-t { font-size: var(--vi-tam-cartao); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.vi-nt-it .vi-nt-s { font-size: .875rem; }
+.vi-nt-lista > .vi-link { margin-top: 16px; }
+@container (max-width: 860px) {
+  .vi-nt-a { grid-template-columns: minmax(0, 1fr); }
+  .vi-nt-it { grid-template-columns: 112px minmax(0, 1fr); gap: 16px; }
+  .vi-nt-it .vi-nt-s { display: none; }
+}
+
+/* ═══ 20 · CABEÇALHO DO SITE E MENU ═══
+   Faixa dourada em movimento no topo (4 px), chancela centrada (104 px; 72 px no celular), botão da rádio à direita,
+   menu em caixa alta curta (12 px, +0,08em) centrado, busca à direita. Item atual em vermelho.
+   Submenu: cartão branco com filete dourado em cima, em uma ou duas colunas, com grupos rotulados.
+   No celular: menu e busca nas pontas; o menu abre uma gaveta pela direita.
+   Comportamento (abrir/fechar, Esc, clique fora, foco) no 20-menu.js. */
+.vi-mh { position: relative; z-index: 50; background: #fff; box-shadow: 0 1px 0 var(--vi-linha); }
+.vi-mh > .vi-faixa-ouro { display: block; }
+.vi-mh-top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding-block: 18px 12px; }
+.vi-mh-marca { grid-column: 2; display: flex; color: var(--vi-primaria-900); }
+.vi-mh-marca svg { width: 104px; height: 100px; fill: currentColor; }
+.vi-mh-radio { grid-column: 3; justify-self: end; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px 0 12px; border: 0; border-radius: var(--vi-raio-pill);
+  background: var(--vi-fundo-controle); color: var(--vi-titulo); font: inherit; font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); cursor: pointer; transition: background var(--vi-dur-rapida); }
+.vi-mh-radio:hover { background: var(--vi-fundo-controle-hover); }
+.vi-mh-radio .vi-vivo { box-shadow: 0 0 0 4px rgba(var(--vi-acao-600-rgb), .15); animation: none; }
+.vi-mh-radio[aria-pressed="true"] .vi-vivo { animation: vi-pulse 1.6s ease-out infinite; }
+.vi-mh-nav > .vi-wrap { position: relative; display: flex; align-items: center; justify-content: center; gap: 30px; min-height: 52px; }
+.vi-mh-nav a, .vi-mh-nav .vi-mn-bt { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-size: .75rem; font-weight: var(--vi-peso-seminegrito); letter-spacing: .08em; text-transform: uppercase; color: var(--vi-titulo); transition: color var(--vi-dur-rapida); }
+.vi-mh-nav a:hover, .vi-mh-nav .vi-mn-bt:hover { color: var(--vi-link); }
+.vi-mh-nav [aria-current="page"], .vi-mh-nav .vi-mn-bt[aria-expanded="true"] { color: var(--vi-acao-600); }
+.vi-mn-bt { border: 0; padding: 0; background: none; font: inherit; cursor: pointer; }
+.vi-mn-bt .vi-ic { width: 12px; height: 12px; transition: rotate var(--vi-dur-rapida); }
+.vi-mn-bt[aria-expanded="true"] .vi-ic { rotate: 180deg; }
+.vi-mh-busca, .vi-mh-menu { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: var(--vi-titulo); cursor: pointer; transition: background var(--vi-dur-rapida); }
+.vi-mh-busca:hover, .vi-mh-menu:hover { background: var(--vi-fundo-controle); }
+.vi-mh-busca { position: absolute; right: var(--vi-margem); }
+.vi-mh-menu { display: none; }
+
+/* submenu */
+.vi-mn-dd { position: relative; }
+.vi-mn-sub { position: absolute; z-index: 80; top: calc(100% + 12px); left: 50%; translate: -50% 0; width: 560px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 28px; padding: 24px;
+  background: #fff; border-radius: var(--vi-raio-lg); box-shadow: 0 24px 60px -24px rgba(var(--vi-primaria-900-rgb), .4), 0 0 0 1px rgba(var(--vi-primaria-750-rgb), .06); }
+.vi-mn-sub::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px; border-radius: var(--vi-raio-lg) var(--vi-raio-lg) 0 0; background: var(--vi-grad-marca); background-size: 200% 100%; animation: vi-gold-flow var(--vi-dur-marca) linear infinite; }
+.vi-mn-sub::after { content: ''; position: absolute; left: 0; right: 0; top: -14px; height: 14px; } /* ponte do hover */
+.vi-mn-sub[hidden] { display: none; }
+.vi-mn-sub--1 { width: 320px; grid-template-columns: 1fr; }
+.vi-mn-g { margin-bottom: 6px; font-size: .6875rem; font-weight: var(--vi-peso-seminegrito); letter-spacing: .1em; text-transform: uppercase; color: var(--vi-destaque-750); }
+.vi-mh-nav .vi-mn-sub a { display: grid; gap: 1px; min-height: 0; padding: 8px 10px; margin-inline: -10px; border-radius: var(--vi-raio-sm); font-size: var(--vi-tam-sm); letter-spacing: 0; text-transform: none; }
+.vi-mn-sub a b { font-weight: var(--vi-peso-seminegrito); color: var(--vi-titulo); }
+.vi-mn-sub a small { font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-regular); color: var(--vi-texto-suave); }
+.vi-mn-sub a:hover, .vi-mn-sub a:focus-visible { background: var(--vi-fundo-nevoa); }
+
+/* gaveta do celular */
+.vi-gaveta { position: fixed; inset: 0; z-index: 850; }
+.vi-gaveta[hidden] { display: none; }
+.vi-gaveta-veu { position: absolute; inset: 0; background: rgba(var(--vi-primaria-900-rgb), .6); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); opacity: 0; transition: opacity var(--vi-dur-base); }
+.vi-gaveta-p { position: absolute; inset: 0 0 0 auto; display: flex; flex-direction: column; width: min(360px, 88vw); padding: 18px 24px 32px; overflow-y: auto; background: #fff; translate: 100% 0; transition: translate var(--vi-dur-base) var(--vi-curva); }
+.vi-gaveta.on .vi-gaveta-veu { opacity: 1; }
+.vi-gaveta.on .vi-gaveta-p { translate: 0 0; }
+.vi-gaveta-h { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.vi-gaveta-h svg.vi-ch { width: 52px; height: 50px; fill: currentColor; color: var(--vi-primaria-900); }
+.vi-gaveta-p > a, .vi-gaveta-ac { display: flex; justify-content: space-between; align-items: center; min-height: 52px; padding: 0; border: 0; border-bottom: 1px solid var(--vi-linha); background: none; text-align: left;
+  font: inherit; font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-seminegrito); letter-spacing: .08em; text-transform: uppercase; color: var(--vi-titulo); cursor: pointer; }
+.vi-gaveta-ac .vi-ic { width: 14px; height: 14px; transition: rotate var(--vi-dur-rapida); }
+.vi-gaveta-ac[aria-expanded="true"] .vi-ic { rotate: 180deg; }
+.vi-gaveta-sub { display: grid; margin: 10px 0; padding: 4px 0 6px 14px; border-left: 2px solid var(--vi-destaque-500); }
+.vi-gaveta-sub[hidden] { display: none; }
+.vi-gaveta-sub .vi-mn-g { margin-top: 10px; }
+.vi-gaveta-sub a { padding: 9px 0; font-size: 1rem; color: var(--vi-titulo); }
+.vi-trava { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .vi-mn-sub::before { animation: none; } .vi-gaveta-p, .vi-gaveta-veu { transition: none; } }
+
+@container (max-width: 760px) {
+  .vi-mh-marca svg { width: 72px; height: 70px; }
+  .vi-mh-radio { width: 44px; padding: 0; justify-content: center; font-size: 0; gap: 0; }
+  .vi-mh-nav > .vi-wrap { justify-content: space-between; min-height: 48px; }
+  .vi-mh-nav > .vi-wrap > a, .vi-mh-nav .vi-mn-dd { display: none; }
+  .vi-mh-menu { display: inline-grid; }
+  .vi-mh-busca { position: static; }
+}
+
+/* ═══ 21 · RODAPÉ ═══
+   A partir do rodapé atual do portal: azul com luz e grão, tudo centrado. Chancela em dourado em movimento,
+   texto institucional, filete dourado em movimento (decidido em 15/10), menu em caixa alta, links secundários,
+   Cúria, redes, direitos e crédito. Uma forma só: não inventar variações. */
+.vi-rf { position: relative; isolation: isolate; overflow: hidden; margin-top: clamp(96px, 10cqi, 140px); color: rgba(255, 255, 255, .82);
+  background:
+    var(--vi-grad-rodape); }
+.vi-rf::after { content: ''; position: absolute; inset: 0; z-index: -1; opacity: .16; mix-blend-mode: overlay; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.vi-rf a { color: inherit; transition: color var(--vi-dur-rapida); }
+.vi-rf-in { padding-block: clamp(56px, 6cqi, 80px) clamp(36px, 4cqi, 48px); text-align: center; }
+/* chancela em dourado em movimento: o degradê recortado pela forma da chancela (o arquivo é carregado só onde aparece; fora de servidor, file://, o navegador bloqueia a máscara: a documentação embute uma cópia) */
+.vi-chancela-ouro { display: inline-block; width: 150px; aspect-ratio: 163.91 / 158.37; background: var(--vi-grad-marca); background-size: 200% 100%; animation: vi-gold-flow var(--vi-dur-marca) linear infinite;
+  -webkit-mask: var(--vi-img-chancela-mascara) center / contain no-repeat; mask: var(--vi-img-chancela-mascara) center / contain no-repeat; }
+.vi-rf-txt { max-width: 690px; margin: 30px auto 0; font-size: 1rem; line-height: 1.55; color: rgba(255, 255, 255, .8); }
+.vi-rf-hr { width: 100%; max-width: 1224px; height: 1px; margin: 34px auto 28px; border: 0; background: var(--vi-grad-marca); background-size: 200% 100%; animation: vi-gold-flow var(--vi-dur-marca) linear infinite; }
+.vi-rf-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 44px; }
+.vi-rf-nav a { display: inline-flex; align-items: center; min-height: 40px; font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-medio); letter-spacing: .14em; text-transform: uppercase; color: #fff; }
+.vi-rf-nav a:hover, .vi-rf-nav2 a:hover, .vi-rf-cur a:hover { color: var(--vi-destaque-200); }
+.vi-rf-nav2 { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; margin-top: 12px; }
+.vi-rf-nav2 a { display: inline-flex; align-items: center; min-height: 36px; font-size: .875rem; color: rgba(255, 255, 255, .72); }
+.vi-rf-cur { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 10px; margin: 26px auto 0; font-size: var(--vi-tam-sm); color: rgba(255, 255, 255, .75); }
+.vi-rf-cur .vi-ic { width: 16px; height: 16px; color: var(--vi-destaque-200); }
+.vi-rf-cur a { font-weight: var(--vi-peso-seminegrito); color: #fff; }
+.vi-rf-soc { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
+.vi-rf-soc a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(var(--vi-destaque-200-rgb), .5); color: var(--vi-destaque-200); transition: background var(--vi-dur-rapida), color var(--vi-dur-rapida); }
+.vi-rf-soc a:hover { background: var(--vi-destaque-200); color: var(--vi-primaria-800); }
+.vi-rf-soc .vi-ic { width: 18px; height: 18px; }
+.vi-rf-copy { margin-top: 30px; font-size: .875rem; letter-spacing: .04em; color: rgba(255, 255, 255, .7); }
+.vi-rf-cred { display: inline-flex; align-items: center; gap: 8px; margin-top: 30px; font-size: .875rem; color: #fff; }
+.vi-rf-cred img { display: block; height: 34px; width: auto; }
+@media (prefers-reduced-motion: reduce) { .vi-chancela-ouro, .vi-rf-hr { animation: none; } }
+@container (max-width: 560px) { .vi-rf-nav { gap: 2px 24px; } .vi-chancela-ouro { width: 120px; } }
+
+/* ═══ 22 · FAIXA DA LITURGIA ═══
+   A faixa aprovada da home, que também abre a página Liturgia do dia (coerência: as duas são a mesma peça).
+   Imagem do dia (ou a imagem padrão clara tingida pela cor do dia) ponta a ponta; do lado do texto, uma atmosfera
+   (desfoque + véu no tom da imagem) que dissolve em direção à parte nítida. Ponto e acentos na cor litúrgica
+   em todos os dias: frase, botão, rótulos das leituras e seta do card do santo.
+   Atributos (o plugin de liturgia escreve; o tema só aplica):
+   data-cor="verde|roxo|rosa|vermelho|branco" · data-tom="claro|escuro" (tom da imagem) · data-lado="esq|dir"
+   (lado do texto) · data-padrao (imagem padrão: liga o tingimento) · --fx/--fy (ponto focal) · --atm-w, --in-w.
+   Altura fixa (420 px; 640 px no celular): os textos têm limite de linhas para caber em qualquer dia. */
+.vi-lt { --lit: var(--vi-lit-verde); --acc: var(--vi-lit-acento-verde); --acc-d: var(--vi-lit-acento-escuro-verde); --tint: var(--vi-lit-tom-verde); --tint-o: .55;
+  --fg: var(--vi-titulo); --muted: var(--vi-texto-suave); --veil: 255, 253, 248; --fg-rgb: 26, 42, 92; --q: var(--acc); --btn-bg: var(--acc); --btn-fg: #fff;
+  position: relative; isolation: isolate; overflow: hidden; display: grid; align-items: center; height: 420px; color: var(--fg); }
+.vi-lt[data-cor="roxo"] { --lit: var(--vi-lit-roxo); --acc: var(--vi-lit-acento-roxo); --acc-d: var(--vi-lit-acento-escuro-roxo); --tint: var(--vi-lit-tom-roxo); }
+.vi-lt[data-cor="rosa"] { --lit: var(--vi-lit-rosa); --acc: var(--vi-lit-acento-rosa); --acc-d: var(--vi-lit-acento-escuro-rosa); --tint: var(--vi-lit-tom-rosa); }
+.vi-lt[data-cor="vermelho"] { --lit: var(--vi-lit-vermelho); --acc: var(--vi-lit-acento-vermelho); --acc-d: var(--vi-lit-acento-escuro-vermelho); --tint: var(--vi-lit-tom-vermelho); --tint-o: .5; }
+.vi-lt[data-cor="branco"] { --lit: var(--vi-lit-branco); --acc: var(--vi-lit-acento-branco); --acc-d: var(--vi-lit-acento-escuro-branco); --tint: var(--vi-lit-tom-branco); }
+.vi-lt[data-tom="escuro"] { --fg: #fff; --muted: rgba(255, 255, 255, .8); --veil: 6, 16, 44; --fg-rgb: 255, 255, 255; --q: var(--acc-d); --btn-bg: var(--acc-d); --btn-fg: var(--vi-primaria-900); }
+
+.vi-lt-img { position: absolute; inset: 0; z-index: -3; }
+.vi-lt-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--fx, 50%) var(--fy, 40%); }
+.vi-lt-img::after { content: ''; position: absolute; inset: 0; background: var(--tint); mix-blend-mode: color; opacity: 0; pointer-events: none; transition: opacity var(--vi-dur-base); }
+.vi-lt[data-padrao] .vi-lt-img::after { opacity: var(--tint-o); }
+.vi-lt-atm { position: absolute; top: 0; bottom: 0; left: 0; z-index: -2; width: var(--atm-w, 64%); background: rgba(var(--veil), .62);
+  backdrop-filter: blur(22px) saturate(1.15); -webkit-backdrop-filter: blur(22px) saturate(1.15);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 var(--atm-solid, 55%), transparent 100%); mask-image: linear-gradient(90deg, #000 0%, #000 var(--atm-solid, 55%), transparent 100%); }
+.vi-lt[data-lado="dir"] .vi-lt-atm { left: auto; right: 0; -webkit-mask-image: linear-gradient(270deg, #000 0%, #000 var(--atm-solid, 55%), transparent 100%); mask-image: linear-gradient(270deg, #000 0%, #000 var(--atm-solid, 55%), transparent 100%); }
+.vi-lt > .vi-wrap { width: 100%; }
+.vi-lt-in { display: grid; gap: 8px; justify-items: start; max-width: var(--in-w, 540px); padding-block: 24px; }
+.vi-lt[data-lado="dir"] .vi-lt-in { margin-left: auto; }
+.vi-lt-top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
+.vi-lt-cor { display: inline-flex; align-items: center; gap: 8px; font-size: var(--vi-tam-xs); font-weight: var(--vi-peso-seminegrito); color: var(--muted); }
+.vi-lt-cor::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: var(--lit); box-shadow: 0 0 0 3px rgba(var(--veil), .5); }
+.vi-lt-dia { font-size: var(--vi-tam-xs); color: var(--muted); }
+.vi-lt-dia b { font-weight: var(--vi-peso-seminegrito); color: var(--fg); }
+.vi-lt-cel { margin-bottom: 2px; font-size: clamp(1.125rem, 1rem + .4cqi, 1.3rem); font-weight: var(--vi-peso-seminegrito); line-height: 1.3; color: var(--fg);
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.vi-lt-q { padding-top: 10px; border-top: 1px solid rgba(var(--fg-rgb), .18); font-size: var(--vi-tam-citacao); font-weight: var(--vi-peso-seminegrito); line-height: 1.22; letter-spacing: -.015em; color: var(--q); text-wrap: balance;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.vi-lt-src { margin-top: -4px; font-size: var(--vi-tam-xs); color: var(--muted); }
+.vi-lt-leit { display: flex; flex-wrap: wrap; gap: 4px 20px; max-height: 3.6em; overflow: hidden; margin-top: 4px; font-size: var(--vi-tam-sm); }
+.vi-lt-leit a { color: var(--muted); }
+.vi-lt-leit b { margin-right: 5px; font-weight: var(--vi-peso-seminegrito); color: var(--q); }
+.vi-lt-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 6px; padding: 0 22px; border-radius: var(--vi-raio-pill); background: var(--btn-bg); color: var(--btn-fg);
+  font-size: var(--vi-tam-sm); font-weight: var(--vi-peso-seminegrito); transition: filter var(--vi-dur-rapida); }
+.vi-lt-btn:hover { filter: brightness(1.08); }
+.vi-lt-cred { position: absolute; z-index: 2; bottom: 12px; right: var(--vi-off-larga, max(var(--vi-margem), calc((100% - var(--vi-largura-larga)) / 2 + var(--vi-margem)))); font-size: .75rem; font-style: italic; color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .55); }
+.vi-lt[data-lado="dir"] .vi-lt-cred { right: auto; left: max(var(--vi-margem), calc((100% - var(--vi-largura-larga)) / 2 + var(--vi-margem))); }
+.vi-lt[data-tom="claro"] .vi-lt-cred { color: var(--vi-texto-suave); text-shadow: 0 1px 6px rgba(var(--vi-superficie-papel-rgb), .9); }
+
+/* santo do dia: card sobre a parte nítida da imagem, no canto baixo oposto ao texto (só em dia sem celebração em destaque) */
+.vi-santo-pos { position: absolute; inset: auto 0 40px 0; z-index: 3; pointer-events: none; }
+.vi-santo-pos > .vi-wrap { display: flex; justify-content: flex-end; }
+.vi-lt[data-lado="dir"] .vi-santo-pos > .vi-wrap { justify-content: flex-start; }
+.vi-santo { pointer-events: auto; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 380px; max-width: 100%; padding: 10px 14px 10px 10px; border-radius: var(--vi-raio-md);
+  background: rgba(var(--veil), .74); backdrop-filter: blur(14px) saturate(1.1); -webkit-backdrop-filter: blur(14px) saturate(1.1); box-shadow: 0 10px 30px -18px rgba(var(--vi-primaria-900-rgb), .55); color: inherit; }
+.vi-santo > img, .vi-santo > .vi-mono { width: 56px; height: 56px; border-radius: var(--vi-raio-sm); object-fit: cover; }
+.vi-santo span { display: grid; gap: 1px; min-width: 0; }
+.vi-santo small { font-size: var(--vi-tam-xs); color: var(--muted); }
+.vi-santo b { font-size: 1rem; font-weight: var(--vi-peso-seminegrito); line-height: 1.3; color: var(--fg); }
+.vi-santo .vi-go { width: 18px; height: 18px; color: var(--q); }
+
+@container (max-width: 760px) {
+  .vi-lt { display: block; height: 640px; }
+  .vi-lt-img { bottom: auto; height: 240px; }
+  .vi-lt-atm, .vi-lt[data-lado="dir"] .vi-lt-atm { top: 180px; left: 0; right: 0; width: 100%; background: rgba(var(--veil), .9);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 60px); mask-image: linear-gradient(180deg, transparent 0, #000 60px); }
+  .vi-lt-in, .vi-lt[data-lado="dir"] .vi-lt-in { margin-left: 0; padding-block: 248px 32px; }
+  .vi-lt-cred, .vi-lt[data-lado="dir"] .vi-lt-cred { top: 210px; bottom: auto; left: auto; right: var(--vi-margem); }
+  .vi-santo-pos { inset: 140px 0 auto 0; }
+  .vi-santo-pos > .vi-wrap, .vi-lt[data-lado="dir"] .vi-santo-pos > .vi-wrap { justify-content: flex-start; }
+  .vi-santo { width: auto; max-width: 300px; }
+  .vi-lt[data-santo] .vi-lt-leit { display: none; }
+}
+
+/* ═══ 23 · FAIXA DO MÊS ═══
+   Os dias do mês numa fileira que rola. Dia com evento: número forte e ponto dourado (vermelho = Agenda do Bispo);
+   na liturgia, o ponto é a cor do dia (data-cor). Domingo com a inicial em vermelho; "hoje" escrito acima do dia;
+   o dia escolhido com contorno dourado; filete fino entre as semanas. Usada na Agenda (home e arquivo) e na Liturgia.
+   Cada dia é um <button> com aria-pressed (escolhido) e aria-label completo ("sábado, 17 de outubro, 2 eventos"). */
+.vi-mes { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(36px, 1fr); gap: 2px; overflow-x: auto; scrollbar-width: none; padding: 22px 16px 4px; scroll-padding-inline: 16px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent); mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent); }
+.vi-mes::-webkit-scrollbar { display: none; }
+.vi-mes > button { position: relative; display: grid; justify-items: center; gap: 1px; min-height: 58px; padding: 8px 0 9px; border: 0; border-radius: var(--vi-raio-sm); background: none;
+  color: var(--vi-texto-suave); font: inherit; cursor: default; }
+.vi-mes small { font-size: .6875rem; }
+.vi-mes b { font-size: 1rem; font-weight: var(--vi-peso-seminegrito); color: rgba(var(--vi-primaria-750-rgb), .4); font-variant-numeric: tabular-nums; }
+.vi-mes i { width: 5px; height: 5px; margin-top: 3px; border-radius: 50%; background: transparent; }
+.vi-mes .vi-tem { cursor: pointer; }
+.vi-mes .vi-tem b { color: var(--vi-titulo); }
+.vi-mes .vi-tem i { background: var(--vi-destaque-600); }
+.vi-mes .vi-bispo i { background: var(--vi-acao-600); }
+.vi-mes .vi-tem:hover { background: var(--vi-fundo-suave); }
+.vi-mes .vi-dom small { color: var(--vi-acao-700); }
+.vi-mes .vi-passado { opacity: .55; }
+.vi-mes .vi-hoje::after { content: 'hoje'; position: absolute; top: -18px; font-size: .6875rem; font-weight: var(--vi-peso-seminegrito); color: var(--vi-acao-700); }
+.vi-mes .vi-sem::before { content: ''; position: absolute; left: -1px; top: 8px; bottom: 8px; width: 1px; background: var(--vi-linha); }
+.vi-mes > [aria-pressed="true"] { background: #fff; box-shadow: inset 0 0 0 1px rgba(var(--vi-destaque-500-rgb), .9), 0 8px 20px -16px rgba(var(--vi-sombra-quente-rgb), .5); }
+.vi-mes > button:focus-visible { outline: 2px solid var(--vi-foco); outline-offset: 1px; }
+/* liturgia: todo dia tem ponto, na cor do dia */
+.vi-mes [data-cor] { cursor: pointer; } .vi-mes [data-cor] b { color: var(--vi-titulo); }
+.vi-mes [data-cor="verde"] i { background: var(--vi-lit-verde); } .vi-mes [data-cor="roxo"] i { background: var(--vi-lit-roxo); }
+.vi-mes [data-cor="rosa"] i { background: var(--vi-lit-rosa); } .vi-mes [data-cor="vermelho"] i { background: var(--vi-lit-vermelho); }
+.vi-mes [data-cor="branco"] i { background: var(--vi-lit-branco); box-shadow: 0 0 0 1px rgba(var(--vi-destaque-700-rgb), .35); }
+.vi-mes-leg { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: var(--vi-tam-xs); color: var(--vi-texto-suave); }
+.vi-mes-leg span { display: inline-flex; align-items: center; gap: 6px; }
+.vi-mes-leg i { width: 6px; height: 6px; border-radius: 50%; background: var(--vi-destaque-600); }
+.vi-mes-leg i.vi-bispo { background: var(--vi-acao-600); }
+/* cabeça: mês com setas e "Hoje" */
+.vi-mes-cab { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.vi-mes-cab h2, .vi-mes-cab h3 { margin-right: 4px; white-space: nowrap; }
+.vi-mes-cab .vi-btn-ic { width: 38px; height: 38px; }
+@container (max-width: 760px) { .vi-mes { grid-auto-columns: 40px; } }
+
+/* ── base do tema (vale com ou sem tema do cliente) ── */
+body { margin: 0; }
+.vi-main { display: block; outline: none; }
+/* Texto do editor (0.2.24): palavra ou sequência sem quebra (endereço longo, espaços sem quebra colados do Word) quebra na borda, em vez de alargar a página. Só nas áreas de conteúdo: colunas estreitas de horário e data não quebram. */
+:where(.sn-txt, .tx, .agp-txt, .agp-p, .vd-txt-c, .in-txt, .ofc-corpo, .ofc-lede, .dw-desc, .sp-histo-g, .sc-sec, .vh) { overflow-wrap: break-word; }
+.vi-main:focus { outline: none; }
+/* cartões .qf-c (home, pastorais e religiosos): foto e logo dentro do cartão */
+.qf-c.p .ft img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.qf-c.g .mo--img { overflow: hidden; background: #fff; box-shadow: inset 0 0 0 1px rgba(var(--vi-primaria-750-rgb), .1); }
+.qf-c.g .mo--img img { width: 100%; height: 100%; object-fit: contain; }

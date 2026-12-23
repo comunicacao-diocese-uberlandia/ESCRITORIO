@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escritório de Comunicação</title>
+<meta name="claude:search" content="Mesa de pautas da comunicação de uma diocese. A equipe analisa notícias das paróquias, da Igreja e da música católica numa tela só, aprova, pede ajuste ou descarta, escolhe o destino e edita o texto para a rádio. Azul-marinho, dourado e branco, em cartões empilhados. Parece um quadro de redação ou fila de moderação.">
+<style>/*DS*/</style>
+</head>
+<body>
+<!--SPRITE-->
+<div class="vi-page">
+<div class="vi-faixa-ouro"></div>
+<header class="vi-cab"><div class="vi-wrap"><div class="topo"><nav class="vi-trilha" aria-label="Você está em"><span>Assessoria de Comunicação</span><svg class="vi-ic " aria-hidden="true"><use href="#ph-caret-right"/></svg><span aria-current="page">Escritório</span></nav><svg class="marca" role="img" aria-label="Diocese de Uberlândia" viewBox="0 0 163.91 158.37"><use href="#du-logo-chancela"/></svg></div>
+<div class="vi-cab-tit"><p class="vi-cab-k" id="quem">Conectando…</p><h1 class="vi-cab-h1">Escritório de Comunicação</h1>
+<div class="nums"><a href="#radio"><b id="nTot">–</b>para leitura no programa</a><a href="#materias"><b id="nMat">–</b>Matérias</a><a href="#giros"><b id="nGir">–</b>no Giro de notícias</a></div></div></div></header>
+<div class="fixo"><div class="vi-wrap"><nav class="vi-abas" aria-label="Blocos"><a href="#fila"><svg class="vi-ic " aria-hidden="true"><use href="#ph-list-checks"/></svg>Para decidir <b id="nFila">0</b></a><a href="#radio"><svg class="vi-ic " aria-hidden="true"><use href="#ph-radio"/></svg>Rádio</a><a href="#feitas"><svg class="vi-ic " aria-hidden="true"><use href="#ph-check-circle"/></svg>Já classificadas</a><a href="#musica"><svg class="vi-ic " aria-hidden="true"><use href="#ph-music-notes"/></svg>Músicas</a><a href="#avulsa"><svg class="vi-ic " aria-hidden="true"><use href="#ph-note-pencil"/></svg>Pauta avulsa</a><a href="#fora"><svg class="vi-ic " aria-hidden="true"><use href="#ph-archive"/></svg>Descartadas</a><a href="#leituras"><svg class="vi-ic " aria-hidden="true"><use href="#ph-newspaper"/></svg>Leituras</a></nav></div></div>
+<main class="vi-wrap">
+<div id="aviso" class="vi-aviso" role="status" hidden><svg class="vi-ic " aria-hidden="true"><use href="#ph-warning-circle"/></svg><div></div></div>
+<section class="sec" id="fila"><div class="vi-sh"><div><h2 class="vi-h2">Para decidir</h2><p class="vi-lede">Nada vai para a rádio sem o seu sim. Aprovar usa o destino que aparece no cartão.</p></div></div><div class="vi-chips" id="filtros"></div><div class="lista duas" id="lFila"></div></section>
+<section class="sec" id="radio"><div class="vi-sh"><div><h2 class="vi-h2">Rádio</h2><p class="vi-lede">O que está aprovado e chega ao Boletim, na ordem de leitura de todos os programas. O Boletim se atualiza às 8h40 e às 12h40.</p></div></div><h3 id="materias" class="vi-h3 sub3"><svg class="vi-ic " aria-hidden="true"><use href="#ph-microphone-stage"/></svg>Matérias</h3><div class="lista duas" id="lMat"></div><h3 id="giros" class="vi-h3 sub3"><svg class="vi-ic " aria-hidden="true"><use href="#ph-megaphone"/></svg>Giro de notícias</h3><div class="lista duas" id="lGir"></div></section>
+<section class="sec" id="feitas"><div class="vi-sh"><div><h2 class="vi-h2">Já classificadas</h2><p class="vi-lede">Em ajuste, aprovadas só para site ou Instagram, e aprovadas para a rádio que já saíram do prazo.</p></div></div><div class="lista duas" id="lFeitas"></div></section>
+<section class="sec" id="musica"><div class="vi-sh"><div><h2 class="vi-h2">Radar de músicas</h2><p class="vi-lede">Só entra notícia recente que cita o artista e traz um fato com data comprovada.</p></div></div><div class="lista duas" id="lMus"></div><details><summary><svg class="vi-ic " aria-hidden="true"><use href="#ph-users-three"/></svg>Artistas e prêmios acompanhados<svg class="vi-ic " aria-hidden="true"><use href="#ph-caret-down"/></svg></summary><div class="dentro"><p id="artistas" class="leg"></p></div></details></section>
+<section class="sec" id="avulsa"><div class="vi-sh"><div><h2 class="vi-h2">Pauta avulsa</h2><p class="vi-lede">Chegou por WhatsApp ou por telefone? Cole aqui. O texto para a rádio é escrito na próxima atualização, ou você mesmo escreve no cartão.</p></div></div><form class="vi-ficha vi-ficha--nevoa vi-stack" id="fAvulsa" style="padding:24px"><div class="campo"><label for="avT">Título</label><input type="text" id="avT" maxlength="160"></div><div class="campo"><label for="avX">Texto recebido</label><textarea id="avX"></textarea></div><div class="campo"><label for="avF">Imagem (opcional)</label><input type="file" id="avF" accept="image/*"></div><div><button class="vi-btn" id="avB" style="margin:0"><svg class="vi-ic " aria-hidden="true"><use href="#ph-plus"/></svg>Adicionar à fila</button></div></form></section>
+<section class="sec" id="fora"><div class="vi-sh"><div><h2 class="vi-h2">Descartadas</h2><p class="vi-lede">Você pode trazer qualquer uma de volta.</p></div></div><div class="crit vi-aviso vi-aviso--info"><svg class="vi-ic " aria-hidden="true"><use href="#ph-info"/></svg><div><b>Critérios de descarte</b><ul><li>Horário comum de missa, Evangelho do dia e reflexão sem fato novo.</li><li>Fato que já passou e não tem mais interesse para o ouvinte.</li><li>Notícia repetida, sem dado novo.</li><li>Notícia de outra diocese sem efeito para nós.</li><li>Conteúdo que expõe criança, adolescente ou telefone de pessoa.</li></ul></div></div><div class="lista duas" id="lFora"></div></section>
+<section class="sec" id="leituras"><div class="vi-sh"><div><h2 class="vi-h2">Leituras</h2><p class="vi-lede">O que cada giro trouxe, o que ficou sem ler e o estado das fontes.</p></div></div><div class="lista duas" id="lLeit"></div></section>
+</main>
+</div>
+<div id="toast" role="status" hidden><span></span><button type="button" class="vi-btn vi-btn--claro vi-btn--sm">Desfazer</button></div>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ic=(n,c='')=>`<svg class="vi-ic ${c}" aria-hidden="true"><use href="#ph-${n}"/></svg>`;
+const det=(id,k,ico,t,b)=>`<details data-d="${k}"${abre[id+k]?' open':''}><summary>${ic(ico)}<span>${t}</span>${ic('caret-down')}</summary><div class="dentro">${b}</div></details>`;
+const link=u=>/^https:\/\//.test(u||'')?E(u):'';
+const dISO=(t=Date.now())=>new Date(t).toLocaleDateString('sv',{timeZone:'America/Sao_Paulo'});
+const mais=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+const dBR=d=>d?new Date(d+'T12:00:00Z').toLocaleDateString('pt-BR',{timeZone:'UTC',weekday:'short',day:'2-digit',month:'2-digit'}).replace('.',''):'';
+const hora=t=>new Date(t).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+const SR={sim:'bom',ressalva:'vi-selo--ouro',opcional:'vi-selo--cinza',nao:'vi-selo--vermelho'},REC={sim:'Recomendo',ressalva:'Com ressalva',opcional:'Opcional',nao:'Não recomendo'},FREQ={todo:'Todo dia',alt:'Dia sim, dia não',uma:'Uma vez'},DEST={radio:'Rádio',site:'Site',instagram:'Instagram'},TIPO={materia:'Matéria',giro:'Giro'};
+const MOT=['Só interessa à própria paróquia','Já passou','Repetida','Não vale'];
+let db,assets,uid='',eu='',podeEditar=true,hoje=dISO(),filtro='todas';
+const itens=new Map,dec=new Map,conf=new Map,rasc={},abre={},fila={};
+// ---- regras
+const D=id=>dec.get(id)||{};
+const ate=(i,d)=>d.ate||(i.eventoEm>=(d.ini||hoje)?i.eventoEm:mais(d.ini||hoje,2));
+const opc=i=>Object.assign({destinos:['radio'],radio:i.radio||'giro',freq:i.freq||'uma'},rasc[i.id]);
+const texto=i=>D(i.id).texto??i.texto??'';
+const naRadio=i=>{const d=D(i.id);return d.s==='aprovado'&&(d.destinos||[]).includes('radio')};
+const noAr=i=>naRadio(i)&&!D(i.id).oculto&&ate(i,D(i.id))>=hoje;
+const venceu=i=>!D(i.id).s&&i.eventoEm&&i.eventoEm<hoje&&mais(i.vistoEm||hoje,2)<hoje;
+const ordem=()=>(conf.get('ordem')||{}).ids||[];
+const porOrdem=l=>{const o=ordem();return l.sort((a,b)=>{const x=o.indexOf(a.id),y=o.indexOf(b.id);return (x<0?1e6:x)-(y<0?1e6:y)||(a.eventoEm||'9').localeCompare(b.eventoEm||'9')})};
+const nome=p=>p==='jp'?'Padre JP':'Gaby';
+// ---- gravação: uma por vez em cada documento
+const grava=(path,data)=>{const f=fila[path]=(fila[path]||Promise.resolve()).then(()=>db.doc(path).set(data)).catch(e=>{aviso('Não consegui salvar. Confira a internet e se você entrou como Editor. ('+(e.code||'erro')+')');throw e});return f};
+const marca=(id,m)=>{const antes=dec.get(id),n={...(antes||{}),...m,por:eu,uid,em:Date.now()};dec.set(id,n);pinta();return grava('decisoes/'+id,n).then(()=>antes,()=>{antes?dec.set(id,antes):dec.delete(id);pinta()})};
+const aviso=t=>{$('aviso').lastElementChild.textContent=t;$('aviso').hidden=!t};
+let tT;const toast=(t,desf)=>{const b=$('toast');b.hidden=false;b.firstChild.textContent=t;b.lastChild.onclick=()=>{b.hidden=true;desf()};clearTimeout(tT);tT=setTimeout(()=>b.hidden=true,6000)};
+// ---- cartões
+const chips=(id,k,op,v)=>`<div class="vi-chips">${Object.entries(op).map(([c,n])=>`<button type="button" data-a="op" data-k="${k}" data-v="${c}" aria-pressed="${Array.isArray(v)?v.includes(c):v===c}">${n}</button>`).join('')}</div>`;
+const cab=i=>{const f=i.fonte||i.paroquia||'Pauta avulsa',u=link(i.url);return `<div class="cab"><p class="vi-card-k vi-card-k--ouro">${E(f)}${i.perfil?` · ${E(i.perfil)}`:''}</p><h3>${E(i.titulo)}</h3></div>`+
+`<div class="linha">${i.eventoEm?`<span>${ic('calendar-blank')}<b>${dBR(i.eventoEm)}</b></span>`:''}${i.publicadoEm?`<span>${ic('clock')}${E(i.formato||'Post')} de ${dBR(i.publicadoEm)}</span>`:''}${u?`<a href="${u}" target="_blank" rel="noopener">${ic('arrow-square-out')}Original</a>`:''}${link(i.audioUrl)?`<a href="${link(i.audioUrl)}" target="_blank" rel="noopener">${ic('headphones')}Tem áudio</a>`:''}${i.repost?'<span class="vi-selo">Bom para repost</span>':''}${i.tema?`<span class="vi-selo vi-selo--cinza">${E(i.tema)}</span>`:''}</div>`};
+const pend=i=>(i.confirmar||[]).length?`<div class="vi-aviso">${ic('warning')}<div><b>A confirmar (fica fora do texto)</b><ul>${i.confirmar.map(x=>`<li>${E(x)}</li>`).join('')}</ul></div></div>`:'';
+const origem=i=>det(i.id,'leg','file-text','Ver o que a fonte diz',`${i.eventoTxt?`<p class="leg"><b>Quando e onde:</b> ${E(i.eventoTxt)}</p>`:''}${i.resumo?`<p class="leg">${E(i.resumo)}</p>`:''}${i.legenda?`<p class="leg">${E(i.legenda)}</p>`:''}${i.textoImagem&&i.textoImagem!=='nenhum'?`<p class="leg"><b>Na imagem:</b> ${E(i.textoImagem)}</p>`:''}${i.vistoEm?`<p class="vi-meta">Chegou ao Escritório em ${dBR(i.vistoEm)}</p>`:''}`);
+const fala=i=>texto(i)?`<p class="fala">${E(texto(i))}</p>`:`<p class="fala vi-meta">Ainda sem texto para a rádio. Toque em Editar para escrever.</p>`;
+const edit=i=>`<div class="campo"><label for="tx-${E(i.id)}">Texto para a rádio</label><textarea id="tx-${E(i.id)}" data-a="texto" placeholder="Escreva aqui, ou o locutor usa os tópicos.">${E(texto(i))}</textarea></div>${(i.topicos||[]).length?`<div class="campo"><span>Tópicos para falar de improviso</span><ul class="top">${i.topicos.map(t=>`<li>${E(t)}</li>`).join('')}</ul></div>`:''}`;
+const campo=(t,b)=>`<div class="campo"><span>${t}</span>${b}</div>`;
+const rot=(o)=>(o.destinos||[]).map(x=>x==='radio'?`Rádio (${TIPO[o.radio]||'Giro'}, ${(FREQ[o.freq]||'').toLowerCase()})`:DEST[x]).join(' + ')||'Sem destino';
+const img=i=>/^[\w-]+$/.test(i.imagem||'')?`<img src="/_blob/${i.imagem}" alt="Imagem enviada com a pauta" style="max-height:320px;border-radius:var(--vi-raio-md)">`:'';
+const cFila=i=>{const o=opc(i),m=abre[i.id];return cab(i)+img(i)+`<p class="porque"><span class="vi-selo ${SR[i.rec]||'vi-selo--cinza'}">${REC[i.rec]||'A avaliar'}</span> ${E(i.motivo||'')}</p>${i.ajustadoEm?`<div class="vi-aviso vi-aviso--info">${ic('check-circle')}<div><b>Ajustada como você pediu</b>${E(i.notaAtendida||'')}</div></div>`:''}`+pend(i)+fala(i)+
+(m==='aj'?`<div class="campo"><label for="nt-${E(i.id)}">O que precisa mudar?</label><textarea id="nt-${E(i.id)}" data-nota style="min-height:84px"></textarea></div><div class="vi-acoes"><button type="button" class="vi-btn" data-a="ajuste2">Pedir o ajuste</button><button type="button" class="vi-btn vi-btn--fantasma" data-a="fecha">Voltar</button></div>`:
+m==='de'?campo('Por que descartar?',`<div class="vi-chips">${MOT.map(x=>`<button type="button" data-a="desc2" data-v="${x}">${x}</button>`).join('')}</div>`)+`<div class="campo"><label for="nt-${E(i.id)}">Outro motivo</label><input type="text" id="nt-${E(i.id)}" data-nota></div><div class="vi-acoes"><button type="button" class="vi-btn" data-a="desc2">Descartar</button><button type="button" class="vi-btn vi-btn--fantasma" data-a="fecha">Voltar</button></div>`:
+`<div class="vi-acoes"><button type="button" class="vi-btn" data-a="aprova">${ic('check')}Aprovar</button><button type="button" class="vi-btn vi-btn--sec" data-a="ajuste">Ajuste</button><button type="button" class="vi-btn vi-btn--fantasma tira" data-a="desc">Descartar</button></div>`)+
+det(i.id,'ed','pencil-simple','Editar · '+rot(o),campo('Vai para',chips(i.id,'destinos',DEST,o.destinos))+(o.destinos.includes('radio')?campo('Na rádio, como',chips(i.id,'radio',TIPO,o.radio))+campo('Repetir',chips(i.id,'freq',FREQ,o.freq)):'')+edit(i))+origem(i)};
+const assin=d=>`<p class="vi-meta">${d.s==='aprovado'?'Aprovada':d.s==='ajuste'?'Em ajuste':'Descartada'} por ${nome(d.por)}, ${hora(d.em)}</p>`;
+const cRad=(i,n,l)=>{const d=D(i.id);return cab(i)+(d.oculto?`<div class="vi-aviso">${ic('info')}<div><b>Oculta</b>Não aparece em nenhum programa.</div></div>`:'')+pend(i)+fala(i)+assin(d)+
+`<div class="vi-acoes"><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="sobe"${n?'':' disabled'}>${ic('caret-up')}Subir</button><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="desce"${n<l-1?'':' disabled'}>${ic('caret-down')}Descer</button><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="oculta">${d.oculto?'Mostrar':'Ocultar'}</button></div>`+
+det(i.id,'ed','pencil-simple','Editar · '+rot(d),campo('Na rádio, como',chips(i.id,'radio',TIPO,d.radio))+campo('Repetir',chips(i.id,'freq',FREQ,d.freq))+`<div class="campo"><label for="at-${E(i.id)}">Fica no Boletim até</label><input type="date" id="at-${E(i.id)}" data-a="ate" value="${ate(i,d)}"></div>`+edit(i)+`<div class="vi-acoes"><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="volta">Voltar para decidir</button><button type="button" class="vi-btn vi-btn--sm vi-btn--fantasma tira" data-a="${abre[i.id]==='x'?'desc2':'confX'}" data-v="Tirada do Boletim">${abre[i.id]==='x'?'Confirmar descarte':'Descartar'}</button></div>`)+origem(i)};
+const cFeita=i=>{const d=D(i.id);return cab(i)+`<p class="porque">${d.s==='ajuste'?`<b>Pedido:</b> ${E(d.nota||'sem nota')}`:'Destino: '+rot(d)}</p>`+assin(d)+`<div class="vi-acoes"><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="volta">Voltar para decidir</button></div>`+(d.s==='aprovado'?origem(i):'')};
+const cFora=i=>{const d=D(i.id);return cab(i)+(d.s?`<p class="porque"><b>Motivo:</b> ${E(d.nota||'não informado')}</p>`+assin(d):'<p class="porque"><b>Saiu sozinha:</b> o evento passou e ninguém decidiu.</p>')+`<div class="vi-acoes"><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="volta">Trazer de volta para a análise</button></div>`};
+// ---- desenho: só troca o cartão que mudou, nunca o que está sendo digitado
+const lista=(el,arr,fn,vazio)=>{const vivos=new Set;let ant=null;arr.forEach((i,n)=>{const k=el.id+i.id;vivos.add(k);let c=el.querySelector(`[data-k0="${CSS.escape(k)}"]`);const h=fn(i,n,arr.length);
+ if(!c){c=document.createElement('article');c.dataset.k0=k;c.dataset.id=i.id}
+ c.className='vi-card c'+(/diocese de uberl/i.test(i.fonte||'')||i.perfil==='@diocesedeuberlandia'||i.destaque?' dio':'');
+ const f=c.contains(document.activeElement)&&/TEXTAREA|INPUT/.test(document.activeElement.tagName);
+ if(c._h!==h&&!f){c.innerHTML=h;c._h=h}
+ const alvo=ant?ant.nextSibling:el.firstChild;if(alvo!==c&&!f)el.insertBefore(c,alvo);ant=c});
+ [...el.children].forEach(c=>{if(!vivos.has(c.dataset.k0))c.remove()});
+ if(!arr.length)el.innerHTML=`<div class="vi-vazio">${ic('info')}<p>${vazio}</p></div>`};
+const ehIgreja=i=>i.origem==='site'&&i.tipo!=='musica';
+const F={todas:['Todas',()=>true],par:['Paróquias',i=>i.origem==='giro'],igr:['Igreja',ehIgreja],mus:['Músicas',i=>i.tipo==='musica'],av:['Avulsas',i=>i.origem==='manual']};
+const PR={sim:0,ressalva:1,opcional:2,nao:3};
+const pinta=()=>{const t=[...itens.values()],pen=t.filter(i=>!D(i.id).s&&!venceu(i)).sort((a,b)=>PR[a.rec]-PR[b.rec]||(a.eventoEm&&a.eventoEm>=hoje?a.eventoEm:'9').localeCompare(b.eventoEm&&b.eventoEm>=hoje?b.eventoEm:'9'));
+ $('nFila').textContent=pen.length;
+ $('filtros').innerHTML=Object.entries(F).map(([k,[n,f]])=>{const q=pen.filter(f).length;return q||k==='todas'?`<button type="button" data-f="${k}" aria-pressed="${filtro===k}">${n} <small>${q}</small></button>`:''}).join('');
+ lista($('lFila'),pen.filter(F[filtro][1]),cFila,'Tudo decidido. As próximas notícias chegam depois do giro das 7h e das 11h.');
+ const r=porOrdem(t.filter(i=>naRadio(i)&&ate(i,D(i.id))>=hoje)),m=r.filter(i=>D(i.id).radio==='materia'),g=r.filter(i=>D(i.id).radio!=='materia');
+ lista($('lMat'),m,cRad,'Nenhuma Matéria aprovada.');lista($('lGir'),g,cRad,'Nenhuma notícia no Giro.');
+ const nM=m.filter(noAr).length,nG=g.filter(noAr).length;$('nMat').textContent=nM;$('nGir').textContent=nG;$('nTot').textContent=nM+nG;
+ const rec=(a,b)=>D(b.id).em-D(a.id).em;
+ lista($('lFeitas'),t.filter(i=>D(i.id).s==='ajuste'||D(i.id).s==='aprovado'&&!(naRadio(i)&&ate(i,D(i.id))>=hoje)).sort((a,b)=>(D(b.id).s==='ajuste')-(D(a.id).s==='ajuste')||rec(a,b)).slice(0,60),cFeita,'Nada aqui por enquanto.');
+ lista($('lMus'),t.filter(i=>i.tipo==='musica'&&D(i.id).s!=='descartado').slice(0,30),i=>cab(i)+`<p class="porque">${E(i.resumo||'')}</p><p class="vi-meta">${D(i.id).s?'Já classificada.':'Está em Para decidir.'}</p>`,'Nenhuma notícia de música com data comprovada até agora. A busca é feita às segundas-feiras.');
+ lista($('lFora'),t.filter(i=>D(i.id).s==='descartado'||venceu(i)).sort((a,b)=>(D(b.id).em||0)-(D(a.id).em||0)).slice(0,60),cFora,'Nenhuma descartada.');
+ $('artistas').textContent=((conf.get('radar')||{}).artistas||[]).join(' · ')||'Lista ainda não carregada.';
+ const le=((conf.get('leituras')||{}).lista||[]).slice(0,8),fo=(conf.get('leituras')||{}).fontes||[];
+ $('lLeit').innerHTML=(fo.length?`<div class="vi-card c"><div class="cab"><h3>Sites da Igreja</h3></div><div class="vi-stack" style="--vi-stack:10px">${fo.map(f=>`<div class="linha"><span class="vi-selo ${f.ok?'bom':'vi-selo--vermelho'}">${f.ok?'Lida':'Falhou'}</span><span>${E(f.nome)}</span></div>`).join('')}</div></div>`:'')+le.map((g,n)=>`<div class="vi-card c" data-id="lt${n}"><div class="cab"><h3>${E(g.nome)}</h3></div><p class="porque">${g.total} notícias no relatório, ${g.entraram} no Escritório.</p>${g.nota?`<p class="porque">${E(g.nota)}</p>`:''}${g.naoLidos?det('lt'+n,'nl','eye','O que não deu para ler',`<p class="leg">${E(g.naoLidos)}</p>`):''}${g.anexos?det('lt'+n,'an','link-simple','Anexos do direct para abrir à mão',`<p class="leg">${E(g.anexos)}</p>`):''}</div>`).join('')||`<div class="vi-vazio">${ic('info')}<p>Nenhuma leitura ainda.</p></div>`};
+// ---- toques
+let tTx={};
+document.addEventListener('click',async e=>{const f=e.target.closest('[data-f]');if(f){filtro=f.dataset.f;return pinta()}
+ const b=e.target.closest('[data-a]'),c=b&&b.closest('[data-id]');if(!c||!db)return;const id=c.dataset.id,i=itens.get(id),a=b.dataset.a,d=D(id);if(!i)return;
+ const des=async(m,t)=>{delete abre[id];const antes=await marca(id,m);if(dec.get(id))toast(t,()=>{const v=antes?{...antes}:{s:''};marca(id,v)})};
+ if(a==='op'){const k=b.dataset.k,v=b.dataset.v;if(d.s==='aprovado')return marca(id,{[k]:v});const o=opc(i);rasc[id]={...o,[k]:k==='destinos'?(o.destinos.includes(v)?o.destinos.filter(x=>x!==v):[...o.destinos,v]):v};return pinta()}
+ if(a==='aprova'){const o=opc(i);if(!o.destinos.length)return aviso('Escolha para onde a notícia vai antes de aprovar.');aviso('');return des({s:'aprovado',...o,ini:hoje,ate:'',nota:'',oculto:false},'Aprovada: '+o.destinos.map(x=>DEST[x]).join(', '))}
+ if(a==='ajuste'||a==='desc'){abre[id]=a==='ajuste'?'aj':'de';pinta();return $('nt-'+id)?.focus()}
+ if(a==='fecha'){delete abre[id];return pinta()}
+ if(a==='confX'){abre[id]='x';return pinta()}
+ const nota=(b.dataset.v||c.querySelector('[data-nota]')?.value||'').trim();
+ if(a==='ajuste2'){document.activeElement.blur();return des({s:'ajuste',nota},'Ajuste pedido')}
+ if(a==='desc2'){document.activeElement.blur();return des({s:'descartado',nota},'Descartada')}
+ if(a==='volta')return des({s:'',nota:''},'Voltou para Para decidir');
+ if(a==='oculta')return marca(id,{oculto:!d.oculto});
+ if(a==='sobe'||a==='desce'){const l=[...c.parentNode.children].map(x=>x.dataset.id),n=l.indexOf(id),m=n+(a==='sobe'?-1:1);if(m<0||m>=l.length)return;[l[n],l[m]]=[l[m],l[n]];const outro=[...$(c.parentNode.id==='lMat'?'lGir':'lMat').querySelectorAll('[data-id]')].map(x=>x.dataset.id),v={ids:[...l,...outro],por:eu,em:Date.now()};conf.set('ordem',v);pinta();grava('config/ordem',v).catch(()=>{})}});
+document.addEventListener('input',e=>{const t=e.target,c=t.closest('[data-id]');if(!c||!db)return;const id=c.dataset.id;
+ if(t.dataset.a==='texto'){clearTimeout(tTx[id]);const v=t.value;tTx[id]=setTimeout(()=>marca(id,{texto:v}),900)}});
+document.addEventListener('change',e=>{const t=e.target,c=t.closest('[data-id]');if(c&&t.dataset.a==='ate'&&t.value)marca(c.dataset.id,{ate:t.value})});
+document.addEventListener('focusout',()=>setTimeout(pinta,1000));
+document.addEventListener('toggle',e=>{const c=e.target.closest?.('[data-id]');if(c&&e.target.dataset.d)abre[c.dataset.id+e.target.dataset.d]=e.target.open},true);
+$('fAvulsa').addEventListener('submit',async e=>{e.preventDefault();const t=$('avT').value.trim(),x=$('avX').value.trim(),f=$('avF').files[0];if(!db)return;if(!t&&!x)return aviso('Escreva o título ou cole o texto da pauta.');$('avB').disabled=true;aviso('');
+ try{let im='';if(f){if(!assets)throw{code:'envio de imagem indisponível'};im=(await assets.upload(f)).id}
+ const id='avulsa-'+Date.now();await grava('itens/'+id,{id,origem:'manual',tipo:'aviso',formato:'Pauta recebida',titulo:t||x.slice(0,90),legenda:x,imagem:im,paroquia:'Pauta avulsa',perfil:'',url:'',publicadoEm:hoje,vistoEm:hoje,eventoEm:'',rec:'sim',motivo:'Pauta trazida por '+nome(eu)+'.',radio:'giro',freq:'uma',texto:'',topicos:[],confirmar:[],aDesenvolver:true,por:eu,criadoEm:Date.now()});e.target.reset();toast('Pauta na fila',()=>marca(id,{s:'descartado',nota:'Desfeita'}))}
+ catch(er){aviso('Não consegui adicionar a pauta ('+(er.message||er.code||'erro')+').')}$('avB').disabled=false});
+// ---- início
+const inicia=async()=>{const tm=setTimeout(()=>aviso('Ainda não consegui abrir os dados. Confira a internet e se você entrou na sua conta do Claude.'),12000);
+ const user=await window.claude?.use('user');db=await window.claude?.use('db');assets=await window.claude?.use('assets');
+ if(!db){clearTimeout(tm);$('quem').textContent='';return aviso('Entre na sua conta do Claude para ver e decidir as notícias.')}
+ const dono=(await user?.isOwner())??false;podeEditar=dono||((await user?.canEdit())??false);uid=(await user?.id())||'';eu=dono?'jp':'gaby';
+ $('quem').textContent=podeEditar?nome(eu)+' · '+new Date().toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo',weekday:'long',day:'numeric',month:'long'}):'Sem permissão para decidir';
+ if(!podeEditar){clearTimeout(tm);db=null;return aviso('Este Escritório é só para quem decide as pautas. Peça ao Padre JP o acesso de Editor.')}
+ const ouve=(c,m)=>db.collection(c).onSnapshot(s=>{if(!s.metadata.fromCache)clearTimeout(tm);m.clear();s.docs.forEach(d=>m.set(d.id,d.data()));pinta()},e=>aviso('Perdi a conexão com os dados ('+e.code+'). Recarregue a página.'));
+ ouve('itens',itens);ouve('decisoes',dec);ouve('config',conf);setInterval(()=>{const h=dISO();if(h!==hoje){hoje=h;pinta()}},60000)};
+inicia();
+}
+</script>
+</body>
+</html>
