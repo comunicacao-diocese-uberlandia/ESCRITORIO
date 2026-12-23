@@ -31,7 +31,7 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FALHA ') + m); if (!c) proces
   p = await abre('escritorio.html', ini, 'dono');
   ok(await q('#lDias .dia') === 7, 'próximos 7 dias aparecem');
   for (const a of ['cal', 'festas', 'clero', 'par', 'arq']) { await p.click(`[data-ca=${a}]`); await p.waitForTimeout(60); const x = await p.locator('#consulta').innerText(); ok(await q('#cLista li') > 5 && !/undefined|NaN|\[object|null/.test(x), 'consulta: ' + a + ' (' + await p.locator('#cQtd').innerText() + ')'); }
-  await p.locator('[data-traz]').first().click(); await p.waitForTimeout(100); ok(await n('#nFila') === f0 + 1, 'trazer do arquivo põe na fila');
+  await p.locator('[data-traz]:not([disabled])').first().click(); await p.waitForTimeout(100); ok(await n('#nFila') === f0 + 1, 'trazer do arquivo põe na fila');
   await p.fill('#cBusca', 'imaculada'); await p.waitForTimeout(60); ok(await q('#cLista li') > 3, 'busca acha no arquivo'); ok(!/undefined|NaN|\[object/.test(await p.locator('#dias').innerText()), 'próximos dias sem erro de texto');
   let l = await abre('escritorio.html', ini, 'leitor'); ok(await l.locator('#lFila .c').count() === 0, 'quem não é editor não vê nem decide');
   bol.itens[0].ini = '2020-01-01';
