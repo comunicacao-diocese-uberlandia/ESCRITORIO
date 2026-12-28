@@ -59,3 +59,10 @@ input[type=file]::file-selector-button{margin-right:12px;padding:6px 16px;border
 html,:root[data-theme]{color-scheme:only light}
 .lida input{appearance:none;-webkit-appearance:none;flex:none;display:grid;place-items:center;width:26px;height:26px;border:2px solid var(--vi-primaria-900);border-radius:7px;background:#fff;cursor:pointer}
 .lida input:checked{background:var(--vi-primaria-900)}.lida input:checked::after{content:'';width:7px;height:13px;margin-top:-3px;border:solid #fff;border-width:0 2.5px 2.5px 0;rotate:45deg}
+/* Boletim: grupos por tema, paróquia ou data */
+.agr{display:flex;flex-wrap:wrap;gap:16px 32px}.ind{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 28px;margin-top:24px;border-top:1px solid var(--vi-linha)}
+.ind a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;border-bottom:1px solid var(--vi-linha);font-size:var(--vi-tam-sm);font-weight:var(--vi-peso-seminegrito);color:var(--vi-link)}.ind b{color:var(--vi-destaque-750);font-variant-numeric:tabular-nums}
+#corpo .gr{scroll-margin-top:16px}.gr>h2 small{font-size:.6em;font-weight:var(--vi-peso-seminegrito);color:var(--vi-destaque-750)}
+/* Uma notícia com a programação de várias paróquias */
+.cid h4{margin:6px 0 8px;font-size:var(--vi-tam-sm);font-weight:var(--vi-peso-seminegrito);color:var(--vi-destaque-750)}.cid ul,.gl{list-style:none;margin:0;padding:0}
+.cid li,.gl li{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--vi-linha)}.cid li>p,.gl li>p{flex:1;min-width:0}.cid b{font-weight:var(--vi-peso-seminegrito);color:var(--vi-titulo)}.cid .vi-btn,.gl .vi-btn{flex:none;padding-inline:10px}

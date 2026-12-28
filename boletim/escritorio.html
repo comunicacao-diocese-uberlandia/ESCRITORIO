@@ -1209,6 +1209,13 @@ input[type=file]::file-selector-button{margin-right:12px;padding:6px 16px;border
 html,:root[data-theme]{color-scheme:only light}
 .lida input{appearance:none;-webkit-appearance:none;flex:none;display:grid;place-items:center;width:26px;height:26px;border:2px solid var(--vi-primaria-900);border-radius:7px;background:#fff;cursor:pointer}
 .lida input:checked{background:var(--vi-primaria-900)}.lida input:checked::after{content:'';width:7px;height:13px;margin-top:-3px;border:solid #fff;border-width:0 2.5px 2.5px 0;rotate:45deg}
+/* Boletim: grupos por tema, paróquia ou data */
+.agr{display:flex;flex-wrap:wrap;gap:16px 32px}.ind{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 28px;margin-top:24px;border-top:1px solid var(--vi-linha)}
+.ind a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;border-bottom:1px solid var(--vi-linha);font-size:var(--vi-tam-sm);font-weight:var(--vi-peso-seminegrito);color:var(--vi-link)}.ind b{color:var(--vi-destaque-750);font-variant-numeric:tabular-nums}
+#corpo .gr{scroll-margin-top:16px}.gr>h2 small{font-size:.6em;font-weight:var(--vi-peso-seminegrito);color:var(--vi-destaque-750)}
+/* Uma notícia com a programação de várias paróquias */
+.cid h4{margin:6px 0 8px;font-size:var(--vi-tam-sm);font-weight:var(--vi-peso-seminegrito);color:var(--vi-destaque-750)}.cid ul,.gl{list-style:none;margin:0;padding:0}
+.cid li,.gl li{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--vi-linha)}.cid li>p,.gl li>p{flex:1;min-width:0}.cid b{font-weight:var(--vi-peso-seminegrito);color:var(--vi-titulo)}.cid .vi-btn,.gl .vi-btn{flex:none;padding-inline:10px}
 </style>
 </head>
 <body>
@@ -1287,6 +1294,14 @@ const cRad=(i,n,l)=>{const d=D(i.id);return cab(i)+(d.oculto?`<div class="vi-avi
 det(i.id,'ed','pencil-simple','Editar · '+rot(d),campo('Na rádio, como',chips(i.id,'radio',TIPO,d.radio))+campo('Repetir',chips(i.id,'freq',FREQ,d.freq))+`<div class="campo"><label for="at-${E(i.id)}">Fica no Boletim até</label><input type="date" id="at-${E(i.id)}" data-a="ate" value="${ate(i,d)}"></div>`+edit(i)+`<div class="vi-acoes"><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="volta">Voltar para decidir</button><button type="button" class="vi-btn vi-btn--sm vi-btn--fantasma tira" data-a="${abre[i.id]==='x'?'desc2':'confX'}" data-v="Tirada do Boletim">${abre[i.id]==='x'?'Confirmar descarte':'Descartar'}</button></div>`)+origem(i)};
 const cFeita=i=>{const d=D(i.id);return cab(i)+`<p class="porque">${d.s==='ajuste'?`<b>Pedido:</b> ${E(d.nota||'sem nota')}`:'Destino: '+rot(d)}</p>`+assin(d)+`<div class="vi-acoes"><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="volta">Voltar para decidir</button></div>`+(d.s==='aprovado'?origem(i):'')};
 const cFora=i=>{const d=D(i.id);return cab(i)+(d.s?`<p class="porque"><b>Motivo:</b> ${E(d.nota||'não informado')}</p>`+assin(d):'<p class="porque"><b>Saiu sozinha:</b> o evento passou e ninguém decidiu.</p>')+`<div class="vi-acoes"><button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-a="volta">Trazer de volta para a análise</button></div>`};
+// ---- várias paróquias com a mesma notícia viram um cartão só (mesma regra do sincronizar.js)
+const slug=t=>'tema-'+String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const lugar=p=>{const s=String(p||'').replace(/\s*-\s*MG$/,'').split(/,\s*/);return s.length>1?{nome:s.slice(0,-1).join(', '),cidade:s.at(-1)}:{nome:s[0],cidade:''}};
+const TM=()=>(conf.get('temas')||{}).lista||{};
+const fundir=l=>{const tm=TM(),ok=l.filter(i=>i.tc&&tm[i.tema]),n={};ok.forEach(i=>n[i.tema]=(n[i.tema]||0)+1);const o=[],v={};
+ l.forEach(i=>{const t=i.tema;if(!(i.tc&&tm[t]&&n[t]>1)||abre[slug(t)+'sep'])return o.push(i);if(v[t])return v[t].membros.push(i);o.push(v[t]={id:slug(t),grupo:t,tema:t,titulo:tm[t].titulo,abre:tm[t].abre,membros:[i]})});return o};
+const cGrupo=g=>{const ap=D(g.membros[0].id).s==='aprovado',c=abre[g.id];return `<div class="cab"><p class="vi-card-k vi-card-k--ouro">${g.membros.length} paróquias</p><h3>${E(g.titulo)}</h3></div><p class="porque"><span class="vi-selo">Uma notícia só, com a programação de cada paróquia</span></p><p class="fala">${E(g.abre)}</p><ul class="gl">${g.membros.map(i=>`<li><p class="leg"><b>${E(lugar(i.paroquia||i.fonte).nome)}</b>, ${E(lugar(i.paroquia||i.fonte).cidade)}: ${E(D(i.id).texto??i.tc)}</p><button type="button" class="vi-btn vi-btn--sm vi-btn--fantasma tira" data-g="um" data-m="${E(i.id)}" aria-label="Tirar ${E(i.paroquia)}">Tirar</button></li>`).join('')}</ul><div class="vi-acoes">${ap?'<button type="button" class="vi-btn vi-btn--sm vi-btn--cinza" data-g="volta">Voltar para decidir</button>':`<button type="button" class="vi-btn" data-g="aprova">${ic('check')}Aprovar todas</button><button type="button" class="vi-btn vi-btn--fantasma tira" data-g="${c==='de'?'desc':'conf'}">${c==='de'?'Confirmar: descartar todas':'Descartar todas'}</button>`}<button type="button" class="vi-btn vi-btn--sm vi-btn--fantasma" data-g="sep">Ver uma por uma</button></div>`};
+const ou=f=>(i,n,l)=>i.grupo?cGrupo(i):f(i,n,l);
 // ---- desenho: só troca o cartão que mudou, nunca o que está sendo digitado
 const lista=(el,arr,fn,vazio)=>{const vivos=new Set;let ant=null;arr.forEach((i,n)=>{const k=el.id+i.id;vivos.add(k);let c=el.querySelector(`[data-k0="${CSS.escape(k)}"]`);const h=fn(i,n,arr.length);
  if(!c){c=document.createElement('article');c.dataset.k0=k;c.dataset.id=i.id}
@@ -1300,12 +1315,12 @@ const ehIgreja=i=>i.origem==='site'&&i.tipo!=='musica';
 const F={todas:['Todas',()=>true],par:['Paróquias',i=>i.origem==='giro'],igr:['Igreja',ehIgreja],mus:['Músicas',i=>i.tipo==='musica'],av:['Avulsas',i=>i.origem==='manual']};
 const PR={sim:0,ressalva:1,opcional:2,nao:3};
 const pinta=()=>{const t=[...itens.values()],pen=t.filter(i=>!D(i.id).s&&!venceu(i)).sort((a,b)=>PR[a.rec]-PR[b.rec]||(a.eventoEm&&a.eventoEm>=hoje?a.eventoEm:'9').localeCompare(b.eventoEm&&b.eventoEm>=hoje?b.eventoEm:'9'));
- $('nFila').textContent=pen.length;pDias();
- $('filtros').innerHTML=Object.entries(F).map(([k,[n,f]])=>{const q=pen.filter(f).length;return q||k==='todas'?`<button type="button" data-f="${k}" aria-pressed="${filtro===k}">${n} <small>${q}</small></button>`:''}).join('');
- lista($('lFila'),pen.filter(F[filtro][1]),cFila,'Tudo decidido. As próximas notícias chegam depois do giro das 7h e das 11h.');
- const r=porOrdem(t.filter(i=>naRadio(i)&&ate(i,D(i.id))>=hoje)),m=r.filter(i=>D(i.id).radio==='materia'),g=r.filter(i=>D(i.id).radio!=='materia');
- lista($('lMat'),m,cRad,'Nenhuma Matéria aprovada.');lista($('lGir'),g,cRad,'Nenhuma notícia no Giro.');
- const nar=t.filter(noAr),na=nar.filter(auto).length,nM=nar.filter(i=>(D(i.id).s?D(i.id).radio:opc(i).radio)==='materia').length,nG=nar.length-nM;$('nAuto').textContent=na?`Outras ${na} vão para o Boletim sem a sua revisão. `:'';$('nMat').textContent=nM;$('nGir').textContent=nG;$('nTot').textContent=nM+nG;
+ $('nFila').textContent=fundir(pen).length;pDias();
+ $('filtros').innerHTML=Object.entries(F).map(([k,[n,f]])=>{const q=fundir(pen.filter(f)).length;return q||k==='todas'?`<button type="button" data-f="${k}" aria-pressed="${filtro===k}">${n} <small>${q}</small></button>`:''}).join('');
+ lista($('lFila'),fundir(pen.filter(F[filtro][1])),ou(cFila),'Tudo decidido. As próximas notícias chegam depois do giro das 7h e das 11h.');
+ const r=porOrdem(fundir(t.filter(i=>naRadio(i)&&ate(i,D(i.id))>=hoje))),eM=i=>(i.grupo?(TM()[i.grupo]||{}).radio:D(i.id).s?D(i.id).radio:opc(i).radio)==='materia',m=r.filter(eM),g=r.filter(i=>!eM(i));
+ lista($('lMat'),m,ou(cRad),'Nenhuma Matéria aprovada.');lista($('lGir'),g,ou(cRad),'Nenhuma notícia no Giro.');
+ const nar=fundir(t.filter(noAr)),na=nar.filter(i=>(i.membros||[i]).some(auto)).length,nM=nar.filter(eM).length,nG=nar.length-nM;$('nAuto').textContent=na?`Outras ${na} vão para o Boletim sem a sua revisão. `:'';$('nMat').textContent=nM;$('nGir').textContent=nG;$('nTot').textContent=nM+nG;
  const rec=(a,b)=>D(b.id).em-D(a.id).em;
  lista($('lFeitas'),t.filter(i=>D(i.id).s==='ajuste'||D(i.id).s==='aprovado'&&!(naRadio(i)&&ate(i,D(i.id))>=hoje)).sort((a,b)=>(D(b.id).s==='ajuste')-(D(a.id).s==='ajuste')||rec(a,b)).slice(0,60),cFeita,'Nada aqui por enquanto.');
  lista($('lMus'),t.filter(i=>i.tipo==='musica'&&D(i.id).s!=='descartado').slice(0,30),i=>cab(i)+`<p class="porque">${E(i.resumo||'')}</p><p class="vi-meta">${D(i.id).s?'Já classificada.':'Está em Para decidir.'}</p>`,'Nenhuma notícia de música com data comprovada até agora. A busca é feita às segundas-feiras.');
@@ -1358,6 +1373,10 @@ document.addEventListener('click',async e=>{const g=s=>e.target.closest(s);let b
 // ---- toques
 let tTx={};
 document.addEventListener('click',async e=>{const f=e.target.closest('[data-f]');if(f){filtro=f.dataset.f;return pinta()}
+ const gb=e.target.closest('[data-g]');if(gb&&db){const gid=gb.closest('[data-id]').dataset.id,k=gb.dataset.g,rad=!!gb.closest('#radio'),ms=[...itens.values()].filter(i=>i.tc&&i.tema&&slug(i.tema)===gid&&(rad?naRadio(i)&&ate(i,D(i.id))>=hoje:!D(i.id).s&&!venceu(i)));
+  if(k==='conf'){abre[gid]='de';return pinta()}if(k==='sep'){abre[gid+'sep']=1;return pinta()}
+  const al=k==='um'?ms.filter(i=>i.id===gb.dataset.m):ms,mu=i=>k==='aprova'?{s:'aprovado',...opc(i),ini:hoje,ate:'',nota:'',oculto:false}:k==='volta'?{s:'',nota:''}:{s:'descartado',nota:k==='um'?'Tirada da programação':'Descartada com o grupo'};delete abre[gid];
+  const an=al.map(i=>[i.id,dec.get(i.id)]);await Promise.all(al.map(i=>marca(i.id,mu(i))));return toast(k==='aprova'?`Aprovadas: ${al.length} paróquias`:k==='volta'?'Voltou para Para decidir':k==='um'?'Tirada da programação':'Descartadas',()=>an.forEach(([id,v])=>marca(id,v?{...v}:{s:''})))}
  const b=e.target.closest('[data-a]'),c=b&&b.closest('[data-id]');if(!c||!db)return;const id=c.dataset.id,i=itens.get(id),a=b.dataset.a,d=D(id);if(!i)return;
  const des=async(m,t)=>{delete abre[id];const antes=await marca(id,m);if(dec.get(id))toast(t,()=>{const v=antes?{...antes}:{s:''};marca(id,v)})};
  if(a==='op'){const k=b.dataset.k,v=b.dataset.v;if(d.s==='aprovado')return marca(id,{[k]:v});const o=opc(i);rasc[id]={...o,[k]:k==='destinos'?(o.destinos.includes(v)?o.destinos.filter(x=>x!==v):[...o.destinos,v]):v};return pinta()}

@@ -15,18 +15,19 @@ for (const f of fontes) {
     if (!t) { semTexto.push(n.id + ' ' + n.titulo); continue; }
     const d = Object.assign({}, n, t, { eventoEm: t.ev || n.eventoEm || '', confirmar: t.confirmar || [], topicos: t.topicos || [], repost: !!t.repost, criadoEm: Date.now() });
     delete d.ev; delete d.aConfirmar;
+    d.texto = d.texto || ''; const curtas = [d.tc, ...Object.values(d.extra || {}).map(x => x.t)].filter(Boolean).join(' ');
     const e = m => erros.push(d.id + ': ' + m);
     if (!['sim', 'ressalva', 'opcional', 'nao'].includes(d.rec)) e('rec inválida');
     if (!['materia', 'giro'].includes(d.radio)) e('radio inválido');
     if (!['todo', 'alt', 'uma'].includes(d.freq)) e('freq inválida');
-    if (/\b(hoje|amanh[ãa]|ontem)\b/i.test(d.texto)) e('texto usa hoje/amanhã/ontem');
-    if (/A CONFIRMAR|não diz/i.test(d.texto + d.titulo)) e('pendência dentro do texto');
-    if (/\(?\d{2}\)?\s?9?\d{4}[-\s]?\d{4}/.test(d.texto + d.topicos.join(' '))) e('telefone no texto');
+    if (/\b(hoje|amanh[ãa]|ontem)\b/i.test(d.texto + ' ' + curtas)) e('texto usa hoje/amanhã/ontem');
+    if (/A CONFIRMAR|não diz/i.test(d.texto + d.titulo + curtas)) e('pendência dentro do texto');
+    if (/\(?\d{2}\)?\s?9?\d{4}[-\s]?\d{4}/.test(d.texto + d.topicos.join(' ') + ' ' + curtas)) e('telefone no texto');
     if (n.aConfirmar && !d.confirmar.length) e('o relatório tem [A CONFIRMAR], mas "confirmar" está vazio');
     // Todo número do texto (hora, dia, valor, endereço) precisa existir no relatório.
     const base = [n.titulo, n.eventoTxt, n.legenda, n.textoImagem, n.resumo].join(' ');
     const nums = new Set((base.match(/\d+/g) || []).map(Number));
-    for (const x of new Set((d.texto + ' ' + d.topicos.join(' ')).match(/\d+/g) || [])) if (!nums.has(Number(x))) avisos.push(d.id + ': número ' + x + ' não está no relatório');
+    for (const x of new Set((d.texto + ' ' + curtas + ' ' + d.topicos.join(' ')).match(/\d+/g) || [])) if (!nums.has(Number(x))) avisos.push(d.id + ': número ' + x + ' não está no relatório');
     if (d.origem === 'giro' && d.texto) { const chave = limpa(d.paroquia).replace(/paroquia|santuario|catedral|nossa senhora|sao |santa /g, '').split(/[ ,]+/).filter(w => w.length > 3).slice(0, 4); if (chave.length && !chave.some(w => limpa(d.texto).includes(w))) avisos.push(d.id + ': o texto não cita a paróquia'); }
     if (erros.some(x => x.startsWith(d.id + ':'))) continue;
     const arq = path.resolve(pasta, d.id + '.json'); fs.writeFileSync(arq, JSON.stringify(d));
