@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T17:51:32.519Z",
+ "gerado": "2027-01-01T18:07:21.342Z",
  "janelaDias": 7,
  "fontes": [
   {
@@ -30,9 +30,9 @@
    "nome": "Site da Diocese de Uberlândia",
    "url": "https://diocesedeuberlandia.org.br/blog/",
    "feed": "https://diocesedeuberlandia.org.br/feed/",
-   "estado": "falha",
+   "estado": "ok",
    "n": 0,
-   "erro": "fetch failed"
+   "erro": ""
   },
   {
    "nome": "ACI Digital",
@@ -68,6 +68,167 @@
   }
  ],
  "noticias": [
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Moçambique. Reitor da UCM condena massacre de Manlia e solidariza-se com vítimas",
+   "url": "https://www.vaticannews.va/pt/africa/news/2027-01/mocambique-ucm-terrorismo-deslocados-internos-solidariedade.html",
+   "iso": "2027-01-01",
+   "resumo": "O ataque armado de 20 de dezembro contra a comunidade cristã de Manlia, na Paróquia São João de Brito, no distrito de Nipepe, província de Niassa, resultou na morte de mais de 30 homens por decapitação, segundo dados avançados pela Igreja Católica em Moçambique e posteriormente c"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Portugal. Taizé: Porto abre as portas aos jovens da Europa",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2027-01/igreja-portugal-taize-jovens-ecumenismo-paz-solidariedade.html",
+   "iso": "2027-01-01",
+   "resumo": "A cidade portuguesa vai acolher o 50º Encontro Europeu de Jovens de Taizé no final de 2027. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Começo trágico de ano em Gaza: 14 mortos em ataques israelenses",
+   "url": "https://www.vaticannews.va/pt/mundo/news/2027-01/gaza-israel-criancas-guerra-tregua-ajudas-direitos-humanos.html",
+   "iso": "2027-01-01",
+   "resumo": "Os ataques que violam a trégua continuam na Faixa de Gaza. Na Cidade de Gaza, sete membros de uma mesma família foram mortos, incluindo duas crianças Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Terra Santa, Pizzaballa: nenhuma violência pode apagar a dignidade humana",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2027-01/pizzaballa-terra-santa-violencias-paz-cristaos.html",
+   "iso": "2027-01-01",
+   "resumo": "O Patriarca Latino de Jerusalém, na homilia proferida esta sexta-feira por ocasião da solenidade de Santa Maria, Mãe de Deus, reflete sobre os sofrimentos na escuridão dos conflitos. Na Terra Santa — observa o purpurado — “sabemos que é possível pôr fim a uma guerra sem ter super"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Papa no Angelus: a paz já existe e é dom de Deus",
+   "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-angelus-1-janeiro-2027-a-paz-ja-existe-e-e-dom-de-deus.html",
+   "iso": "2027-01-01",
+   "resumo": "No primeiro Angelus de 2027, o Santo Padre convidou os fiéis a olharem uns para os outros com delicadeza e respeito e a caminharem juntos na concórdia. A partir do mistério de Maria, Virgem e Mãe, ressaltou a força da fé diante daquilo que humanamente parece impossível. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Moçambique: Papa pede proteção aos cristãos e respeito à liberdade religiosa",
+   "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-apelo-angelus-mocambique-paz-1-janeiro-2027.html",
+   "iso": "2027-01-01",
+   "resumo": "Ao final do Angelus deste primeiro dia de janeiro, Leão XIV manifestou profunda dor pelos ataques contra as comunidades cristãs no norte de Moçambique e pediu às autoridades que garantam os direitos fundamentais da população. No 60ª Dia Mundial da Paz, o Pontífice também agradece"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Leão XIV: “Bem-vindos ao ano da graça do Senhor”",
+   "url": "https://www.vaticannews.va/pt/papa/news/2027-01/papa-leao-xiv-missa-santa-mae-de-deus-1-janeiro-2027.html",
+   "iso": "2027-01-01",
+   "resumo": "Na Solenidade de Maria Santíssima, Mãe de Deus, e no LX Dia Mundial da Paz, o Papa convidou os fiéis a iniciar o novo ano com a santidade da fé e a concretude das boas obras. Diante de um mundo sedento de justiça, liberdade e paz, o Pontífice recordou que dos escombros pode surgi"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Evangelho de 1º de janeiro",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2027-01/evangelho-01-dezembro-2026-dom-mario-spaki.html",
+   "iso": "2027-01-01",
+   "resumo": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Lucas 2,16-21 Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Curiosidades sobre a Igreja Católica: Guarda Suíça - o menor exército do mundo",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2027-01/curiosidades-igreja-catolica-guarda-suica-menor-exercito.html",
+   "iso": "2027-01-01",
+   "resumo": "Atualmente a Guarda Suíça é composta por 05 oficiais, 26 sargentos e cabos e 78 soldados, podendo o efetivo total chegar a 135 soldados. Leia tudo"
+  },
+  {
+   "fonte": "Vatican News (português)",
+   "titulo": "Desarmar o coração e a tecnologia para servir à paz",
+   "url": "https://www.vaticannews.va/pt/igreja/news/2027-01/desarmar-coracao-tecnologia-para-servir-paz.html",
+   "iso": "2027-01-01",
+   "resumo": "É para iluminar essa questão decisiva do nosso tempo que o Papa Leão XIV nos oferece sua Mensagem para o 60º Dia Mundial da Paz, com o tema: “Desarmar a tecnologia, servir a paz. Leia tudo"
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Papa reza por comunidades cristãs vítimas da violência em Moçambique",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-reza-por-comunidades-cristas-vitimas-da-violencia-em-mocambique/",
+   "iso": "2027-01-01",
+   "resumo": "Dezenas de cristãos foram mortos em ataques no norte de Moçambique; Papa rezou pelas vítimas e pediu garantia dos direitos fundamentais da população Continue lendo → O post Papa reza por comunidades cristãs vítimas da violência em Moçambique apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "A paz já existe e é dom de Deus, frisa Papa no Angelus",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/a-paz-ja-existe-e-e-dom-de-deus-frisa-papa-no-angelus/",
+   "iso": "2027-01-01",
+   "resumo": "No primeiro Angelus de 2027, Leão XIV se concentrou no dom da paz, oferecida por Deus sem medida, por pura e infinita caridade Continue lendo → O post A paz já existe e é dom de Deus, frisa Papa no Angelus apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
+   "titulo": "Papa: começar o novo ano com a santidade da fé e boas obras",
+   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-comecar-o-novo-ano-com-a-santidade-da-fe-e-boas-obras/",
+   "iso": "2027-01-01",
+   "resumo": "Leão XIV presidiu a Solenidade de Maria Santíssima, Mãe de Deus, e Dia Mundial da Paz celebrados neste 1º de janeiro Continue lendo → O post Papa: começar o novo ano com a santidade da fé e boas obras apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "2027: Bispo de Santarém espera «solução» para dificuldades de manutenção dos cuidados continuados nas instituições sociais",
+   "url": "https://agencia.ecclesia.pt/portal/2027-bispo-de-santarem-espera-solucao-para-dificuldades-de-manutencao-dos-cuidados-continuados-nas-instituicoes-sociais/",
+   "iso": "2027-01-01",
+   "resumo": "D. José Traquina partilhou desejos para o novo ano, na Missa que celebrou no primeiro dia do ano Santarém, 01 jan 2027 (Ecclesia) – O bispo de Santarém manifestou hoje, naquela cidade, o desejo de que em 2027 se alcance uma “solução” para as dificuldades sentidas pelas instituiçõ"
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Dia Mundial da Paz: Bispo de Viseu evoca «povos inteiros perseguidos e deslocados, que fogem da guerra»",
+   "url": "https://agencia.ecclesia.pt/portal/dia-mundial-da-paz-bispo-de-viseu-evoca-povos-inteiros-perseguidos-e-deslocados-que-fogem-da-guerra/",
+   "iso": "2027-01-01",
+   "resumo": "«Rezemos pelo nosso mundo envolvido em trevas que destroem a convivência humana pacífica entre os povos, minam as relações fraternas entre famílias e pessoas», pediu Viseu, 01 jan 2027 (Ecclesia) – O bispo de Viseu lembrou hoje as populações afetadas pelos conflitos armados, na M"
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Dia Mundial da Paz: Patriarca de Lisboa alerta para as dificuldades que o «elevado custo de vida» traz aos «lares portugueses»",
+   "url": "https://agencia.ecclesia.pt/portal/dia-mundial-da-paz-patriarca-de-lisboa-alerta-para-as-dificuldades-que-o-elevado-custo-de-vida-traz-aos-lares-portugueses/",
+   "iso": "2027-01-01",
+   "resumo": "«Esta realidade deve interpelar-nos a todos e levar-nos neste início de ano a uma reflexão profunda sobre o Portugal que estamos a construir», referiu Lisboa, 01 jan 2027 (Ecclesia) – O patriarca de Lisboa, D. Rui Valério, alertou hoje para o impacto do elevado custo de vida nas "
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Lisboa: D. Rui Valério assegura «proximidade» aos familiares das vítimas e aos deslocados dos ataques contra cristãos em Moçambique",
+   "url": "https://agencia.ecclesia.pt/portal/lisboa-d-rui-valerio-assegura-oracao-e-proximidade-aos-familiares-das-vitimas-e-aos-deslocados-dos-ataques-contra-cristaos-em-mocambique/",
+   "iso": "2027-01-01",
+   "resumo": "Patriarca lembrou também outros povos «que continuam a sofrer as consequências devastadoras da guerra» Lisboa, 01 jan 2027 (Ecclesia) – O patriarca de Lisboa manifestou hoje, na Portela, “solidariedade para com os cristãos perseguidos no mundo inteiro”, evocando com “particular d"
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Lisboa: Patriarca recorda «as vidas que tão tragicamente se têm perdido nas estradas portuguesas» na quadra festiva",
+   "url": "https://agencia.ecclesia.pt/portal/lisboa-patriarca-recorda-as-vidas-que-tao-tragicamente-se-tem-perdido-nas-estradas-portuguesas-na-quadra-festiva/",
+   "iso": "2027-01-01",
+   "resumo": "«Respeitar os limites de velocidade e as demais regras de trânsito» são «deveres de civismo e de responsabilidade moral», sublinhou Lisboa, 01 jan 2027 (Ecclesia) – O patriarca de Lisboa evocou hoje as pessoas que morreram nas estradas portuguesas na quadra festiva do Natal e Ano"
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Braga: Faleceu o padre Tobias Silva, aos 100 anos",
+   "url": "https://agencia.ecclesia.pt/portal/braga-faleceu-o-padre-tobias-silva-aos-100-anos/",
+   "iso": "2027-01-01",
+   "resumo": "Braga, 01 jan 2027 (Ecclesia) – O padre Tobias Silva faleceu esta quinta-feira, aos 100 anos, informou hoje a Arquidiocese de Braga “com pesar”. “Damos graças a Deus pela sua vida, pelo seu longo ministério sacerdotal e pelo testemunho de fidelidade ao Evangelho”, pode ler-se na "
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Vaticano: Papa pede que o novo ano seja marcado pela renovação da vida",
+   "url": "https://agencia.ecclesia.pt/portal/vaticano-papa-pede-que-o-novo-ano-seja-marcado-pela-renovacao-da-vida/",
+   "iso": "2027-01-01",
+   "resumo": "«Depois de termos encontrado Jesus no mistério do Natal, podemos testemunhar, nos lugares do nosso quotidiano, que nele começou uma história nova» – Leão XIV Cidade do Vaticano, 01 jan 2027 (Ecclesia) – O Papa afirmou hoje no Vaticano que a transformação pessoal dos cristãos most"
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Dia Mundial da Paz: Leão XIV agradece memória das guerras «esquecidas»",
+   "url": "https://agencia.ecclesia.pt/portal/dia-mundial-da-paz-leao-xiv-agradece-memoria-das-guerras-esquecidas/",
+   "iso": "2027-01-01",
+   "resumo": "Papa valoriza trabalho dos diplomatas e confia mensagem sobre desarmamento da tecnologia Cidade do Vaticano, 01 jan 2027 (Ecclesia) – O Papa saudou hoje no Vaticano a mobilização cívica pelas vítimas de conflitos ignorados e o trabalho negocial dos diplomatas, no 60.º Dia Mundial"
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Vaticano: Leão XIV condena ataques contra cristãos no norte de Moçambique",
+   "url": "https://agencia.ecclesia.pt/portal/vaticano-leao-xiv-condena-ataques-contra-cristaos-no-norte-de-mocambique/",
+   "iso": "2027-01-01",
+   "resumo": "Papa manifesta «profunda dor» pelas dezenas de mortos nos ataques e apelou à libertação das pessoas sequestradas Cidade do Vaticano, 01 jan 2027 (Ecclesia) – O Papa condenou hoje, no Vaticano, os ataques contra cristãos no norte de Moçambique, que várias mortes, e apelou à libert"
+  },
+  {
+   "fonte": "Agência Ecclesia",
+   "titulo": "Moçambique: Bispos reforçam condenação aos «crimes hediondos» contra cristãos no norte do país e pedem o «fim imediato desta guerra»",
+   "url": "https://agencia.ecclesia.pt/portal/mocambique-bispos-reforcam-condenacao-aos-crimes-hediondos-contra-cristaos-no-norte-do-pais-e-pedem-o-fim-imediato-desta-guerra/",
+   "iso": "2027-01-01",
+   "resumo": "Os mandantes e os autores destes ataques «não fugirão ao juízo de Deus e ao juízo da história», afirmam Maputo, 01 jan 2027 (Ecclesia) – Os bispos da Conferência Episcopal de Moçambique reforçaram, esta quinta-feira, a condenação aos ataques contra cristãos ocorridos no norte do "
+  },
   {
    "fonte": "Vatican News (português)",
    "titulo": "Papa Leão no Te Deum: diante do mundo atraído pelo poder, aprender a lógica de Deus",
@@ -196,6 +357,13 @@
   },
   {
    "fonte": "Canção Nova Notícias",
+   "titulo": "Avalanche deixa dezenas de mortos e desaparecidos na Índia",
+   "url": "https://noticias.cancaonova.com/mundo/avalanche-deixa-dezenas-de-mortos-e-desaparecidos-na-india/",
+   "iso": "2026-12-31",
+   "resumo": "Pelo menos 65 pessoas morreram soterradas em avalanche que atingiu aldeia isolada no Himalaia e que só foi reportada nesta quinta-feira, 31 Continue lendo → O post Avalanche deixa dezenas de mortos e desaparecidos na Índia apareceu primeiro em Notícias ."
+  },
+  {
+   "fonte": "Canção Nova Notícias",
    "titulo": "Aprender com Nossa Senhora a agradecer e louvar a Deus, exorta Papa",
    "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/aprender-com-nossa-senhora-a-agradecer-e-louvar-a-deus-exorta-papa/",
    "iso": "2026-12-31",
@@ -256,55 +424,6 @@
    "url": "https://pt.aleteia.org/2026/12/31/comunicacao-cancer-projecao-internacional-2026-para-leao-xiv/",
    "iso": "2026-12-31",
    "resumo": "Entre os confrontos diplomáticos com Donald Trump, sua notável posição sobre a inteligência artificial, a modernização das comunicações do Vaticano e sua difícil experiência com a doença… esta é uma revisão do ano em que Leão XIV deixou uma marca indelével. O primeiro ano complet"
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Vaticano: Leão XIV evocou acontecimentos do ano que termina e exortou a um «compromisso ao serviço da educação»",
-   "url": "https://agencia.ecclesia.pt/portal/vaticano-leao-xiv-evocou-acontecimentos-do-ano-que-termina-e-exortou-a-um-compromisso-ao-servico-da-educacao/",
-   "iso": "2026-12-31",
-   "resumo": "Papa visitou o presépio instalado na Praça de São Pedro, após a celebração na Basílica Vaticana Cidade do Vaticano, 31 dez 2026 (Ecclesia) – O Papa presidiu hoje às Primeiras Vésperas da Solenidade de Maria Santíssima, Mãe de Deus, e à celebração ação de graças pelo ano civil que"
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Madeira: «Vivemos numa Ilha abençoada», afirmou o bispo do Funchal na celebração de final do ano",
-   "url": "https://agencia.ecclesia.pt/portal/madeira-vivemos-numa-ilha-abencoada-afirmou-o-bispo-do-funchal-na-celebracao-de-final-do-ano/",
-   "iso": "2026-12-31",
-   "resumo": "D. Nuno Brás agradeceu as «bênçãos» de Deus ao longo de 2026 e lembrou «o drama da Ucrânia, de Gaza, de Moçambique, da Somália e de tantas outras regiões do mundo» Funchal, 31 dez 2026 (Ecclesia) – O bispo deo Funchal presidiu hoje ao “Te Deum” de final de ano, na Sé do Funchal, "
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Dia Mundial da Paz: Arcebispo de Évora aponta a uma «tarefa quotidiana» que exige «desarmar primeiro os corações»",
-   "url": "https://agencia.ecclesia.pt/portal/dia-mundial-da-paz-arcebispo-de-evora-aponta-a-uma-tarefa-quotidiana-que-exige-desarmar-primeiro-os-coracoes/",
-   "iso": "2026-12-31",
-   "resumo": "«2027 abre as portas a um marco histórico para a nossa região: Évora, Capital Europeia da Cultura», lembrou D. Francisco Senra Coelho Évora, 01 jan 2027 (Ecclesia) – O arcebispo de Évora afirma na Mensagem de Ano Novo que o ano 2027 vai ser uma oportunidade para mostrar o “vasto "
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Taizé: Irmão João Pedro é natural do Porto e diz que é uma «enorme alegria» levar comunidade às suas origens",
-   "url": "https://agencia.ecclesia.pt/portal/taize-irmao-joao-pedro-e-natural-do-porto-e-diz-que-e-uma-enorme-alegria-levar-comunidade-as-suas-origens/",
-   "iso": "2026-12-31",
-   "resumo": "Tinha 15 anos quando visitou a colina pela primeira vez, foi voluntário durante a pandemia e é consagrado há dois anos Carlos Borges, enviado especial da Agência ECCLESIA a Lódz Lódz, Polónia, 30 dez 2026 (Ecclesia) – O irmão João Pedro, consagrado na Comunidade de Taizé há dois "
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Taizé: Departamento Nacional da Pastoral Juvenil convoca dioceses para o Encontro Europeu, no Porto",
-   "url": "https://agencia.ecclesia.pt/portal/taize-departamento-nacional-da-pastoral-juvenil-convoca-dioceses-para-o-encontro-europeu-no-porto/",
-   "iso": "2026-12-31",
-   "resumo": "Padre Filipe Diniz, assistente nacional, sublinhou a importância da oração pela paz perto de um país em guerra, a Ucrânia Carlos Borges, enviado especial da Agência ECCLESIA a Lódz Lódz, Polónia, 30 dez 2026 (Ecclesia) – O assistente do Departamento Nacional da Pastoral Juvenil ("
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "LUSOFONIAS – Paz, com a inspiração da Mãe",
-   "url": "https://agencia.ecclesia.pt/portal/lusofonias-paz-com-a-inspiracao-da-mae/",
-   "iso": "2026-12-31",
-   "resumo": "Tony Neves, em Roma O Ano Novo inicia com a proteção especial de Santa Maria Mãe de Deus e, desde há muito, o primeiro de Janeiro é o Dia Mundial da Paz. Assim, juntando as peças, olhamos para Maria como Rainha da Paz. Estamos bem. A maioria dos documentos dos Papas terminam com "
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Guerra: Professor da Academia Militar valoriza papel do Vaticano na defesa do direito internacional humanitário",
-   "url": "https://agencia.ecclesia.pt/portal/guerra-professor-da-academia-militar-valoriza-papel-do-vaticano-na-defesa-do-direito-internacional-humanitario/",
-   "iso": "2026-12-31",
-   "resumo": "«Num mundo em que se defende o multilateralismo, a palavra do Santo Padre deve ser ouvida», afirmou José Fontes Lisboa, 31 dez 2026 (Ecclesia) – José Fontes, professor catedrático da Academia Militar, valorizou o papel do Vaticano na defesa da dignidade da pessoa humana e do dire"
   },
   {
    "fonte": "Vatican News (português)",
@@ -475,20 +594,6 @@
    "resumo": "Bispo emérito de San Cristóbal de Las Casas, o cardeal é lembrado por seu serviço à Igreja e pela proximidade com os povos indígenas Continue lendo → O post Morre o cardeal mexicano Felipe Arizmendi Esquivel apareceu primeiro em Notícias ."
   },
   {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Papa faz apelo a EUA e Cuba: “diálogo é mais urgente do que nunca”",
-   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-faz-apelo-a-eua-e-cuba-dialogo-e-mais-urgente-do-que-nunca/",
-   "iso": "2026-12-30",
-   "resumo": "Leão XIV expressou sua preocupação com tensão entre os países após ataque militar dos Estados Unidos a porto em Havana na segunda-feira, 28 Continue lendo → O post Papa faz apelo a EUA e Cuba: “diálogo é mais urgente do que nunca” apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Papa agradece sacerdotes: que Deus os sustente nos desafios da missão",
-   "url": "https://noticias.cancaonova.com/especiais/pontificado/leao-xiv/papa-agradece-sacerdotes-que-deus-os-sustente-nos-desafios-da-missao/",
-   "iso": "2026-12-30",
-   "resumo": "Na última Audiência Geral de 2026, Leão XIV refletiu sobre a identidade, a missão e a espiritualidade dos sacerdotes, destacando a importância do serviço Continue lendo → O post Papa agradece sacerdotes: que Deus os sustente nos desafios da missão apareceu primeiro em Notícias ."
-  },
-  {
    "fonte": "Aleteia (português)",
    "titulo": "“A leitura por prazer faz bem para a saúde do cérebro”. Os papas e paixão pelos livros",
    "url": "https://pt.aleteia.org/2026/12/30/ciencia-respalda-papas-recentes-sobre-a-leitura-de-livros/",
@@ -508,27 +613,6 @@
    "url": "https://pt.aleteia.org/2026/12/30/bem-existe-um-cachorro-no-vaticano-mas/",
    "iso": "2026-12-30",
    "resumo": "Não, “Max” não é o cachorro do Papa Leão XIV, esclareceu a Sala de Imprensa da Santa Sé quando contatada pela I.MEDIA em 28 de dezembro de 2026. No domingo, a imprensa italiana havia noticiado a presença de um Chow Chow branco no Vaticano, ao lado das freiras que acompanham o Pap"
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Taizé: Prior vê no Porto «cidade aberta» num mundo que volta a erguer muros",
-   "url": "https://agencia.ecclesia.pt/portal/taize-prior-ve-no-porto-cidade-aberta-num-mundo-que-volta-a-erguer-muros/",
-   "iso": "2026-12-30",
-   "resumo": "Irmão Matthew recorda à Agência ECCLESIA hospitalidade vivida aos 19 anos na Praça da Batalha Carlos Borges, enviado especial da Agência ECCLESIA a Lódz Lódz, Polónia, 30 dez 2026 (Ecclesia) – O prior de Taizé afirmou hoje que o 50.º Encontro Europeu no Porto, no final de 2027, p"
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Taizé: Irmão David celebra «sonho» dos jovens que leva Encontro Europeu ao Porto",
-   "url": "https://agencia.ecclesia.pt/portal/taize-irmao-david-celebra-sonho-dos-jovens-que-leva-encontro-europeu-ao-porto/",
-   "iso": "2026-12-30",
-   "resumo": "Monge português da comunidade ecuménica destaca traço de hospitalidade que une a Polónia e Portugal Carlos Borges, enviado especial da Agência ECCLESIA a Lódz Lódz, Polónia, 30 dez 2026 (Ecclesia) – O irmão David, monge português da Comunidade Ecuménica de Taizé, afirmou que a es"
-  },
-  {
-   "fonte": "Agência Ecclesia",
-   "titulo": "Taizé: Bispo do Porto promete uma das edições «mais belas» e «mais espirituais» do Encontro Europeu de Jovens",
-   "url": "https://agencia.ecclesia.pt/portal/taize-bispo-do-porto-promete-uma-das-edicoes-mais-belas-e-mais-espirituais-do-encontro-europeu-de-jovens/",
-   "iso": "2026-12-30",
-   "resumo": "D. Manuel Linda pede colaboração das 21 dioceses de Portugal para iniciativa que vai decorrer no final de 2027 Carlos Borges, enviado especial da Agência ECCLESIA a Lódz Lódz, Polónia, 30 dez 2026 (Ecclesia) – O bispo do Porto afirmou hoje em Lódz que a diocese vai trabalhar para"
   },
   {
    "fonte": "Vatican News (português)",
@@ -580,41 +664,6 @@
    "resumo": "No norte do país, a violência jihadista se espalha, continuando a provocar o deslocamento de populações e a fragilizar as comunidades cristãs. Após o ataque a Nipepe, dom Inácio Saúre, arcebispo de Nampula, denuncia as \"perseguições agora evidentes contra os cristãos\". Junto com "
   },
   {
-   "fonte": "Vatican News (português)",
-   "titulo": "Líbano, ataque israelense em Nabi Sheet. Vítimas na periferia de Beirute",
-   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/libano-ataque-israelense-escalada-aoun-forcas-defesa-israel-idf.html",
-   "iso": "2026-12-29",
-   "resumo": "O ataque ocorreu após uma ordem de evacuação emitida pelas Forças de Defesa de Israel (IDF) no Vale do Bekaa, a primeira desde setembro passado. O presidente Aoun: acordos foram violados, há risco de escalada. O balanço dos ataques aéreos nos quais também foi morto um comandante "
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Morre o cardeal Julián Herranz. O pesar do Papa Leão",
-   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/morte-cardeal-julian-herranz-exequias.html",
-   "iso": "2026-12-29",
-   "resumo": "Presidente emérito do Pontifício Conselho para os Textos Legislativos, foi criado cardeal por São João Paulo II no Consistório de 21 de outubro de 2003. O funeral será amanhã, quarta-feira, 30 de dezembro, às 16h, presidido pelo Papa Leão XIV no Altar da Cátedra da Basílica de Sã"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Cooperação missionária entre Brasil e Irlanda pode aumentar em 2027",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/cooperacao.html",
-   "iso": "2026-12-29",
-   "resumo": "Moderador-geral da Comunidade Católica Nova Aliança celebra o Natal com brasileiros na Irlanda e estuda a possibilidade de uma missão no país. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Max, um filhote de Chow Chow acolhido na família pontifícia",
-   "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/max-um-filhote-de-chow-chow-acolhido-na-familia-pontificia.html",
-   "iso": "2026-12-29",
-   "resumo": "Presente de um doador anônimo destinado ao Papa Leão XIV, Max, um Chow Chow de seis meses, foi confiado aos cuidados de toda a família pontifícia. O Vatican News esclarece as circunstâncias de sua chegada e publica fotografias autênticas do filhote. Leia tudo"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Evangelho de 29 de dezembro",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/evangelho-de-29-dezembro-2026-dom-mario-spaki.html",
-   "iso": "2026-12-29",
-   "resumo": "Dom Mário Spaki, bispo de Paranavaí, comenta o Evangelho de Lucas 2,22-35 Leia tudo"
-  },
-  {
    "fonte": "CNBB Nacional",
    "titulo": "Mensagem do Papa Leão XIV para o Dia Mundial da Paz: que a política desarme a tecnologia para servir à paz",
    "url": "https://www.cnbb.org.br/mensagem-do-papa-leao-xiv-para-o-dia-mundial-da-paz-que-a-politica-desarme-a-tecnologia-para-servir-a-paz/",
@@ -634,20 +683,6 @@
    "url": "https://www.cnbb.org.br/formacao-ecumenica-e-promocao-da-unidade-crista-marcam-a-atuacao-da-comissao-para-o-ecumenismo-em-2026/",
    "iso": "2026-12-29",
    "resumo": "Ao longo de 2026, a Comissão Episcopal para o Ecumenismo e o Diálogo Inter-Religioso da Conferência Nacional dos Bispos do Brasil (CNBB) promoveu iniciativas voltadas à formação, à convivência fraterna e ao fortalecimento da unidade dos cristãos. Entre os destaques do ano estiver"
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Salário mínimo tem reajuste de R$ 122 a partir de janeiro de 2027",
-   "url": "https://noticias.cancaonova.com/brasil/salario-minimo-tem-reajuste-de-r-122-a-partir-de-janeiro-de-2027/",
-   "iso": "2026-12-29",
-   "resumo": "O ano de 2027 começa com um novo salário mínimo no Brasil. O reajuste será de R$ 122 e terá reflexos também no pagamento de aposentadorias e pensões Continue lendo → O post Salário mínimo tem reajuste de R$ 122 a partir de janeiro de 2027 apareceu primeiro em Notícias ."
-  },
-  {
-   "fonte": "Canção Nova Notícias",
-   "titulo": "Onda de calor exige atenção e cuidados para proteger a saúde no Brasil",
-   "url": "https://noticias.cancaonova.com/brasil/onda-de-calor-exige-atencao-e-cuidados-para-proteger-a-saude-no-brasil/",
-   "iso": "2026-12-29",
-   "resumo": "A onda de calor que atinge boa parte do Brasil tem exigido mudanças nos hábitos da população e alguns cuidados podem fazer a diferença Continue lendo → O post Onda de calor exige atenção e cuidados para proteger a saúde no Brasil apareceu primeiro em Notícias ."
   },
   {
    "fonte": "Aleteia (português)",
@@ -671,41 +706,6 @@
    "resumo": "Donald Trump anunciou na segunda-feira que os Estados Unidos realizaram um ataque com o objetivo de eliminar um “importante programa de drones” em Cuba e alertou o governo comunista contra qualquer retaliação. “Sob minhas instruções, as Forças Armadas dos Estados Unidos e o Coman"
   },
   {
-   "fonte": "Vatican News (português)",
-   "titulo": "Cuba: bispos dos EUA renovam apelo ao diálogo e à diplomacia",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/estados-unidos-bispos-ataque-cuba-apelo-dialogo-diplomacia.html",
-   "iso": "2026-12-28",
-   "resumo": "Após o ataque militar realizado em Cuba, a Conferência dos Bispos Católicos dos Estados Unidos reiterou o apelo ao diálogo entre os dois países, insistindo na necessidade de atender às necessidades humanitárias dos mais vulneráveis e convidando à oração por uma solução pacífica. "
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Bispos de Cuba: priorizem o bem-estar do povo acima de tudo",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/cuba-bispos-ataque-estados-unidos-populacao.html",
-   "iso": "2026-12-28",
-   "resumo": "O episcopado cubano manifesta, por meio de uma Nota, sua preocupação com a situação na ilha e pede aos governantes de Cuba e dos Estados Unidos que “coloquem o bem-estar do povo cubano acima de qualquer outra consideração”. Também os bispos norte-americanos pediram que “busquem u"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "A “JMJ” do Chade. O bispo Bani: os jovens, um recurso para construir a paz e a justiça",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/chade-forum-nacional-jovens-bispos.html",
-   "iso": "2026-12-28",
-   "resumo": "Quase dois mil jovens estão reunidos desde ontem em Doba, no sul do país, para o 5º Fórum Nacional. Entre cantos, orações e momentos de diálogo com os nove bispos da Conferência Episcopal, a Igreja local aposta nas novas gerações para combater o desemprego, a corrupção e o nepoti"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "Ucrânia: bombardeio russo atinge novamente histórica igreja de Kherson",
-   "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-guerra-bombardeio-russo-igreja-kherson.html",
-   "iso": "2026-12-28",
-   "resumo": "Um projétil atingiu nesta segunda-feira, 28 de dezembro, a igreja Greco-Sofia da Natividade da Santíssima Virgem Maria, danificando ícones e objetos litúrgicos. Construído no século XVIII, o templo, um dos mais antigos da cidade, já foi atingido diversas vezes desde o início da i"
-  },
-  {
-   "fonte": "Vatican News (português)",
-   "titulo": "A noite de explosões em Havana e o temor de uma escalada",
-   "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/cuba-estados-unidos-trump-eua-ataque-dezembro-havana-guerra.html",
-   "iso": "2026-12-28",
-   "resumo": "O testemunho, a partir da capital cubana, de Paola Larghi, representante do Comitê Internacional para o Desenvolvimento dos Povos (Cisp). Em um país que já enfrenta uma profunda crise econômica, os apagões ultrapassam vinte horas por dia e faltam água e medicamentos. O que susten"
-  },
-  {
    "fonte": "Aleteia (português)",
    "titulo": "O dia em que Júlio II lançou a primeira pedra da Basílica de São Pedro em Roma.",
    "url": "https://pt.aleteia.org/2026/12/28/o-dia-em-que-julio-ii-lancou-a-primeira-pedra-da-basilica-de-sao-pedro-em-roma/",
@@ -721,6 +721,6 @@
   "posts": []
  },
  "pedidoPor": "",
- "execucao": "53011775100",
+ "execucao": "53178006842",
  "versaoNoAr": 20
 }
